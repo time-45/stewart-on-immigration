@@ -1,0 +1,238 @@
+{
+ "date": "2026-11-29",
+ "issue": 92,
+ "en": {
+  "date_long": "Sunday, November 29, 2026",
+  "date_short": "11/29/2026",
+  "lead": {
+   "kicker": "Weekend edition · The eve of December",
+   "headline": "Tomorrow the first December deadline lands: the EB-5 fees go up",
+   "deck": "After a short holiday week in which the Federal Register published no new immigration action, the country reaches this Sunday on the eve of the first of four dates that will define December: on Monday, November 30, the new fees for the EB-5 investor program take effect — and what decides how much a filing pays is the postmark date, not the date the agency receives it.",
+   "body": [
+    "The week now ending was cut short by Thanksgiving, which closed agencies and the mail on Thursday; the Federal Register carried no new immigration action on Friday or over the weekend. But the calendar never stopped running. Starting tomorrow, a run of four dates begins to come due, and the first of them arrives already on Monday.",
+    "At 12:01 a.m. on November 30, the EB-5 final fee rule (FR 2026-20016) takes effect. The change does not touch the investment amount — the floors remain US$1,050,000 in the standard case and US$800,000 in a targeted employment area — but it adjusts the fees USCIS charges to process the petitions, with an estimated weighted-average increase of about 70%, and raises the program's integrity-fund contribution by 10%. The detail that settles everything is the mailing date: a petition postmarked on Sunday, through the postal service, still captures the old amount; from Monday on, the new one applies. For anyone trying to use the last few hours, the practical rule is a single one — use a service that records and proves the date of mailing, and keep the receipt.",
+    "Behind EB-5 come December's other three dates: mandatory electronic filing at the Labor Department's OALJ on December 9; the new appeal procedure at the Board of Immigration Appeals on December 17, which among other changes cuts the appeal deadline from 30 to 10 days; and the close of the comment window on the PERM overhaul on January 19. The week also left two Board precedents — <em>Matter of Gomez Pacheco</em> and <em>Matter of Aguilar Ceballos</em>, reported on the business days — but it is the calendar of effective dates that dominates the turn of the month. The sections below detail each date."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (final rule, effective 11/30/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Monday, 11/30:</strong> the new EB-5 fees take effect (FR 2026-20016) — they apply by the postmark date.",
+   "<strong>Early December:</strong> the DOL updates PERM and prevailing-wage processing times (FLAG).",
+   "<strong>Wednesday, 12/09:</strong> mandatory electronic filing at the DOL's OALJ (FR 2026-22761).",
+   "<strong>Thursday, 12/17:</strong> the final rule on appeals at the Board of Immigration Appeals takes effect (FR 2026-23320) — the appeal deadline drops from 30 to 10 days, for decisions issued on or after that date.",
+   "<strong>Tuesday, 01/19/2027:</strong> the window closes to comment on the PERM modernization proposal (docket ETA-2026-0133).",
+   "<strong>The 60-day grace period (FR 2026-18631) and deference to prior approvals (FR 2026-20941):</strong> comments closed; both remain in force while DHS issues no final rule."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "Monday: the EB-5 fees rise, and the postmark date controls",
+      "deck": "The EB-5 final fee rule (FR 2026-20016; RIN 1615-AC93; 8 CFR Parts 106 and 216) takes effect this Monday, November 30. What decides how much each investor pays is the postmark date: a petition mailed on or after…",
+      "body": [
+       "The EB-5 final fee rule (FR 2026-20016; RIN 1615-AC93; 8 CFR Parts 106 and 216) takes effect this Monday, November 30. What decides how much each investor pays is the postmark date: a petition mailed on or after November 30 pays the new amount; mailed earlier, with proof of mailing, it still secures the old one. USCIS estimates a weighted-average increase of about 70% across the roughly 16,600 annual filings in the category, raises the EB-5 Integrity Fund contribution by 10%, and creates a new Form I-527. The investment floors do not change: they remain US$1,050,000 in the standard case and US$800,000 in a targeted employment area (TEA). The rule itself, per the Federal Register, codifies provisions of the EB-5 Reform and Integrity Act of 2022. For anyone still mailing this weekend, the advice is the same — record and prove the date of mailing."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (final rule, effective 11/30/2026) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "On December 17, the Board appeal deadline drops from 30 to 10 days",
+      "deck": "The DOJ/EOIR final rule rewriting the appeal procedure at the Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; 8 CFR Parts 1003, 1208 and 1240) takes effect on Thursday, December 17.",
+      "body": [
+       "The DOJ/EOIR final rule rewriting the appeal procedure at the Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; 8 CFR Parts 1003, 1208 and 1240) takes effect on Thursday, December 17. Beyond cutting the appeal deadline from 30 to 10 days (except on asylum merits), it makes summary dismissal — a single-member decision, with no reasoned opinion — the default path, sets briefing at 20 simultaneous days with no reply, and treats as waived any argument not stated in the Notice of Appeal. The backdrop is the backlog: the Board's pending stock jumped from roughly 35,800 cases in fiscal 2017 to 325,800 in fiscal 2026. The rule applies to decisions issued on or after December 17 — it does not reach back to pending appeals — but it genuinely narrows the margin for anyone who must appeal from that date on. It is the backdrop to this week's precedent <em>Matter of Gomez Pacheco</em> (30 I&amp;N Dec. 249), which already held that this deadline is not extended on equitable grounds."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "Electronic filing becomes mandatory at the DOL's OALJ on December 9",
+      "deck": "On Wednesday, December 9, the final rule (FR 2026-22761; 91 FR 70790) making electronic filing mandatory in proceedings before the Labor Department's Office of Administrative Law Judges (OALJ) takes effect, with…",
+      "body": [
+       "On Wednesday, December 9, the final rule (FR 2026-22761; 91 FR 70790) making electronic filing mandatory in proceedings before the Labor Department's Office of Administrative Law Judges (OALJ) takes effect, with good-cause exceptions and an exception for parties without counsel. It is at the OALJ that H-1B and H-2A/H-2B enforcement disputes and appeals of PERM denials (BALCA) are heard. An employer with a pending case, or at risk of one being opened, needs to have electronic-system access configured before the date — losing a defense deadline to a registration glitch is the kind of harm that cannot be undone."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — OALJ Mandatory Electronic Filing (final rule, 91 FR 70790, effective 12/09/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "PERM overhaul: the comment window shrinks between the holidays",
+      "deck": "The largest revision of PERM in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133), published on November 17, remains in public consultation — nothing has changed in 20 CFR Part 656, which…",
+      "body": [
+       "The largest revision of PERM in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133), published on November 17, remains in public consultation — nothing has changed in 20 CFR Part 656, which stays in force. The deadline to comment runs to Tuesday, January 19, 2027, but the practical math is less generous than it looks: between Thanksgiving, just past, and the year-end recess, a good share of the business days vanishes from the calendar of anyone who must draft and file comments through regulations.gov. The proposal ends the printed newspaper advertisement and replaces it with a single electronic recruitment of at least 90 days, creates a two-year bar for an employer that laid off U.S. workers in the same or a similar occupation at the worksite, and eliminates Schedule A. In the operational background, FLAG portal data show labor certification averaging about 300 days of review. Anyone planning to comment should treat the coming weeks as shorter than the nominal deadline suggests."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test (PERM), 91 FR 73916 ↗</a> · Comments: <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov, docket ETA-2026-0133 ↗</a> · <a href=\"https://flag.dol.gov/processingtimes\">DOL/OFLC — FLAG Processing Times ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The 60-day grace period: comments closed, benefit still in force",
+      "deck": "The DHS proposal to eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) had its comments closed on November 10, and the Federal Register still carries no final action.",
+      "body": [
+       "The DHS proposal to eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) had its comments closed on November 10, and the Federal Register still carries no final action. Until it issues, the benefit still holds: under 8 CFR 214.1(l)(2), when employment ends, an H-1B, L-1, O-1, E-1/E-2/E-3 or TN holder may remain lawfully in the United States for up to 60 days — or until the status expires, if sooner — to find a new sponsor, change category, or arrange departure. With the consultation closed, the text can reappear at any time as a final rule, with its own effective date. Until then, each week is time in favor of anyone at risk of a layoff, and it is worth having the plan B assembled beforehand, not after."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807; comments closed 11/10/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Deference to prior approvals: the second undated proposal, also in force",
+      "deck": "The other proposal with no effective date is the DHS one (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) to rescind 8 CFR 214.1(c)(5) — the provision that today requires USCIS to respect its own prior approval when…",
+      "body": [
+       "The other proposal with no effective date is the DHS one (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) to rescind 8 CFR 214.1(c)(5) — the provision that today requires USCIS to respect its own prior approval when adjudicating an extension of H-1B, L-1, O-1 and other I-129 categories, where the parties, the facts and the activity are the same. Comments closed on November 13 and, as with the grace period, the final action has not issued: deference remains in force. While it holds, each extension starts from what the agency already recognized, and a routine renewal tends to be routine. If the proposal becomes a final rule, the officer will be able to re-examine from scratch the eligibility he himself had already approved — and a renewal that seemed guaranteed becomes one that can be denied on a full re-review. The defense is the one from before deference existed: build each extension request with the evidentiary force of a first petition."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations of Eligibility (proposed rule, 91 FR 65119; comments closed 11/13/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The fund born of fraud: why EB-5 pays for its own integrity",
+      "deck": "Among the fees that rise tomorrow, one is not really a processing fee: it is the contribution to the EB-5 Integrity Fund, which the final rule raises by 10%.",
+      "body": [
+       "Among the fees that rise tomorrow, one is not really a processing fee: it is the contribution to the EB-5 Integrity Fund, which the final rule raises by 10%. To understand why it exists, you have to go back to 2022. That year Congress passed the EB-5 Reform and Integrity Act of 2022 — folded into that year's appropriations law (Pub. L. 117-103) — which reauthorized the regional-center program after months of lapse and, above all, tried to close the gaps that had been making the investor visa fertile ground for fraud. EB-5 had accumulated a history of schemes in which projects raised money from foreign investors — each putting up hundreds of thousands of dollars in exchange for the expectation of a green card — and diverted it, or simply never delivered the promised jobs. The SEC itself went so far as to publish alerts to investors about fraudulent offerings using the EB-5 label.",
+       "The 2022 answer was, in part, to charge the industry itself for the cost of policing it. The law created an integrity fund, now set out in INA 203(b)(5)(J) (8 U.S.C. 1153(b)(5)), sustained by annual fees paid by the regional centers and meant to finance audits, site inspections, overseas investigations, and anti-fraud enforcement. It is this fund that tomorrow's rule adjusts. The detail says something about the program's logic: unlike nearly every other immigration category, where enforcement comes out of the general taxpayer's pocket, in EB-5 it is the sector itself — the regional centers and, indirectly, the investors — that pays for the distrust the past built up. When, on Monday, an investor sees the higher fee on the new Form I-527, he will be paying not only to have his petition reviewed, but to have the entire program watched. It is the legacy of 2022 showing up on the invoice of 2026."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">INA 203(b)(5) — 8 U.S.C. 1153(b)(5), EB-5 Integrity Fund (govinfo) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Fee Rule, codifying the EB-5 Reform and Integrity Act of 2022 ↗</a> · <a href=\"https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/investor-alerts-investment-scams-exploit-immigrant-investor-program\">SEC — Investor Alert: Investment Scams Exploit Immigrant Investor Program (EB-5) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Domingo, 29 de novembro de 2026",
+  "date_short": "29/11/2026",
+  "lead": {
+   "kicker": "Edição de fim de semana · Véspera de dezembro",
+   "headline": "Amanhã cai a primeira vigência de dezembro: sobem as taxas do EB-5",
+   "deck": "Depois de uma semana curta de feriado, em que o Federal Register não publicou nenhum ato novo de imigração, o país chega a este domingo na véspera da primeira de quatro datas que vão marcar dezembro: na segunda-feira, 30 de novembro, entram em vigor as novas taxas do programa de investidor EB-5 — e o que define quanto cada processo paga é a data do carimbo do correio, não a data em que a agência recebe.",
+   "body": [
+    "A semana que termina hoje foi encurtada pela Ação de Graças, que fechou agências e correios na quinta-feira; o Federal Register não trouxe nenhum ato novo de imigração na sexta nem no fim de semana. Mas o calendário não parou de correr. A partir de amanhã, uma sequência de quatro datas começa a vencer, e a primeira delas chega já na segunda-feira.",
+    "Às 00h01 de 30 de novembro, a regra final de taxas do EB-5 (FR 2026-20016) passa a valer. A mudança não altera o valor do investimento — seguem os pisos de US$1.050.000 no caso geral e US$800.000 em área-alvo de emprego —, mas reajusta as taxas que a USCIS cobra para processar os pedidos, com alta média ponderada estimada em torno de 70%, e eleva em 10% a contribuição ao fundo de integridade da categoria. O detalhe que decide tudo é a data de postagem: processo carimbado no domingo, pelo serviço postal, ainda captura o valor antigo; a partir de segunda, vale o novo. Para quem tenta aproveitar as últimas horas, a regra prática é uma só — usar um serviço que registre e comprove a data de postagem, e guardar o recibo.",
+    "Atrás do EB-5 vêm as outras três datas de dezembro: o protocolo eletrônico obrigatório na OALJ do Departamento do Trabalho, em 9 de dezembro; o novo rito de recursos no Board of Immigration Appeals, em 17 de dezembro, que entre outras mudanças corta o prazo de recurso de 30 para 10 dias; e o fim do prazo para comentar a reforma do PERM, em 19 de janeiro. A semana ainda deixou dois precedentes do Board — <em>Matter of Gomez Pacheco</em> e <em>Matter of Aguilar Ceballos</em>, noticiados nos dias úteis —, mas é o calendário de vigências que domina a virada do mês. As seções abaixo detalham cada data."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (regra final, vigente 30/11/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Segunda-feira, 30/11:</strong> entram em vigor as novas taxas do EB-5 (FR 2026-20016) — valem pela data do carimbo do correio.",
+   "<strong>Início de dezembro:</strong> o DOL atualiza os tempos de PERM e de salário prevalecente (FLAG).",
+   "<strong>Quarta-feira, 09/12:</strong> protocolo eletrônico obrigatório na OALJ do DOL (FR 2026-22761).",
+   "<strong>Quinta-feira, 17/12:</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias, para decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a proposta de modernização do PERM (processo ETA-2026-0133).",
+   "<strong>Período de graça de 60 dias (FR 2026-18631) e deferência às aprovações anteriores (FR 2026-20941):</strong> comentários encerrados; ambos seguem em vigor enquanto o DHS não publica regra final."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Segunda-feira: sobem as taxas do EB-5, e vale a data do carimbo",
+      "deck": "A regra final de taxas do EB-5 (FR 2026-20016; RIN 1615-AC93; 8 CFR Partes 106 e 216) entra em vigor nesta segunda-feira, 30 de novembro.",
+      "body": [
+       "A regra final de taxas do EB-5 (FR 2026-20016; RIN 1615-AC93; 8 CFR Partes 106 e 216) entra em vigor nesta segunda-feira, 30 de novembro. O que define quanto cada investidor paga é a data do carimbo do correio: processo postado em 30 de novembro ou depois paga o valor novo; postado antes, com comprovante de postagem, ainda garante o valor antigo. A USCIS estima alta média ponderada em torno de 70% sobre os cerca de 16.600 protocolos anuais da categoria, eleva em 10% a contribuição ao EB-5 Integrity Fund e cria um novo Formulário I-527. Os pisos de investimento não mudam: seguem em US$1.050.000 no caso geral e US$800.000 em área-alvo de emprego (TEA). A própria regra, segundo o Federal Register, codifica dispositivos do EB-5 Reform and Integrity Act of 2022. Para quem ainda vai postar neste fim de semana, a recomendação é a mesma — registrar e comprovar a data de postagem."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (regra final, vigente 30/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Em 17 de dezembro, o prazo de recurso no Board cai de 30 para 10 dias",
+      "deck": "A regra final do DOJ/EOIR que reescreve o rito de recursos no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; 8 CFR Partes 1003, 1208 e 1240) entra em vigor na quinta-feira, 17 de dezembro.",
+      "body": [
+       "A regra final do DOJ/EOIR que reescreve o rito de recursos no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; 8 CFR Partes 1003, 1208 e 1240) entra em vigor na quinta-feira, 17 de dezembro. Além de cortar o prazo de recurso de 30 para 10 dias (salvo mérito de asilo), ela torna a dispensa sumária — decisão por um único membro, sem opinião fundamentada — o caminho padrão, fixa o briefing em 20 dias simultâneos sem réplica e passa a tratar como renunciado o argumento que não constar do Notice of Appeal. O pano de fundo é o acúmulo: o estoque do Board saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026. A regra vale para as decisões proferidas a partir de 17 de dezembro — não retroage aos recursos já pendentes —, mas encurta de forma real a margem de quem precisar recorrer dessa data em diante. É o pano de fundo do precedente <em>Matter of Gomez Pacheco</em> (30 I&amp;N Dec. 249) desta semana, que já fixou que esse prazo não se prorroga por equidade."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Protocolo eletrônico passa a ser obrigatório na OALJ do DOL em 9 de dezembro",
+      "deck": "Na quarta-feira, 9 de dezembro, entra em vigor a regra final (FR 2026-22761; 91 FR 70790) que torna obrigatório o protocolo eletrônico nos processos perante o Office of Administrative Law Judges (OALJ) do Departamento…",
+      "body": [
+       "Na quarta-feira, 9 de dezembro, entra em vigor a regra final (FR 2026-22761; 91 FR 70790) que torna obrigatório o protocolo eletrônico nos processos perante o Office of Administrative Law Judges (OALJ) do Departamento do Trabalho, com exceções por justa causa e para partes sem advogado. É na OALJ que tramitam as disputas de fiscalização de H-1B e de H-2A/H-2B e os recursos de denegação de PERM (BALCA). O empregador com caso em andamento, ou sob risco de abertura, precisa deixar o acesso ao sistema eletrônico configurado antes da data — perder um prazo de defesa por uma falha de cadastro é o tipo de dano que não se recupera."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — OALJ Mandatory Electronic Filing (regra final, 91 FR 70790, vigente 09/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Reforma do PERM: a janela de comentários encolhe entre os feriados",
+      "deck": "A maior revisão do PERM em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133), publicada em 17 de novembro, segue em consulta pública — nada mudou no 20 CFR Parte 656, que continua em vigor.",
+      "body": [
+       "A maior revisão do PERM em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133), publicada em 17 de novembro, segue em consulta pública — nada mudou no 20 CFR Parte 656, que continua em vigor. O prazo para comentar vai até terça-feira, 19 de janeiro de 2027, mas a conta prática é menos generosa do que parece: entre a Ação de Graças, que acabou de passar, e o recesso de fim de ano, boa parte dos dias úteis some do calendário de quem precisa redigir e protocolar comentários via regulations.gov. A proposta acaba com o anúncio em jornal impresso e o substitui por um recrutamento eletrônico único de pelo menos 90 dias, cria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação ou em ocupação semelhante no local, e elimina a Schedule A. No pano de fundo operacional, os dados do portal FLAG mostram a certificação de trabalho com média em torno de 300 dias de análise. Quem pretende comentar deve tratar as próximas semanas como mais curtas do que o prazo nominal sugere."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test (PERM), 91 FR 73916 ↗</a> · Comentários: <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov, processo ETA-2026-0133 ↗</a> · <a href=\"https://flag.dol.gov/processingtimes\">DOL/OFLC — FLAG Processing Times ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Período de graça de 60 dias: consulta encerrada, benefício ainda em vigor",
+      "deck": "A proposta do DHS de eliminar o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) teve os comentários encerrados em 10 de novembro, e o Federal Register ainda não traz o ato…",
+      "body": [
+       "A proposta do DHS de eliminar o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) teve os comentários encerrados em 10 de novembro, e o Federal Register ainda não traz o ato final. Enquanto ele não sai, o benefício continua valendo: pela regra do 8 CFR 214.1(l)(2), quando o emprego termina, o titular de H-1B, L-1, O-1, E-1/E-2/E-3 ou TN pode permanecer legalmente nos Estados Unidos por até 60 dias — ou até o fim da validade do status, se este for menor — para encontrar novo patrocinador, mudar de categoria ou organizar a saída. Fechada a consulta, o texto pode reaparecer a qualquer momento como regra final, com data de vigência própria. Até lá, cada semana é tempo a favor de quem está sob risco de demissão, e vale ter o plano B montado antes, não depois."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807; comentários encerrados em 10/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Deferência às aprovações anteriores: a segunda proposta sem data, também em vigor",
+      "deck": "A outra proposta sem data de vigência é a do DHS (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) para revogar o 8 CFR 214.1(c)(5) — a norma que hoje obriga a USCIS a respeitar a própria aprovação anterior ao julgar uma…",
+      "body": [
+       "A outra proposta sem data de vigência é a do DHS (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) para revogar o 8 CFR 214.1(c)(5) — a norma que hoje obriga a USCIS a respeitar a própria aprovação anterior ao julgar uma prorrogação de H-1B, L-1, O-1 e outras categorias do I-129, quando as partes, os fatos e a atividade são os mesmos. Os comentários fecharam em 13 de novembro e, como no período de graça, o ato final não saiu: a deferência segue em vigor. Enquanto ela vale, cada prorrogação parte do que a agência já reconheceu, e a renovação de rotina tende a ser rotina. Se a proposta virar regra final, o oficial poderá reexaminar do zero a elegibilidade que ele mesmo já havia aprovado — e uma renovação que parecia garantida passa a poder ser negada por um reexame completo. A defesa é a de antes de a deferência existir: montar cada pedido de prorrogação com a força probatória de uma primeira petição."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations of Eligibility (regra proposta, 91 FR 65119; comentários encerrados em 13/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "O fundo que nasceu da fraude: por que o EB-5 paga pela própria integridade",
+      "deck": "Entre as taxas que sobem amanhã, uma não é bem uma taxa de processamento: é a contribuição ao EB-5 Integrity Fund, que a regra final eleva em 10%.",
+      "body": [
+       "Entre as taxas que sobem amanhã, uma não é bem uma taxa de processamento: é a contribuição ao EB-5 Integrity Fund, que a regra final eleva em 10%. Para entender por que ela existe, é preciso voltar a 2022. Naquele ano, o Congresso aprovou o EB-5 Reform and Integrity Act of 2022 — incorporado à lei de apropriações daquele exercício (Pub. L. 117-103) —, que reautorizou o programa de centros regionais depois de meses de vencimento e, sobretudo, tentou fechar as brechas que vinham fazendo do visto do investidor um terreno fértil para fraude. O EB-5 havia acumulado um histórico de esquemas em que projetos captavam o dinheiro de investidores estrangeiros — cada um aportando centenas de milhares de dólares em troca da expectativa de um green card — e o desviavam ou simplesmente não entregavam os empregos prometidos. A própria SEC chegou a publicar alertas a investidores sobre ofertas fraudulentas usando o rótulo EB-5.",
+       "A resposta de 2022 foi, em parte, cobrar da própria indústria o custo de vigiá-la. A lei criou um fundo de integridade, previsto hoje no INA 203(b)(5)(J) (8 U.S.C. 1153(b)(5)), sustentado por taxas anuais pagas pelos centros regionais e destinado a financiar auditorias, inspeções no local, investigações no exterior e a fiscalização contra fraude. É esse fundo que a regra de amanhã reajusta. O detalhe diz algo sobre a lógica do programa: ao contrário de quase todas as outras categorias de imigração, em que a fiscalização sai do bolso do contribuinte em geral, no EB-5 é o próprio setor — os centros regionais e, indiretamente, os investidores — que paga pela desconfiança que o passado construiu. Quando, na segunda-feira, um investidor vir a taxa mais alta no novo Formulário I-527, estará pagando não só para que seu processo seja analisado, mas para que o programa inteiro seja vigiado. É a herança de 2022 aparecendo no boleto de 2026."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">INA 203(b)(5) — 8 U.S.C. 1153(b)(5), EB-5 Integrity Fund (govinfo) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Fee Rule, que codifica o EB-5 Reform and Integrity Act of 2022 ↗</a> · <a href=\"https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/investor-alerts-investment-scams-exploit-immigrant-investor-program\">SEC — Investor Alert: Investment Scams Exploit Immigrant Investor Program (EB-5) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
