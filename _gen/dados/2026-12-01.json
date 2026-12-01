@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-01",
+ "issue": 94,
+ "en": {
+  "date_long": "Tuesday, December 1, 2026",
+  "date_short": "12/01/2026",
+  "lead": {
+   "kicker": "Weekday edition · December countdown",
+   "headline": "In one week, the Labor Department switches off paper filing",
+   "deck": "Starting December 9, every filing submitted to the Labor Department's Office of Administrative Law Judges (OALJ) must go through electronic filing. This is the forum where denied-PERM appeals and H-1B and H-2 enforcement cases are heard — and the effective date is eight days out.",
+   "body": [
+    "December opened with the month's first line already crossed: the new EB-5 fees took effect on Monday. The next date on the calendar is already on the horizon — and this one reaches the daily routine of anyone who litigates before the Labor Department. On December 9, a final rule (FR 2026-22761; 91 FR 70790; 29 CFR Part 18) makes electronic filing mandatory in all proceedings before the Office of Administrative Law Judges.",
+    "The OALJ is the Labor Department's administrative court. It is where denied-PERM appeals land — carried to the Board of Alien Labor Certification Appeals (BALCA) — along with wage-and-working-condition enforcement disputes in H-1B and the H-2A and H-2B programs. The rule, which finalizes a proposal open since January 2021, changes none of the substantive law in those cases; it changes the door the paper comes through. As of the 9th, paper is no longer a door: the way in is the electronic system, except for good cause shown and for parties appearing without counsel.",
+    "For an employer with a pending case, or at risk of one being opened, the step is simple and comes before the date: have the OALJ electronic-filing account set up and tested before the 9th. Missing a defense deadline over an access failure — an unconfirmed password, a registration email that never arrived — is the kind of harm the rule does not forgive and that good cause rarely covers."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (final rule, 91 FR 70790, effective 12/09/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Tuesday, 12/01 (today):</strong> the new EB-5 fees (FR 2026-20016) have been in effect since 11/30 — they turn on the postmark date.",
+   "<strong>Early December:</strong> the DOL updates PERM and prevailing-wage times on the FLAG portal.",
+   "<strong>Tuesday, 12/09:</strong> electronic filing becomes mandatory at the DOL's OALJ (FR 2026-22761) — have the account ready beforehand.",
+   "<strong>Thursday, 12/17:</strong> the final rule on Board of Immigration Appeals appeals (FR 2026-23320) takes effect — the appeal deadline drops from 30 days to 10, for decisions issued from that date on.",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period on the PERM modernization proposal closes (docket ETA-2026-0133).",
+   "<strong>60-day grace period (FR 2026-18631) and deference to prior approvals (FR 2026-20941):</strong> comments closed; both remain in force while DHS issues no final rule."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "The postmark line has passed: the new EB-5 fees are now in force",
+      "deck": "Since Monday, November 30, the EB-5 investor-program fee final rule (FR 2026-20016; RIN 1615-AC93; 8 CFR Parts 106 and 216) has been in effect.",
+      "body": [
+       "Since Monday, November 30, the EB-5 investor-program fee final rule (FR 2026-20016; RIN 1615-AC93; 8 CFR Parts 106 and 216) has been in effect. What is now behind us is the date that sets how much each case pays: by the rule's own text, the postmark controls. A case postmarked on or after November 30 pays the new amount; a case postmarked before that date, with proof of mailing, still captures the old amount, even if it only reaches the agency now in December. USCIS estimates a weighted-average increase of roughly 70% across the category's some 16,600 annual filings, raises the EB-5 Integrity Fund contribution by 10%, and creates a new Form I-527. The investment floors are unchanged: US$1,050,000 in the standard case and US$800,000 in a targeted employment area (TEA). For anyone who mailed in the last few days at the old postmark, the discipline now is documentary — keeping the mailing receipt is what proves which side of the line the case fell on."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (final rule, 91 FR 61940, effective 11/30/2026) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "In two weeks, the Board's appeal window drops from 30 days to 10",
+      "deck": "December's second effective date in the immigration-courts space arrives on December 17: the DOJ/EOIR final rule rewriting appellate procedure at the Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN…",
+      "body": [
+       "December's second effective date in the immigration-courts space arrives on December 17: the DOJ/EOIR final rule rewriting appellate procedure at the Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208 and 1240). Beyond cutting the appeal deadline from 30 days to 10 — except on the merits of asylum — the rule makes summary dismissal (a decision by a single member, without a reasoned opinion) the default path, sets simultaneous 20-day briefing with no reply, and treats as waived any argument not stated in the Notice of Appeal. The backdrop is the backlog: the Board's inventory jumped from roughly 35,800 cases in fiscal 2017 to 325,800 in fiscal 2026. The rule applies to decisions issued on or after December 17 — it does not reach pending appeals — but it genuinely shrinks the margin of anyone who needs to appeal from that point forward. Anyone who receives an immigration judge's decision in the coming weeks should count the days on the new clock."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul: the comment window runs through the holidays",
+      "deck": "The biggest overhaul of PERM in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133), published on November 17, remains open for public comment — nothing has changed in 20 CFR Part 656, which…",
+      "body": [
+       "The biggest overhaul of PERM in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133), published on November 17, remains open for public comment — nothing has changed in 20 CFR Part 656, which stays in force. The comment deadline is Tuesday, January 19, 2027, but the practical math is shorter than the calendar suggests: between Thanksgiving, just past, and the year-end recess, much of the working time vanishes for anyone who must draft and file comments through regulations.gov. The proposal ends the printed-newspaper advertisement and replaces it with a single electronic recruitment of at least 90 days, creates a two-year bar on an employer that laid off U.S. workers in the same or a similar occupation at the worksite, and eliminates Schedule A. On the operational side, the DOL's FLAG portal continues to publish current processing times for labor certification and prevailing wage. Anyone planning to comment should treat the coming weeks as narrower than the nominal deadline implies and start the draft now."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test (PERM), 91 FR 73916 ↗</a> · Comments: <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov, docket ETA-2026-0133 ↗</a> · <a href=\"https://flag.dol.gov/processingtimes\">DOL/OFLC — FLAG Processing Times ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High-Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The 60-day grace period: comments closed, the benefit still in force",
+      "deck": "The DHS proposal to eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) had its comments close on November 10, and the Federal Register does not yet carry a final action.",
+      "body": [
+       "The DHS proposal to eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) had its comments close on November 10, and the Federal Register does not yet carry a final action. Until one issues, the benefit stands: under 8 CFR 214.1(l)(2), when employment ends, an H-1B, L-1, O-1, E-1/E-2/E-3 or TN holder may remain lawfully in the United States for up to 60 days — or until the end of the status validity, whichever is shorter — to find a new sponsor, change category, or arrange departure. With the comment window closed, the text can reappear at any time as a final rule, with its own effective date. Every week without that final action is time in favor of anyone at risk of a layoff, and the plan B wants building before, not after."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807; comments closed 11/10/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Deference to prior approvals: the second dateless proposal, also still in force",
+      "deck": "The other proposal with no effective date is the DHS rule (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) to rescind 8 CFR 214.1(c)(5) — the provision that today requires USCIS to respect its own prior approval when…",
+      "body": [
+       "The other proposal with no effective date is the DHS rule (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) to rescind 8 CFR 214.1(c)(5) — the provision that today requires USCIS to respect its own prior approval when adjudicating an extension of H-1B, L-1, O-1 and other I-129 categories, where the parties, the facts and the activity are the same. Comments closed on November 13 and, as with the grace period, no final action has issued: deference remains in force. While it holds, each extension starts from what the agency already recognized, and a routine renewal tends to stay routine. If the proposal becomes a final rule, the officer could re-examine from scratch the eligibility he himself had already approved — and a renewal that looked assured can fall to a full re-examination. The defense is the one from before deference existed: build each extension request with the evidentiary force of a first petition."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations of Eligibility (proposed rule, 91 FR 65119; comments closed 11/13/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The judge who is not a judge of the courts, and why he exists",
+      "deck": "The December 9 effective date is a reason to notice a figure most people never meet, yet who decides much of the work-related immigration law: the administrative law judge.",
+      "body": [
+       "The December 9 effective date is a reason to notice a figure most people never meet, yet who decides much of the work-related immigration law: the administrative law judge. He wears no judicial robe and was not nominated by a President with the Senate's advice and consent. He sits inside the very agency that polices the employer — the Labor Department — and is nonetheless meant to decide, independently, the cases that same agency brings. The invention is not old by accident: it grew out of a concrete distrust on the part of Congress.",
+       "Into the mid-twentieth century, the same agency that charged, investigated and punished also judged — through employees who answered to management. The Administrative Procedure Act of 1946 (Pub. L. 79-404; 60 Stat. 237) was the answer: it created an in-house adjudicator, but a shielded one, with hearing functions separated from prosecuting ones (5 U.S.C. 554, 556 and 557), merit appointment outside the political game (5 U.S.C. 3105), and protection from removal without cause found by an independent body (5 U.S.C. 7521). The idea was simple and durable: give the regulated party a first decision-maker who does not owe the job to the regulator. The design is delicate enough that the very nature of these judges reached the Supreme Court: in <em>Lucia v. SEC</em>, 585 U.S. 237 (2018), the Court held that administrative law judges are &ldquo;Officers of the United States&rdquo; for purposes of the Appointments Clause — that is, not mere employees. When, on the 9th, OALJ filing turns electronic-only, what changes is the way in; what does not change is why there is a door at all, and a judge on the other side of it, between the employer and the ordinary courts."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec554.htm\">govinfo — 5 U.S.C. 554, 556, 557, 3105 and 7521 (Administrative Procedure Act) ↗</a> · <a href=\"https://www.supremecourt.gov/opinions/17pdf/585us1r60_8759.pdf\">Supreme Court — Lucia v. SEC, 585 U.S. 237 (2018) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Terça-feira, 1º de dezembro de 2026",
+  "date_short": "01/12/2026",
+  "lead": {
+   "kicker": "Dia útil · Conta regressiva de dezembro",
+   "headline": "Em uma semana, o Departamento do Trabalho desliga o protocolo em papel",
+   "deck": "A partir de 9 de dezembro, toda petição apresentada ao Office of Administrative Law Judges (OALJ) do Departamento do Trabalho terá de passar pelo protocolo eletrônico. É nesse foro que tramitam os recursos de PERM negado e a fiscalização de H-1B e H-2 — e a vigência está a oito dias.",
+   "body": [
+    "Dezembro abriu com a primeira linha do mês já cruzada: as novas taxas do EB-5 passaram a valer na segunda-feira. A próxima data do calendário já aparece no horizonte — e, desta vez, mexe com a rotina de quem litiga diante do Departamento do Trabalho. Em 9 de dezembro entra em vigor a regra final (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18) que torna obrigatório o protocolo eletrônico em todos os processos perante o Office of Administrative Law Judges.",
+    "O OALJ é a corte administrativa do Departamento do Trabalho. É ali que desembocam os recursos de PERM negado — levados ao Board of Alien Labor Certification Appeals (BALCA) —, as disputas de fiscalização de salário e de condições de trabalho em H-1B, e os processos de H-2A e H-2B. A regra, que consolida uma proposta aberta desde janeiro de 2021, não muda o direito material de nenhum desses casos; muda o caminho por onde o papel entra. A partir do dia 9, o papel deixa de ser um caminho: a entrada é pelo sistema eletrônico, salvo exceção por justa causa comprovada e para a parte que atua sem advogado.",
+    "Para o empregador com caso em andamento, ou sob risco de abertura de um, a providência é simples e precede a data: deixar o cadastro no sistema eletrônico do OALJ configurado e testado antes do dia 9. Perder um prazo de defesa por uma falha de acesso — uma senha não confirmada, um e-mail de registro que não chegou — é o tipo de dano que a regra não perdoa e que a justa causa raramente cobre."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (regra final, 91 FR 70790, vigente 09/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Terça-feira, 01/12 (hoje):</strong> as novas taxas do EB-5 (FR 2026-20016) já estão em vigor desde 30/11 — valem pela data do carimbo do correio.",
+   "<strong>Início de dezembro:</strong> o DOL atualiza, no portal FLAG, os tempos de PERM e de salário prevalecente.",
+   "<strong>Terça-feira, 09/12:</strong> protocolo eletrônico passa a ser obrigatório na OALJ do DOL (FR 2026-22761) — deixe o cadastro pronto antes.",
+   "<strong>Quinta-feira, 17/12:</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias, para decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a proposta de modernização do PERM (processo ETA-2026-0133).",
+   "<strong>Período de graça de 60 dias (FR 2026-18631) e deferência às aprovações anteriores (FR 2026-20941):</strong> comentários encerrados; ambos seguem em vigor enquanto o DHS não publica regra final."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "A linha do carimbo já passou: as novas taxas do EB-5 estão valendo",
+      "deck": "Desde segunda-feira, 30 de novembro, está em vigor a regra final de taxas do programa de investidor EB-5 (FR 2026-20016; RIN 1615-AC93; 8 CFR Partes 106 e 216).",
+      "body": [
+       "Desde segunda-feira, 30 de novembro, está em vigor a regra final de taxas do programa de investidor EB-5 (FR 2026-20016; RIN 1615-AC93; 8 CFR Partes 106 e 216). O que ficou para trás foi a data que define quanto cada processo paga: pela letra da norma, vale o carimbo do correio. Processo postado em 30 de novembro ou depois paga o valor novo; postado antes dessa data, com comprovante de postagem, ainda captura o valor antigo, mesmo que só chegue à agência agora em dezembro. A USCIS estima alta média ponderada em torno de 70% sobre os cerca de 16.600 protocolos anuais da categoria, eleva em 10% a contribuição ao EB-5 Integrity Fund e cria um novo Formulário I-527. Os pisos de investimento seguem inalterados: US$1.050.000 no caso geral e US$800.000 em área-alvo de emprego (TEA). Para quem postou nos últimos dias com carimbo antigo, a disciplina agora é documental — guardar o recibo de postagem é o que prova de que lado da linha o processo caiu."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — EB-5 Immigrant Investor Program Fees (regra final, 91 FR 61940, vigente 30/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Daqui a duas semanas, o prazo de recurso no Board cai de 30 para 10 dias",
+      "deck": "A segunda vigência de dezembro na área das cortes de imigração chega em 17 de dezembro: a regra final do DOJ/EOIR que reescreve o rito de recursos no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN…",
+      "body": [
+       "A segunda vigência de dezembro na área das cortes de imigração chega em 17 de dezembro: a regra final do DOJ/EOIR que reescreve o rito de recursos no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240). Além de cortar o prazo de recurso de 30 para 10 dias — salvo o mérito de asilo —, a norma torna a dispensa sumária (decisão por um único membro, sem opinião fundamentada) o caminho padrão, fixa o briefing em 20 dias simultâneos sem réplica e passa a tratar como renunciado o argumento que não constar do Notice of Appeal. O pano de fundo é o acúmulo: o estoque do Board saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026. A regra vale para as decisões proferidas a partir de 17 de dezembro — não retroage aos recursos já pendentes —, mas encurta de forma real a margem de quem precisar recorrer daí em diante. Quem recebe uma decisão de juiz de imigração nas semanas que vêm deve contar os dias a partir do novo relógio."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Reforma do PERM: a janela de comentários corre entre os feriados",
+      "deck": "A maior revisão do PERM em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133), publicada em 17 de novembro, segue em consulta pública — nada mudou no 20 CFR Parte 656, que continua em vigor.",
+      "body": [
+       "A maior revisão do PERM em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133), publicada em 17 de novembro, segue em consulta pública — nada mudou no 20 CFR Parte 656, que continua em vigor. O prazo para comentar vai até terça-feira, 19 de janeiro de 2027, mas a conta prática é mais curta do que o calendário sugere: entre a Ação de Graças, que acabou de passar, e o recesso de fim de ano, boa parte dos dias úteis desaparece para quem precisa redigir e protocolar comentários pelo regulations.gov. A proposta acaba com o anúncio em jornal impresso e o substitui por um recrutamento eletrônico único de pelo menos 90 dias, cria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação ou em ocupação semelhante no local, e elimina a Schedule A. No plano operacional, o portal FLAG do DOL mantém a publicação dos tempos correntes de certificação de trabalho e de salário prevalecente. Quem pretende comentar deve tratar as próximas semanas como mais estreitas do que o prazo nominal faz crer e começar o rascunho agora."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test (PERM), 91 FR 73916 ↗</a> · Comentários: <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov, processo ETA-2026-0133 ↗</a> · <a href=\"https://flag.dol.gov/processingtimes\">DOL/OFLC — FLAG Processing Times ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Período de graça de 60 dias: consulta encerrada, benefício ainda em vigor",
+      "deck": "A proposta do DHS de eliminar o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) teve os comentários encerrados em 10 de novembro, e o Federal Register ainda não traz o ato…",
+      "body": [
+       "A proposta do DHS de eliminar o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22) teve os comentários encerrados em 10 de novembro, e o Federal Register ainda não traz o ato final. Enquanto ele não sai, o benefício continua valendo: pela regra do 8 CFR 214.1(l)(2), quando o emprego termina, o titular de H-1B, L-1, O-1, E-1/E-2/E-3 ou TN pode permanecer legalmente nos Estados Unidos por até 60 dias — ou até o fim da validade do status, se este for menor — para encontrar novo patrocinador, mudar de categoria ou organizar a saída. Fechada a consulta, o texto pode reaparecer a qualquer momento como regra final, com data de vigência própria. Cada semana sem o ato final é tempo a favor de quem está sob risco de demissão, e o plano B pede montagem antes, não depois."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807; comentários encerrados em 10/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Deferência às aprovações anteriores: a segunda proposta sem data, também em vigor",
+      "deck": "A outra proposta sem data de vigência é a do DHS (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) para revogar o 8 CFR 214.1(c)(5) — a norma que hoje obriga a USCIS a respeitar a própria aprovação anterior ao julgar uma…",
+      "body": [
+       "A outra proposta sem data de vigência é a do DHS (FR 2026-20941; 91 FR 65119; RIN 1615-AD26) para revogar o 8 CFR 214.1(c)(5) — a norma que hoje obriga a USCIS a respeitar a própria aprovação anterior ao julgar uma prorrogação de H-1B, L-1, O-1 e outras categorias do I-129, quando as partes, os fatos e a atividade são os mesmos. Os comentários fecharam em 13 de novembro e, como no período de graça, o ato final não saiu: a deferência segue em vigor. Enquanto ela vale, cada prorrogação parte do que a agência já reconheceu, e a renovação de rotina tende a ser rotina. Se a proposta virar regra final, o oficial poderá reexaminar do zero a elegibilidade que ele mesmo já havia aprovado — e uma renovação que parecia garantida passa a poder cair por um reexame completo. A defesa é a de antes de a deferência existir: montar cada pedido de prorrogação com a força probatória de uma primeira petição."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations of Eligibility (regra proposta, 91 FR 65119; comentários encerrados em 13/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "O juiz que não é juiz do Judiciário, e por que ele existe",
+      "deck": "A vigência do dia 9 obriga a reparar em uma figura que a maioria das pessoas nunca encontra, mas que decide boa parte do direito de imigração ligado ao trabalho: o administrative law judge, o juiz administrativo.",
+      "body": [
+       "A vigência do dia 9 obriga a reparar em uma figura que a maioria das pessoas nunca encontra, mas que decide boa parte do direito de imigração ligado ao trabalho: o administrative law judge, o juiz administrativo. Ele não usa a toga do Judiciário nem foi nomeado por um presidente com aprovação do Senado. Senta-se dentro do próprio órgão que fiscaliza o empregador — o Departamento do Trabalho — e, ainda assim, deve julgar com independência os casos que esse mesmo órgão abre. A invenção não é antiga por acaso: ela nasceu de uma desconfiança concreta do Congresso.",
+       "Até meados do século XX, a mesma agência que acusava, investigava e punia também julgava — e o fazia por funcionários que respondiam à chefia. O Administrative Procedure Act de 1946 (Pub. L. 79-404; 60 Stat. 237) foi a resposta: criou um adjudicador interno, mas blindado, com funções de hearing separadas das de acusação (5 U.S.C. 554, 556 e 557), nomeação por mérito fora do jogo político (5 U.S.C. 3105) e proteção contra demissão sem causa apurada por um órgão independente (5 U.S.C. 7521). A ideia era simples e persistente: dar a quem é fiscalizado um primeiro julgador que não deva o cargo a quem o fiscaliza. O desenho é tão delicado que a própria natureza desses juízes chegou à Suprema Corte: em <em>Lucia v. SEC</em>, 585 U.S. 237 (2018), a Corte decidiu que os administrative law judges são &ldquo;Officers of the United States&rdquo; para fins da Cláusula de Nomeações — isto é, não são meros empregados. Quando, no dia 9, o protocolo do OALJ passa a ser só eletrônico, o que muda é a porta de entrada; o que não muda é o motivo pelo qual há uma porta, e um juiz do outro lado dela, entre o empregador e o tribunal comum."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec554.htm\">govinfo — 5 U.S.C. 554, 556, 557, 3105 e 7521 (Administrative Procedure Act) ↗</a> · <a href=\"https://www.supremecourt.gov/opinions/17pdf/585us1r60_8759.pdf\">Supreme Court — Lucia v. SEC, 585 U.S. 237 (2018) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
