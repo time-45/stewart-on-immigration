@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-05",
+ "issue": 98,
+ "en": {
+  "date_long": "Saturday, December 5, 2026",
+  "date_short": "",
+  "lead": {
+   "kicker": "Weekend edition · Rules & Agencies / BIA",
+   "headline": "The Board upholds foreign-policy removal — and claims the power to decide constitutional questions",
+   "deck": "On Thursday, December 4, the Board of Immigration Appeals designated Matter of M-K-M- (30 I&N Dec. 267, Interim Decision #4279) as precedent. The Board held that it has a duty to apply Supreme Court precedent even on constitutional questions, that it may consider constitutional arguments when necessary to resolve an appeal, and that the \"potentially serious adverse foreign policy consequences\" ground of deportability (INA 237(a)(4)(C)) is constitutional as applied. The lawful permanent resident's appeal was dismissed.",
+   "body": [
+    "The case involves a lawful permanent resident charged, on April 14, 2025, with being deportable under INA 237(a)(4)(C)(i) — the foreign-policy ground, under which a noncitizen whose presence the Secretary of State has reasonable ground to believe would have potentially serious adverse foreign policy consequences may be removed. The charge rested on a Secretary of State memorandum. The respondent denied removability, signaled applications for asylum, withholding of removal, and protection under the Convention Against Torture, and challenged the provision's constitutionality, facially and as applied to him.",
+    "The decision settles four points. First, the Board has a duty to apply Supreme Court precedent even where that requires reaching a constitutional question — citing Cooper v. Aaron, that \"the federal judiciary is supreme in the exposition of the law of the Constitution.\" Second, although the Board had previously declined to decide constitutional claims, it now recognizes that it may do so when necessary to resolve an appeal, receding in part from its own earlier precedents. Third, INA 237(a)(4)(C) is not unconstitutional as applied: it does not offend the First Amendment, is not void for vagueness, and is not an improper delegation of legislative power. Fourth, the Secretary of State memorandum was reliable enough to be admitted, with no due-process violation. The appeal dismissed, the removal order to Jordan stands.",
+    "The weight of the precedent lies less in the individual outcome than in what the Board says about its own role: by assuming that it may — and sometimes must — decide constitutional arguments, an administrative tribunal that long disclaimed that authority now takes them head-on. For practitioners the reading is twofold: the foreign-policy ground, rarely invoked for decades and now in growing use, emerges from this round with its constitutionality reaffirmed in the administrative forum; and the strategy of saving the constitutional argument for federal court loses ground, because the Board itself is now willing to hear it."
+   ],
+   "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1475696/dl?inline\">DOJ/EOIR — Matter of M-K-M-, 30 I&amp;N Dec. 267 (BIA 2026), Interim Decision #4279 (full decision) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">DOJ/EOIR — Board precedent decisions, Volume 30 ↗</a>"
+  },
+  "deadlines": [
+   "<strong>In force since 11/30:</strong> the new EB-5 fees (FR 2026-20016) — they turn on the postmark date; keeping the mailing receipt proves which side of the line the case fell on.",
+   "<strong>Wednesday, 12/09 (four days away):</strong> electronic filing becomes mandatory at the Department of Labor's OALJ (FR 2026-22761) — the weekend and Monday, the 8th, are the last margin; leave the account opened and the password tested.",
+   "<strong>Thursday, 12/17:</strong> the final rule on Board of Immigration Appeals appeals takes effect (FR 2026-23320) — the time to appeal drops from 30 to 10 days, for decisions issued on or after that date.",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period closes on the proposed PERM modernization (FR 2026-23370; docket ETA-2026-0133) — the window runs between the holidays.",
+   "<strong>60-day grace period (FR 2026-18631) and deference to prior approvals (FR 2026-20941):</strong> comments closed; both remain in force while DHS has issued no final rule."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Precedent",
+      "tagtype": "final",
+      "title": "Before M-K-M-, the Board had already tightened the \"second chance\" in cancellation of removal",
+      "deck": "The week brought a second Board precedent. In Matter of Mares Villagomez (30 I&N Dec.",
+      "body": [
+       "The week brought a second Board precedent. In Matter of Mares Villagomez (30 I&amp;N Dec. 262, Interim Decision #4278), the Board again reversed a grant of cancellation of removal (INA 240A(b)(1)): two U.S.-citizen children — one in the National Guard — do not, by themselves, amount to the \"exceptional and extremely unusual hardship\" the statute requires of the qualifying relative. Mental-health, economic, and educational difficulties are, in the Board's words, \"common consequences\" of removal, and the burden of proving otherwise falls on the applicant (INA 240(c)(4)(A)(i); 8 CFR 1240.8(d)). The decision reinforces the line of Matter of Monreal and Matter of J-J-G- and keeps the bar for that discretionary relief high. Together with Thursday's foreign-policy ruling, the week shows a Board narrowing, case by case, the margins of those seeking to stay."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/volume-30\">DOJ/EOIR — Matter of Mares Villagomez, 30 I&amp;N Dec. 262 (BIA 2026), Interim Decision #4278 (Board precedent decisions, Volume 30) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "On December 17, appealing a decision to the Board gets shorter",
+      "deck": "On December 17, the DOJ/EOIR final rule rewriting Board of Immigration Appeals practice takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208, and 1240).",
+      "body": [
+       "On December 17, the DOJ/EOIR final rule rewriting Board of Immigration Appeals practice takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208, and 1240). The time to appeal drops from 30 to 10 days — except on the merits of asylum — summary disposition (a single-member order without a reasoned opinion) becomes the default, briefing is 20 simultaneous days with no reply, and any argument not stated in the Notice of Appeal is deemed waived. The backdrop is the backlog: the Board's pending caseload jumped from roughly 35,800 in fiscal 2017 to 325,800 in fiscal 2026. The rule applies to decisions issued on or after December 17 and does not reach appeals already pending — but anyone receiving an immigration judge's decision in the coming weeks should start counting the days by the new clock."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "The new EB-5 fees remain in force — and the postmark decides the price",
+      "deck": "Since November 30 the new fees for the EB-5 investor program have been in force (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). The legal line is the mailing date: the rule's DATES section applies the new amount to any…",
+      "body": [
+       "Since November 30 the new fees for the EB-5 investor program have been in force (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). The legal line is the mailing date: the rule's DATES section applies the new amount to any petition or request postmarked on or after November 30; whoever mailed earlier, with proof, pays the old amount. The increase is steep — a weighted average on the order of 70% across roughly 16,600 filings a year — adds 10% to the Integrity Fund contribution, creates a new Form I-527, and codifies the EB-5 Reform and Integrity Act of 2022. The investment floors did not change: they remain US$1,050,000, or US$800,000 in a targeted employment area (TEA). For any EB-5 filing this early December, keeping the mailing receipt is keeping the proof of which side of the line the case fell on."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (final rule, 91 FR 61940, effective 11/30/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "On Wednesday, electronic filing becomes mandatory in the forum that reviews a denied PERM",
+      "deck": "This coming Wednesday, December 9, electronic filing becomes mandatory at the Department of Labor's Office of Administrative Law Judges (OALJ) (FR 2026-22761; 91 FR 70790; 29 CFR Part 18).",
+      "body": [
+       "This coming Wednesday, December 9, electronic filing becomes mandatory at the Department of Labor's Office of Administrative Law Judges (OALJ) (FR 2026-22761; 91 FR 70790; 29 CFR Part 18). It is the forum where an appeal from a denied labor certification (PERM) goes — decided by the Board of Alien Labor Certification Appeals, the BALCA — and also the forum for wage and working-condition enforcement actions in H-1B, H-2A, and H-2B. The rule does not touch the merits of any of these cases; it changes how you file, allowing paper only by an exception for good cause shown and for a party without counsel. Because the weekend and Monday, the 8th, are the last margin before the deadline, anyone who practices — or may come to practice — before the OALJ should use those days to open the account, confirm the password, and run a test filing, so that Wednesday's mandate finds the office ready."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (final rule, 91 FR 70790, effective 12/09/2026) ↗</a> · <a href=\"https://www.ecfr.gov/current/title-29/subtitle-A/part-18\">eCFR — 29 CFR Part 18 ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM rewrite hears the public until January 19 — and the window shrinks between the holidays",
+      "deck": "The public comment period remains open on the biggest overhaul of labor certification in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The public comment period remains open on the biggest overhaul of labor certification in twenty years (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). It is a proposed rule — nothing has changed yet, and 20 CFR Part 656 remains entirely in force — but the final text will grow out of what is said now. Four changes organize the proposal: replacing the printed newspaper ad with a single electronic recruitment of at least 90 days; creating a two-year bar for an employer that has laid off U.S. workers in the same or a similar occupation at the location, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminating Schedule A, which today waives the labor market test for nurses, physical therapists, and individuals of exceptional ability; and moving the entire process online. The deadline to comment, through regulations.gov, runs to Tuesday, January 19, 2027 — but the practical count is shorter, because the year-end recess eats much of the working time of anyone who must draft a substantive comment. Those who mean to shape the text should start the draft now."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that narrow the net for those who lose a job await a final rule",
+      "deck": "Two DHS projects that would weaken the protection of workers in work visas have already closed comments and await final action — and until then neither has any effect: today's rules still govern.",
+      "body": [
+       "Two DHS projects that would weaken the protection of workers in work visas have already closed comments and await final action — and until then neither has any effect: today's rules still govern. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comments closed November 10). That cushion, set out in 8 CFR 214.1(l)(2), gives those in H-1B, L-1, O-1, E, or TN up to 60 days — or the end of the validity period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure, without falling out of status on day one. The second would remove the deference USCIS now gives to its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comments closed November 13): in practice, each renewal could be re-examined from scratch, even with no change in facts. For the skilled worker, the message is heightened caution at every job transition and every renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Where the \"foreign-policy\" ground of removal comes from",
+      "deck": "The precedent that leads this edition turns on a ground of deportability that, for decades, almost no one saw in action. It was not in the early immigration codes: it was born with the Immigration Act of 1990 (Pub.",
+      "body": [
+       "The precedent that leads this edition turns on a ground of deportability that, for decades, almost no one saw in action. It was not in the early immigration codes: it was born with the Immigration Act of 1990 (Pub. L. 101-649), which added both an inadmissibility ground (today INA 212(a)(3)(C)) and a deportation ground for adverse foreign-policy consequences. The 1996 reform, IIRIRA, renumbered the deportation provision from former INA 241(a)(4)(C) to the current 237(a)(4)(C). The mechanism is unusual: the statute hands the Secretary of State the judgment of whether a noncitizen's presence would have \"potentially serious adverse foreign policy consequences,\" and that judgment becomes the basis for removal.",
+       "Because it is so rare, the provision generated almost no case law. The landmark came in the 1990s, when the Board, in Matter of Ruiz-Massieu, first faced constitutional attacks on the ground. What makes Thursday's precedent significant is the return of those same questions — adequate notice, vagueness, separation of powers, the First Amendment — at a moment when the foreign-policy ground has ceased to be a museum piece and is in use again. Today's edition shows the Board answering them head-on, and upholding the provision. Understanding its origin explains why the dispute is, at bottom, as old as the bridge Congress built in 1990 between foreign policy and immigration law."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/8/1227\">govinfo — 8 U.S.C. 1227(a)(4)(C) (foreign-policy ground; source notes Pub. L. 101-649 and Pub. L. 104-208) ↗</a> · <a href=\"https://www.justice.gov/eoir/media/1475696/dl?inline\">DOJ/EOIR — Matter of M-K-M-, 30 I&amp;N Dec. 267 (BIA 2026), discussing Matter of Ruiz-Massieu ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Sábado, 5 de dezembro de 2026",
+  "date_short": "05/12/2026",
+  "lead": {
+   "kicker": "Edição de fim de semana · Regras & Agências / BIA",
+   "headline": "O Board sustenta a deportação por razão de política externa — e reivindica o poder de decidir questões constitucionais",
+   "deck": "Na quinta-feira, 4 de dezembro, o Board of Immigration Appeals designou como precedente o Matter of M-K-M- (30 I&N Dec. 267, Interim Decision #4279). O colegiado decidiu que tem o dever de aplicar a jurisprudência da Suprema Corte mesmo em matéria constitucional, que pode examinar argumentos constitucionais quando necessário para resolver o recurso, e que o fundamento de deportabilidade por \"potenciais consequências adversas sérias para a política externa\" (INA 237(a)(4)(C)) é constitucional tal como aplicado ao caso. O recurso do residente permanente foi negado.",
+   "body": [
+    "O caso trata de um residente permanente legal acusado, em 14 de abril de 2025, de ser deportável sob o INA 237(a)(4)(C)(i) — o chamado fundamento de política externa, pelo qual um estrangeiro cuja presença o Secretário de Estado tenha motivo razoável para crer que traria sérias consequências adversas à política externa dos Estados Unidos pode ser removido. A acusação se apoiava num memorando do Secretário de Estado. O residente negou a deportabilidade, sinalizou pedidos de asilo, retenção de remoção e proteção sob a Convenção Contra a Tortura, e atacou a constitucionalidade do dispositivo, de forma facial e tal como aplicado a ele.",
+    "A decisão fixa quatro pontos. Primeiro, o Board tem o dever de aplicar os precedentes da Suprema Corte, ainda que isso exija enfrentar uma questão constitucional — citando Cooper v. Aaron, para quem \"o Judiciário federal é supremo na exposição do direito da Constituição\". Segundo, embora o Board devesse, até aqui, abster-se de decidir questões constitucionais, ele passa a reconhecer que pode fazê-lo quando necessário para julgar o recurso, afastando-se em parte de precedentes próprios anteriores. Terceiro, o INA 237(a)(4)(C) não é inconstitucional tal como aplicado: não viola a Primeira Emenda, não é vago a ponto de faltar aviso adequado e não representa delegação indevida de poder legislativo. Quarto, o memorando do Secretário de Estado era confiável o bastante para ser admitido, sem violação do devido processo. Negado o recurso, manteve-se a ordem de remoção para a Jordânia.",
+    "O peso do precedente está menos no desfecho individual e mais no que o Board afirma sobre o seu próprio papel: ao assumir que pode — e por vezes deve — decidir argumentos constitucionais, um tribunal administrativo que tradicionalmente se dizia sem essa competência passa a enfrentá-los de frente. Para o advogado, a leitura prática é dupla: o fundamento de política externa, raramente invocado ao longo de décadas e agora em uso crescente, sai desta rodada com sua constitucionalidade reafirmada no foro administrativo; e a estratégia de guardar o argumento constitucional apenas para a corte federal perde terreno, porque o próprio Board agora se dispõe a apreciá-lo."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1475696/dl?inline\">DOJ/EOIR — Matter of M-K-M-, 30 I&amp;N Dec. 267 (BIA 2026), Interim Decision #4279 (decisão na íntegra) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">DOJ/EOIR — Precedentes do Board, Volume 30 ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Em vigor desde 30/11:</strong> as novas taxas do EB-5 (FR 2026-20016) — valem pela data do carimbo do correio; guardar o recibo de postagem prova de que lado da linha o processo caiu.",
+   "<strong>Quarta-feira, 09/12 (faltam quatro dias):</strong> o protocolo eletrônico passa a ser obrigatório na OALJ do Departamento do Trabalho (FR 2026-22761) — o fim de semana e a segunda-feira, 8, são a última margem; deixe o cadastro aberto e a senha testada.",
+   "<strong>Quinta-feira, 17/12:</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias, para decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a proposta de modernização do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Período de graça de 60 dias (FR 2026-18631) e deferência às aprovações anteriores (FR 2026-20941):</strong> comentários encerrados; ambos seguem em vigor enquanto o DHS não publica regra final."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Precedente",
+      "tagtype": "final",
+      "title": "Antes de M-K-M-, o Board já havia estreitado a \"segunda chance\" no cancelamento de remoção",
+      "deck": "A semana trouxe um segundo precedente do Board. No Matter of Mares Villagomez (30 I&N Dec.",
+      "body": [
+       "A semana trouxe um segundo precedente do Board. No Matter of Mares Villagomez (30 I&amp;N Dec. 262, Interim Decision #4278), o colegiado voltou a reverter a concessão de cancelamento de remoção (INA 240A(b)(1)): dois filhos cidadãos — um deles na Guarda Nacional — não configuram, por si, o \"sofrimento excepcional e extremamente incomum\" que a lei exige do parente qualificado. Dificuldades de saúde mental, de economia e de educação são, nas palavras do Board, \"consequências comuns\" da remoção, e o ônus de provar o contrário é do requerente (INA 240(c)(4)(A)(i); 8 CFR 1240.8(d)). A decisão reforça a linha de Matter of Monreal e de Matter of J-J-G- e mantém alta a régua desse alívio discricionário. Junto com o precedente de ontem sobre política externa, a semana mostra um Board que vem estreitando, caso a caso, as margens de quem tenta permanecer."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/volume-30\">DOJ/EOIR — Matter of Mares Villagomez, 30 I&amp;N Dec. 262 (BIA 2026), Interim Decision #4278 (Precedentes do Board, Volume 30) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Em 17 de dezembro, recorrer de uma decisão no Board fica mais curto",
+      "deck": "Entra em vigor em 17 de dezembro a regra final do DOJ/EOIR que reescreve a apelação no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240).",
+      "body": [
+       "Entra em vigor em 17 de dezembro a regra final do DOJ/EOIR que reescreve a apelação no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240). O prazo para recorrer cai de 30 para 10 dias — salvo o mérito de asilo —, a dispensa sumária (decisão por um único membro, sem opinião fundamentada) passa a ser o padrão, o briefing fica em 20 dias simultâneos sem réplica, e o argumento que não constar do Notice of Appeal considera-se renunciado. O pano de fundo é o acúmulo: o estoque do Board saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026. A norma vale para as decisões proferidas a partir de 17 de dezembro, sem retroagir aos recursos já pendentes — mas quem receber uma decisão de juiz de imigração nas próximas semanas deve passar a contar os dias pelo relógio novo."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "As novas taxas do EB-5 seguem valendo — e quem decide o preço é o carimbo do correio",
+      "deck": "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a…",
+      "body": [
+       "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a qualquer petição ou pedido com carimbo do correio em 30 de novembro ou depois; quem postou antes, com comprovante, paga o valor antigo. O reajuste é expressivo — alta média ponderada da ordem de 70% sobre cerca de 16.600 protocolos por ano —, acrescenta 10% à contribuição ao Integrity Fund, cria um novo Formulário I-527 e codifica o EB-5 Reform and Integrity Act de 2022. Os pisos de investimento não mudaram: seguem em US$ 1.050.000, ou US$ 800.000 em área-alvo de emprego (TEA). Para qualquer protocolo de EB-5 neste início de dezembro, guardar o recibo de postagem é guardar a prova de que lado da linha o processo caiu."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (regra final, 91 FR 61940, vigente 30/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Na quarta-feira, o protocolo eletrônico vira obrigatório no foro que julga o PERM negado",
+      "deck": "Na próxima quarta-feira, 9 de dezembro, torna-se obrigatório o protocolo eletrônico no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18).",
+      "body": [
+       "Na próxima quarta-feira, 9 de dezembro, torna-se obrigatório o protocolo eletrônico no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18). É o foro para onde vai o recurso de uma certificação de trabalho (PERM) negada por um Certifying Officer — julgado pelo Board of Alien Labor Certification Appeals, o BALCA — e também o das ações de fiscalização de salário e de condições de trabalho em H-1B, H-2A e H-2B. A regra não mexe no mérito de nenhum desses processos; muda a forma de protocolar, admitindo o papel apenas em exceção por justa causa comprovada e para a parte sem advogado. Como o fim de semana e a segunda-feira, 8, são a última margem antes do prazo, quem atua — ou pode vir a atuar — perante o OALJ deve usar esses dias para abrir o cadastro, confirmar a senha e fazer um protocolo de teste, de modo que a obrigatoriedade de quarta encontre o escritório pronto."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (regra final, 91 FR 70790, vigente 09/12/2026) ↗</a> · <a href=\"https://www.ecfr.gov/current/title-29/subtitle-A/part-18\">eCFR — 29 CFR Parte 18 ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reescrita do PERM ouve o público até 19 de janeiro — e a janela encolhe entre os feriados",
+      "deck": "Segue aberta a consulta pública sobre a maior revisão da certificação de trabalho em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "Segue aberta a consulta pública sobre a maior revisão da certificação de trabalho em vinte anos (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). É uma regra proposta — nada mudou ainda, e o 20 CFR Parte 656 continua inteiro em vigor —, mas o texto final nascerá do que for dito agora. Quatro mudanças organizam a proposta: substituir o anúncio em jornal impresso por um único recrutamento eletrônico de pelo menos 90 dias; criar uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação ou em ocupação semelhante no local, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminar a Schedule A, que hoje dispensa o teste de mercado para enfermeiros, fisioterapeutas e profissionais de habilidade excepcional; e mover todo o processo para o ambiente eletrônico. O prazo para comentar, pelo regulations.gov, vai até terça-feira, 19 de janeiro de 2027 — mas a conta prática é mais curta, porque o recesso de fim de ano come boa parte dos dias úteis de quem precisa redigir um comentário fundamentado. Quem pretende influenciar o texto deve começar o rascunho agora."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego aguardam regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam…",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comentários encerrados em 10 de novembro). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída, sem cair em situação irregular já no primeiro dia. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comentários encerrados em 13 de novembro): na prática, cada renovação poderia ser reexaminada do zero, mesmo sem mudança de fatos. Para o trabalhador qualificado, a mensagem é de cautela redobrada em cada transição de emprego e em cada renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "De onde vem a deportação por \"razão de política externa\"",
+      "deck": "O precedente que lidera esta edição gira em torno de um fundamento de deportabilidade que, por décadas, quase ninguém via em ação.",
+      "body": [
+       "O precedente que lidera esta edição gira em torno de um fundamento de deportabilidade que, por décadas, quase ninguém via em ação. Ele não existia nos primeiros códigos de imigração: nasceu com o Immigration Act of 1990 (Pub. L. 101-649), que acrescentou à lei tanto um fundamento de inadmissibilidade (hoje INA 212(a)(3)(C)) quanto um de deportação por consequências adversas à política externa. A reforma de 1996, o IIRIRA, renumerou o dispositivo de deportação de antigo INA 241(a)(4)(C) para o atual 237(a)(4)(C). A engrenagem é incomum: a lei entrega ao Secretário de Estado o juízo sobre se a presença de um estrangeiro traria \"potenciais consequências adversas sérias para a política externa\", e esse juízo vira a base da remoção.",
+       "Por ser tão raro, o dispositivo quase não gerou jurisprudência. O marco veio ainda nos anos 1990, quando o Board, no caso Matter of Ruiz-Massieu, enfrentou os primeiros ataques à constitucionalidade do fundamento. O que torna o precedente de ontem relevante é o reencontro com essas mesmas perguntas — notificação adequada, vagueza, separação de poderes, Primeira Emenda — num momento em que o fundamento de política externa deixou de ser peça de museu e voltou a ser usado. A edição de hoje mostra o Board respondendo a elas de frente, e sustentando o dispositivo. Entender sua origem explica por que a disputa é, no fundo, tão antiga quanto a ponte que o Congresso construiu em 1990 entre a política externa e a lei de imigração."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/8/1227\">govinfo — 8 U.S.C. 1227(a)(4)(C) (fundamento de política externa; notas de origem Pub. L. 101-649 e Pub. L. 104-208) ↗</a> · <a href=\"https://www.justice.gov/eoir/media/1475696/dl?inline\">DOJ/EOIR — Matter of M-K-M-, 30 I&amp;N Dec. 267 (BIA 2026), que discute Matter of Ruiz-Massieu ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
