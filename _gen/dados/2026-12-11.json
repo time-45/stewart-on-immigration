@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-11",
+ "issue": 104,
+ "en": {
+  "date_long": "Friday, December 11, 2026",
+  "date_short": "12/11/2026",
+  "lead": {
+   "kicker": "Weekday · Rules & Agencies",
+   "headline": "In six days, the window to appeal to the Board gets three times shorter",
+   "deck": "The final rule that rewrites appeals at the Board of Immigration Appeals takes effect next Thursday, December 17: the deadline to appeal an immigration judge's decision drops from 30 days to 10, and summary dismissal — a one-member decision with no reasoned opinion — becomes the default. The rule is prospective, applying to decisions issued on or after that date (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208, and 1240).",
+   "body": [
+    "The Board of Immigration Appeals is the body that reviews immigration judges' decisions — the administrative tribunal where someone who lost at the first level still wants to contest a removal order, a denied asylum claim, a bond denial. For most cases, appealing to it is the mandatory step before any door in the federal courts opens. The Department of Justice's final rule, through EOIR, rewrites how that appeal is taken — and makes it faster and leaner.",
+    "The change with the greatest practical effect is the clock: the deadline to file the appeal drops from 30 days to 10, except on the merits of asylum. Add to that that summary dismissal — a decision by a single Board member, with no reasoned opinion — stops being the exception and becomes the default; that the parties now brief simultaneously within 20 days, with no reply; and that any argument not identified in the Notice of Appeal is deemed waived. The backdrop is the backlog: the Board's pending caseload jumped from roughly 35,800 in fiscal year 2017 to 325,800 in fiscal year 2026, and the rule is presented as a response to that queue.",
+    "The rule does not apply retroactively: it reaches only decisions issued on or after December 17, leaving appeals already pending untouched. But anyone who receives an immigration judge's decision in the coming days must start counting by the new clock. Ten days run fast, especially when one must find a lawyer, assemble the record, and draft an appeal that can no longer hold an argument back for later. The margin to hesitate, once a month, is now barely more than a week."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Thursday, 12/17 (in six days):</strong> the final rule on appeals to the Board of Immigration Appeals takes effect (FR 2026-23320) — the appeal deadline drops from 30 days to 10 and summary dismissal becomes the default, for decisions issued on or after that date.",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period for the proposed PERM overhaul closes (FR 2026-23370; docket ETA-2026-0133) — the window runs between the holidays.",
+   "<strong>Since 12/09:</strong> electronic filing is mandatory at the Department of Labor's OALJ (FR 2026-22761) — the forum for denied PERM/BALCA cases and for H-1B/H-2A/H-2B wage enforcement; paper is now the exception.",
+   "<strong>In force since 11/30:</strong> the new EB-5 fees (FR 2026-20016) — they apply by postmark date; keeping the mailing receipt proves which side of the line the case fell on.",
+   "<strong>60-day grace period (FR 2026-18631) and deference to prior approvals (FR 2026-20941):</strong> comments closed; both remain in force while DHS has not issued a final rule."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "The new EB-5 fees remain in force — and the postmark decides the price",
+      "deck": "The new fees for the EB-5 immigrant investor program have been in force since November 30 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93).",
+      "body": [
+       "The new fees for the EB-5 immigrant investor program have been in force since November 30 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). The legal line is the mailing date: the rule's DATES section applies the new amount to any petition or request postmarked on or after November 30; whoever mailed earlier, with proof, pays the old amount. The adjustment is steep — a weighted average increase on the order of 70% across roughly 16,600 filings a year — adds 10% to the Integrity Fund contribution, creates a new Form I-527, and codifies the EB-5 Reform and Integrity Act of 2022. The investment thresholds did not change: they remain US$1,050,000, or US$800,000 in a targeted employment area (TEA). For any EB-5 filing this month, keeping the mailing receipt is keeping the proof of which side of the line the case fell on."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (final rule, 91 FR 61940, effective 11/30/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "Third business day under the new routine: the forum that decides denied PERM cases now files electronically only",
+      "deck": "Since Wednesday, December 9, filing with the Department of Labor's Office of Administrative Law Judges (OALJ) has been, as a rule, electronic only (FR 2026-22761; 91 FR 70790; 29 CFR Part 18).",
+      "body": [
+       "Since Wednesday, December 9, filing with the Department of Labor's Office of Administrative Law Judges (OALJ) has been, as a rule, electronic only (FR 2026-22761; 91 FR 70790; 29 CFR Part 18). Today is the third business day under the new routine. This is the forum to which an appeal from a denied labor certification rises — where the Board of Alien Labor Certification Appeals (BALCA) decides — and where wage-enforcement actions in H-1B, H-2A, and H-2B are litigated. Paper has not disappeared, but it has become the exception: admitted only for demonstrated good cause and for a party proceeding without a lawyer. Nothing on the merits of any case changes; what changes is the front door. For anyone who may have to appeal a denied PERM, the operational message still holds — confirm that the system registration is active and that the login and password work, so as not to learn the tool on the day the deadline falls due."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (final rule, 91 FR 70790, effective 12/09/2026) ↗</a> · <a href=\"https://www.ecfr.gov/current/title-29/subtitle-A/part-18\">eCFR — 29 CFR Part 18 ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul is still open for comment — and the window shrinks between the holidays",
+      "deck": "The largest rewrite of labor certification in twenty years remains open for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest rewrite of labor certification in twenty years remains open for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force: 20 CFR Part 656 remains fully in effect until a final rule is issued. The proposal would retire the Sunday print newspaper advertisement, replacing it with a single electronic recruitment of at least 90 days; create a two-year bar for an employer that has laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminate Schedule A; and move the entire process online. The calendar is shorter than it looks — the year-end recess consumes the business days of anyone who must draft a reasoned comment. Those who mean to shape the rule should have the draft ready before the holidays and file it through regulations.gov."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that narrow the safety net for those who lose a job await a final rule",
+      "deck": "Two DHS projects that would weaken the protection of those on work visas have already closed comments and await a final action — and until then, neither has any effect: today's rules still apply.",
+      "body": [
+       "Two DHS projects that would weaken the protection of those on work visas have already closed comments and await a final action — and until then, neither has any effect: today's rules still apply. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comments closed November 10). That cushion, set out in 8 CFR 214.1(l)(2), gives a worker in H-1B, L-1, O-1, E, or TN up to 60 days — or the end of the status period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure, without falling out of status on day one. The second would remove the deference USCIS currently gives to its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comments closed November 13): in practice, each renewal could be re-examined from scratch, even with no change in the facts. For the skilled worker, the message is one of redoubled caution at every job transition and every renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The door only the Board can open",
+      "deck": "Why does a ten-day deadline at the Board matter beyond the Board itself? Because, in the architecture of immigration law, the administrative appeal is not a mere formality: it is the key to the courthouse.",
+      "body": [
+       "Why does a ten-day deadline at the Board matter beyond the Board itself? Because, in the architecture of immigration law, the administrative appeal is not a mere formality: it is the key to the courthouse. The statute says, in express terms, that a federal court may review a removal order only after the noncitizen has exhausted \"all administrative remedies available to the alien as of right\" (INA 242(d)(1); 8 U.S.C. 1252(d)(1)). In plain terms: whoever fails to bring an argument to the Board in time may lose, along with the deadline, the only bridge to having a real court — an Article III court — examine it.",
+       "That exhaustion has a grammar of its own, which the Supreme Court recently redrew. In Santos-Zacaria v. Garland, 598 U.S. 411 (2023), the Court held that the requirement of 1252(d)(1) is not \"jurisdictional\" — not a barrier the court raises on its own — but a claims-processing rule: mandatory when the opposing party invokes it, and satisfied by what was in fact available to the noncitizen as of right, without requiring that he seek discretionary relief. It is the same family of rule the Board itself applied, weeks ago, to the appeal deadline in Matter of Gomez Pacheco: a deadline that does not yield to equity, but that is also not jurisdictional.",
+       "Hence the weight of the calendar that changes on December 17. Shortening the appeal window from thirty days to ten does not touch only the Board's routine; it touches the antechamber of the courts. An argument not raised in time, or in the right form, tends not to count as exhausted — and what is not exhausted at the Board usually does not reach the federal courts. When the window was a month, there was slack to correct course; with ten days, the decision to appeal, and to appeal well, must be nearly immediate. The courthouse door is still there; what shrinks is the time to reach it."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/8/1252\">govinfo — 8 U.S.C. 1252(d) (exhaustion of administrative remedies) ↗</a> · <a href=\"https://www.supremecourt.gov/opinions/22pdf/21-1436_n6io.pdf\">Supreme Court — Santos-Zacaria v. Garland, 598 U.S. 411 (2023) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 (final rule on BIA appeals, effective 12/17/2026) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Sexta-feira, 11 de dezembro de 2026",
+  "date_short": "11/12/2026",
+  "lead": {
+   "kicker": "Dia útil · Regras & Agências",
+   "headline": "Daqui a seis dias, o prazo para recorrer no Board fica três vezes mais curto",
+   "deck": "Entra em vigor na próxima quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals: o prazo para recorrer de uma decisão de juiz de imigração cai de 30 para 10 dias e a dispensa sumária — decisão por um único membro, sem opinião fundamentada — passa a ser o padrão. A norma é prospectiva, valendo para as decisões proferidas dessa data em diante (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240).",
+   "body": [
+    "O Board of Immigration Appeals é a instância que revê as decisões dos juízes de imigração — o tribunal administrativo para onde sobe quem perdeu no primeiro grau e ainda quer discutir a ordem de remoção, uma negativa de asilo, um indeferimento de fiança. Recorrer a ele é, para a maioria dos casos, o passo obrigatório antes de qualquer porta no Judiciário. A regra final do Departamento de Justiça, por meio do EOIR, reescreve como esse recurso se faz — e o faz mais rápido e mais enxuto.",
+    "A mudança de maior efeito prático é o relógio: o prazo para apresentar o recurso cai de 30 para 10 dias, ressalvado o mérito de asilo. Some-se a isso que a dispensa sumária — a decisão de um só membro do Board, sem opinião fundamentada — deixa de ser exceção e vira o padrão; que as partes passam a apresentar as razões em 20 dias simultâneos, sem réplica; e que o argumento não indicado no Notice of Appeal considera-se renunciado. O pano de fundo é o acúmulo: o estoque de casos do Board saltou de cerca de 35,8 mil no exercício de 2017 para 325,8 mil no de 2026, e a norma é apresentada como resposta a essa fila.",
+    "A regra não retroage: só alcança as decisões proferidas a partir de 17 de dezembro, sem tocar nos recursos já pendentes. Mas quem receber uma decisão de juiz de imigração nos próximos dias precisa passar a contar pelo relógio novo. Dez dias correm depressa, sobretudo quando é preciso encontrar advogado, reunir o processo e redigir um recurso que já não pode guardar argumento para depois. A margem para hesitar, que antes era de um mês, agora é de pouco mais de uma semana."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Quinta-feira, 17/12 (em seis dias):</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias e a dispensa sumária vira o padrão, para as decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Desde 09/12:</strong> o protocolo eletrônico é obrigatório na OALJ do Departamento do Trabalho (FR 2026-22761) — foro do PERM negado/BALCA e da fiscalização H-1B/H-2A/H-2B; o papel passou a ser exceção.",
+   "<strong>Em vigor desde 30/11:</strong> as novas taxas do EB-5 (FR 2026-20016) — valem pela data do carimbo do correio; guardar o recibo de postagem prova de que lado da linha o processo caiu.",
+   "<strong>Período de graça de 60 dias (FR 2026-18631) e deferência às aprovações anteriores (FR 2026-20941):</strong> comentários encerrados; ambos seguem em vigor enquanto o DHS não publica regra final."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "As novas taxas do EB-5 seguem valendo — e quem decide o preço é o carimbo do correio",
+      "deck": "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a…",
+      "body": [
+       "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a qualquer petição ou pedido com carimbo do correio em 30 de novembro ou depois; quem postou antes, com comprovante, paga o valor antigo. O reajuste é expressivo — alta média ponderada da ordem de 70% sobre cerca de 16.600 protocolos por ano —, acrescenta 10% à contribuição ao Integrity Fund, cria um novo Formulário I-527 e codifica o EB-5 Reform and Integrity Act de 2022. Os pisos de investimento não mudaram: seguem em US$ 1.050.000, ou US$ 800.000 em área-alvo de emprego (TEA). Para qualquer protocolo de EB-5 neste mês, guardar o recibo de postagem é guardar a prova de que lado da linha o processo caiu."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (regra final, 91 FR 61940, vigente 30/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Terceiro dia útil sob a nova rotina: o foro que julga o PERM negado só protocola por via eletrônica",
+      "deck": "Desde quarta-feira, 9 de dezembro, protocolar no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho passou a ser, como norma, apenas eletrônico (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18).",
+      "body": [
+       "Desde quarta-feira, 9 de dezembro, protocolar no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho passou a ser, como norma, apenas eletrônico (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18). Hoje é o terceiro dia útil sob a nova rotina. É o foro para onde sobe o recurso de uma certificação de trabalho negada — onde o Board of Alien Labor Certification Appeals (BALCA) decide — e onde correm as ações de fiscalização de salário em H-1B, H-2A e H-2B. O papel não desapareceu, mas virou exceção: só é admitido por justa causa comprovada e para a parte que atua sem advogado. Nada no mérito de qualquer processo muda; o que muda é a porta de entrada. Para quem pode ter de recorrer de um PERM negado, o recado operacional segue valendo — confirmar que o cadastro no sistema está ativo e que login e senha funcionam, para não aprender a ferramenta no dia em que o prazo vence."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (regra final, 91 FR 70790, vigente 09/12/2026) ↗</a> · <a href=\"https://www.ecfr.gov/current/title-29/subtitle-A/part-18\">eCFR — 29 CFR Parte 18 ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora: o 20 CFR Parte 656 segue inteiro em vigor até que uma regra final nasça. A proposta aposentaria o anúncio impresso de domingo em jornal, trocando-o por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite para o ambiente eletrônico. O calendário é mais curto do que parece — o recesso de fim de ano consome os dias úteis de quem precisa redigir um comentário fundamentado. Quem pretende influenciar a norma deve ter o rascunho pronto antes das festas e protocolá-lo pelo regulations.gov."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego aguardam regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam…",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comentários encerrados em 10 de novembro). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída, sem cair em situação irregular já no primeiro dia. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comentários encerrados em 13 de novembro): na prática, cada renovação poderia ser reexaminada do zero, mesmo sem mudança de fatos. Para o trabalhador qualificado, a mensagem é de cautela redobrada em cada transição de emprego e em cada renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "A porta que só o Board abre",
+      "deck": "Por que um prazo de dez dias no Board importa para além do próprio Board? Porque, na arquitetura da lei de imigração, o recurso administrativo não é um mero formalismo: é a chave do Judiciário.",
+      "body": [
+       "Por que um prazo de dez dias no Board importa para além do próprio Board? Porque, na arquitetura da lei de imigração, o recurso administrativo não é um mero formalismo: é a chave do Judiciário. A lei diz, em texto expresso, que um tribunal federal só pode rever uma ordem de remoção depois que o estrangeiro houver esgotado \"todos os recursos administrativos disponíveis como direito\" (INA 242(d)(1), 8 U.S.C. 1252(d)(1)). Em tradução prática: quem não leva o argumento ao Board em tempo pode perder, com o prazo, a única ponte para que um juiz de verdade — do Judiciário — venha a examiná-lo.",
+       "Esse esgotamento tem uma gramática própria, que a Suprema Corte redesenhou há pouco. Em Santos-Zacaria v. Garland, 598 U.S. 411 (2023), a Corte decidiu que a exigência do 1252(d)(1) não é \"jurisdicional\" — não é uma barreira que o tribunal levanta sozinho —, mas uma regra de processamento de pleitos (claims-processing rule): obrigatória quando a parte adversa a invoca, e satisfeita por aquilo que de fato estava disponível ao estrangeiro como direito, sem exigir que ele peça providências discricionárias. É a mesma família de regra que o próprio Board aplicou, semanas atrás, ao prazo de recurso em Matter of Gomez Pacheco: um prazo que não cede por equidade, mas que também não é jurisdicional.",
+       "Daí a importância do calendário que muda em 17 de dezembro. Encurtar o prazo de recurso de trinta para dez dias não mexe só na rotina do Board; mexe na antessala do Judiciário. O argumento que não for levantado a tempo, ou da forma certa, tende a não ser considerado esgotado — e o que não se esgota no Board costuma não chegar às cortes federais. Quando a janela era de um mês, havia folga para corrigir o rumo; com dez dias, a decisão de recorrer, e de recorrer bem, precisa ser quase imediata. A porta do Judiciário continua lá; o que diminui é o tempo de alcançá-la."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/8/1252\">govinfo — 8 U.S.C. 1252(d) (esgotamento dos recursos administrativos) ↗</a> · <a href=\"https://www.supremecourt.gov/opinions/22pdf/21-1436_n6io.pdf\">Supreme Court — Santos-Zacaria v. Garland, 598 U.S. 411 (2023) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 (regra final dos recursos no BIA, vigente 17/12/2026) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
