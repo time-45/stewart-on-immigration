@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-12",
+ "issue": 105,
+ "en": {
+  "date_long": "Saturday, December 12, 2026",
+  "date_short": "12/12/2026",
+  "lead": {
+   "kicker": "Weekend edition · PERM & Labor Certification",
+   "headline": "The government just raised the wage floor for nearly every PERM and H-1B",
+   "deck": "The Department of Labor issued the final rule rewriting the prevailing-wage table: all four levels move up at once — Level I jumps from the 17th to the 34th percentile, and Level IV goes from the 67th to the 88th. The new math applies to filings submitted on or after February 9, 2027, and reopens nothing already approved (FR 2026-25225; 91 FR 82032; RIN 1205-AC30; 20 CFR Parts 655 and 656).",
+   "body": [
+    "Prevailing wage is the salary floor an employer must offer to sponsor a foreign worker — the anchor of PERM (in the EB-2 and EB-3 categories) and of the Labor Condition Applications that support the H-1B, H-1B1, and E-3 visas. That floor comes from a four-level table, by seniority, computed on the Department's own OEWS wage survey: Level I for the entry role, Level IV for the most experienced. To move the percentiles that define each level is to move, all at once, the cost of nearly every employment-based sponsorship in the country.",
+    "That is exactly what the rule does. Level I is no longer pegged at the OEWS 17th percentile and rises to the 34th; Level II goes from the 34th to the 52nd; Level III, from the 50th to the 70th; and Level IV, from the 67th to the 88th. The sharpest blow is at the entry level, whose percentile roughly doubles — the band where many recent graduates and junior roles sit. The Department grounds the increase in the statutory command that the prevailing wage reflect experience, education, and level of supervision (INA 212(p)(4), 8 U.S.C. 1182(p)(4)), arguing that the old method set floors too low against what comparable U.S. workers earn.",
+    "The rule takes effect on February 9, 2027, and applies only going forward. The new methodology reaches Prevailing Wage Determination (PWD) requests submitted to the OFLC National Processing Center on or after that date, and LCAs filed from then on that use OEWS as the source — but it does not reopen any approved determination, PERM application, or LCA, whether by reopening or supplement. In practice there is a window: a wage determination requested and issued before February 9 carries the old table with it, including on a redetermination or Center Director review. Employers with PERM recruitment to plan have a concrete calendar to measure against."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date.",
+   "<strong>Thursday, 12/17 (in five days):</strong> the final rule on appeals at the Board of Immigration Appeals takes effect (FR 2026-23320) — the appeal deadline falls from 30 to 10 days and summary dismissal becomes the default, for decisions issued on or after that date.",
+   "<strong>Tuesday, 01/19/2027:</strong> comments close on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133) — the window runs between the holidays.",
+   "<strong>In effect since 12/10, through 09/30/2027:</strong> the 64,716 supplemental H-2B visas for fiscal year 2027 (FR 2026-25257) — for employers attesting impending irreparable harm, limited to designated countries, in three allocations.",
+   "<strong>Since 12/11:</strong> Family Reunification Parole terminated for seven countries (FR 2026-25224) — an I-485 received by USCIS on or before 12/11 protects the parole; others receive an individual notice ending it in 60 days.",
+   "<strong>Since 12/09:</strong> electronic filing is mandatory at the Department of Labor's OALJ (FR 2026-22761) — the forum for a denied PERM/BALCA; paper has become the exception.",
+   "<strong>In effect since 11/30:</strong> the new EB-5 fees (FR 2026-20016) — they apply by the postmark date; keeping the mailing receipt proves which side of the line a filing fell on."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "Next Thursday, appealing to the Board gets shorter and more summary",
+      "deck": "On Thursday, December 17, the final rule rewriting appeals at the Board of Immigration Appeals — the body that reviews immigration judges' decisions — takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts…",
+      "body": [
+       "On Thursday, December 17, the final rule rewriting appeals at the Board of Immigration Appeals — the body that reviews immigration judges' decisions — takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208, and 1240). The deadline to appeal a judge's decision falls from 30 to 10 days, except on the merits of asylum; summary dismissal — a single-member decision, with no reasoned opinion — stops being the exception and becomes the default; briefs are now filed within 20 simultaneous days, with no reply; and any argument not stated in the Notice of Appeal is deemed waived. The backdrop is the backlog: the Board's inventory jumped from roughly 35,800 cases in fiscal 2017 to 325,800 in fiscal 2026. The rule is prospective — it reaches only decisions issued on or after December 17, leaving pending appeals untouched — but anyone who receives a decision in the coming days already counts on the new clock."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "The new EB-5 fees still apply — and the postmark decides the price",
+      "deck": "The new fees for the EB-5 investor program have been in effect since November 30 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). The legal line is the mailing date: the rule's DATES section applies the new amount to any…",
+      "body": [
+       "The new fees for the EB-5 investor program have been in effect since November 30 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). The legal line is the mailing date: the rule's DATES section applies the new amount to any petition or request postmarked on or after November 30; anyone who mailed earlier, with proof, pays the old amount. The adjustment is steep — a weighted average increase on the order of 70% across roughly 16,600 filings a year — adds 10% to the Integrity Fund contribution, creates a new Form I-527, and codifies the EB-5 Reform and Integrity Act of 2022. The investment thresholds did not change: they remain US$1,050,000, or US$800,000 in a targeted employment area (TEA)."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (final rule, 91 FR 61940, effective 11/30/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "Paper is now the exception: the forum that decides a denied PERM only takes electronic filing",
+      "deck": "Since Wednesday, December 9, filing at the Department of Labor's Office of Administrative Law Judges (OALJ) is, as a rule, electronic only (FR 2026-22761; 91 FR 70790; 29 CFR Part 18).",
+      "body": [
+       "Since Wednesday, December 9, filing at the Department of Labor's Office of Administrative Law Judges (OALJ) is, as a rule, electronic only (FR 2026-22761; 91 FR 70790; 29 CFR Part 18). This is the forum to which an appeal from a denied labor certification rises — where the Board of Alien Labor Certification Appeals (BALCA) decides — and where wage-enforcement actions in H-1B, H-2A, and H-2B are heard. Paper has not vanished, but it has become the exception: allowed only for established good cause and for a party acting without counsel. Nothing on the merits of any case changes; what changes is the door in. For anyone who may need to appeal a denied PERM, the operational note stands — confirm now that the system registration is active and that login and password work, so no one learns the tool on the day the deadline falls due."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (final rule, 91 FR 70790, effective 12/09/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul is still open for comment — and the window shrinks between the holidays",
+      "deck": "The largest rewrite of labor certification in twenty years remains open for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest rewrite of labor certification in twenty years remains open for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet: 20 CFR Part 656 remains fully in effect until a final rule is born. The proposal would retire the Sunday print newspaper advertisement, replacing it with a single electronic recruitment of at least 90 days; create a two-year bar for an employer that laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminate Schedule A; and move the entire process online. The year-end recess eats into the business days of anyone who must write a reasoned comment — the draft is best finished before the holidays and filed through regulations.gov."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     },
+     {
+      "tag": "Temporary rule",
+      "tagtype": "final",
+      "title": "H-2B: the government releases 64,716 extra visas for fiscal year 2027",
+      "deck": "The Secretary of Homeland Security, in consultation with the Secretary of Labor, exercised the time-limited fiscal year 2027 authority to issue up to 64,716 supplemental H-2B visas, beyond the 66,000 statutory cap (FR…",
+      "body": [
+       "The Secretary of Homeland Security, in consultation with the Secretary of Labor, exercised the time-limited fiscal year 2027 authority to issue up to 64,716 supplemental H-2B visas, beyond the 66,000 statutory cap (FR 2026-25257; 91 FR 82100; RIN 1205-AC35 and 1615-AD27; 8 CFR Part 214 and 20 CFR Part 655). The rule runs from December 10, 2026, through September 30, 2027. The extra visas are reserved for U.S. employers who attest to impending irreparable harm — permanent and severe financial loss — if they cannot secure the workers, and are limited to nationals of designated countries; distribution is in three allocations, by the petitioner's start date of need across the fiscal year. H-2B serves temporary non-agricultural work — landscaping, hospitality, seafood processing, amusement parks, and the like."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY 2027 Numerical Limitation for the H-2B Program (temporary rule, 91 FR 82100, effective 12/10/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "For the H-1B, the entry-level floor rises the most",
+      "deck": "The same prevailing-wage rule that redraws PERM reaches, on the other side, the H-1B, the H-1B1, and the E-3: the LCA that supports those visas attests that the employer will pay at least the prevailing wage, and that…",
+      "body": [
+       "The same prevailing-wage rule that redraws PERM reaches, on the other side, the H-1B, the H-1B1, and the E-3: the LCA that supports those visas attests that the employer will pay at least the prevailing wage, and that floor now comes from the new table (FR 2026-25225; 91 FR 82032). The shift is felt most sharply at Level I, the entry role, whose percentile roughly doubles — from the 17th to the 34th — precisely the band of many early-career H-1B professionals. The change is prospective: it reaches LCAs filed on or after February 9, 2027, that use OEWS as the source, or where the employer did not obtain the wage determination from the NPC before that date. It is worth planning extensions and new LCAs with the turn in mind."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that narrow the safety net for those who lose a job await a final rule",
+      "deck": "Two DHS projects that would weaken protection for workers in work-visa status have already closed for comment and await a final act — and until then, neither has any effect: today's rules still apply.",
+      "body": [
+       "Two DHS projects that would weaken protection for workers in work-visa status have already closed for comment and await a final act — and until then, neither has any effect: today's rules still apply. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comments closed November 10). That cushion, under 8 CFR 214.1(l)(2), gives anyone in H-1B, L-1, O-1, E, or TN up to 60 days — or the end of the status period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure. The second would remove the deference USCIS now gives its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comments closed November 13): in practice, each renewal could be re-examined from scratch, even with no change in facts. The message is redoubled caution at every job transition and renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "Notice",
+      "tagtype": "alert",
+      "title": "DHS ends family reunification parole — and a timely-filed I-485 is what protects you",
+      "deck": "DHS has terminated, as of December 11, the Family Reunification Parole (FRP) programs for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras and their immediate family members — the notice…",
+      "body": [
+       "DHS has terminated, as of December 11, the Family Reunification Parole (FRP) programs for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras and their immediate family members — the notice replaces and supersedes the one of the same title published December 15, 2025 (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Anyone already paroled under FRP whose initial parole period has not yet expired will receive an individual notice stating that parole ends 60 days after the date of the notice, and employment authorization based on that parole is revoked. There is one decisive exception: if the person filed Form I-485 — the adjustment-of-status application — and USCIS received it on or before December 11, 2026, DHS will not terminate the parole. Anyone left without a lawful basis to remain must depart the United States by their parole termination date."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Family Reunification Parole Processes (notice, 91 FR 81505, DHS/USCIS) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The seesaw of percentiles: three tries to reach today's wage levels",
+      "deck": "Why does the prevailing-wage story return, decade after decade, to the same fight? Because the statute never said which number to use.",
+      "body": [
+       "Why does the prevailing-wage story return, decade after decade, to the same fight? Because the statute never said which number to use. The four-level table on which PERM and the H-1B compute the salary floor is administrative, not statutory: the Department of Labor has run it, with the 17th–34th–50th–67th percentiles, since the mid-2000s. What Congress wrote was a criterion, not a figure — that the prevailing wage reflect experience, education, and level of supervision (INA 212(p)(4)). Everything between that criterion and a concrete percentile is a regulatory choice, and therefore contestable.",
+       "This week's rule is the third run at those numbers in a few years — and the rule itself tells the story. In October 2020, an interim final rule raised the four levels to roughly the 45th, 62nd, 78th, and 95th percentiles; federal courts set it aside, not on the merits of the percentiles, but because the Department had skipped public comment without showing the urgency the law requires. In January 2021, a final rule tried again, anchoring Level I near the 35th percentile and Level IV near the 90th, with a phased rollout; it was delayed and never took hold. The table reverted, in both cases, to the old percentiles.",
+       "Now the Department repeats the substance — the 34th, 52nd, 70th, and 88th percentiles — but changes the path: this time there was a notice of proposed rulemaking, a comment window, and a response to the submissions (the NPRM issued on March 27, 2026, 91 FR 15454), precisely the step whose absence sank the 2020 attempt. The underlying legal point is the one that has shadowed the debate from the start: because the statute fixes no percentile, the validity of each rewrite tends to turn less on the number chosen and more on whether the Department followed the process and reasoned its choice. The bill the employer pays changes in February; the legal question beneath it is old."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (final rule, 91 FR 82032; recounts the 2020–2021 history) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-15454\">Federal Register — the NPRM that preceded the rule (91 FR 15454, 03/27/2026) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Sábado, 12 de dezembro de 2026",
+  "date_short": "12/12/2026",
+  "lead": {
+   "kicker": "Edição de fim de semana · PERM & Labor Certification",
+   "headline": "O governo acaba de elevar o salário mínimo de quase todo PERM e H-1B",
+   "deck": "O Departamento do Trabalho publicou a regra final que reescreve a tabela de prevailing wage: os quatro níveis sobem de uma vez — o nível I salta do 17º para o 34º percentil, e o nível IV vai do 67º ao 88º. A conta nova vale para pedidos protocolados a partir de 9 de fevereiro de 2027 e não reabre nada já aprovado (FR 2026-25225; 91 FR 82032; RIN 1205-AC30; 20 CFR Partes 655 e 656).",
+   "body": [
+    "Prevailing wage é o piso salarial que o empregador precisa oferecer para patrocinar um trabalhador estrangeiro — a âncora do PERM (nas categorias EB-2 e EB-3) e das Labor Condition Applications que sustentam os vistos H-1B, H-1B1 e E-3. Esse piso sai de uma tabela de quatro níveis, por senioridade, calculada sobre a pesquisa salarial OEWS do próprio Departamento: o nível I para a vaga de entrada, o nível IV para a mais experiente. Mexer nos percentis que definem cada nível é mexer, de uma só vez, no custo de quase todo patrocínio empregatício do país.",
+    "É exatamente o que a regra faz. O nível I deixa de ser fixado no 17º percentil da OEWS e passa ao 34º; o nível II vai do 34º ao 52º; o nível III, do 50º ao 70º; e o nível IV, do 67º ao 88º. O golpe maior é no nível de entrada, cujo percentil praticamente dobra — a faixa onde se enquadram muitos recém-formados e cargos juniores. O Departamento justifica a alta pelo comando legal de que o salário prevalecente reflita experiência, educação e nível de supervisão (INA 212(p)(4), 8 U.S.C. 1182(p)(4)), sustentando que o método antigo fixava pisos baixos demais diante do que os trabalhadores americanos comparáveis recebem.",
+    "A regra entra em vigor em 9 de fevereiro de 2027 e só vale para a frente. A metodologia nova alcança os pedidos de determinação salarial (PWD) protocolados no National Processing Center da OFLC a partir dessa data e as LCAs apresentadas de lá em diante que usem a OEWS como fonte — mas não reabre determinação, PERM ou LCA já aprovados, nem por reexame nem por suplemento. Na prática, há uma janela: a determinação salarial pedida e emitida antes de 9 de fevereiro carrega consigo a tabela antiga, inclusive em pedido de redeterminação ou revisão do diretor. Quem tem recrutamento de PERM a planejar tem um calendário concreto para medir."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data.",
+   "<strong>Quinta-feira, 17/12 (em cinco dias):</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias e a dispensa sumária vira o padrão, para as decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Em vigor desde 10/12, até 30/09/2027:</strong> as 64.716 vagas H-2B suplementares do ano fiscal de 2027 (FR 2026-25257) — para empregador que atesta dano irreparável iminente, limitadas a países designados, em três alocações.",
+   "<strong>Desde 11/12:</strong> encerrado o Family Reunification Parole para sete países (FR 2026-25224) — o I-485 recebido pelo USCIS até 11/12 protege o parole; os demais recebem aviso individual com término em 60 dias.",
+   "<strong>Desde 09/12:</strong> o protocolo eletrônico é obrigatório na OALJ do Departamento do Trabalho (FR 2026-22761) — foro do PERM negado/BALCA; o papel passou a ser exceção.",
+   "<strong>Em vigor desde 30/11:</strong> as novas taxas do EB-5 (FR 2026-20016) — valem pela data do carimbo do correio; guardar o recibo de postagem prova de que lado da linha o processo caiu."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Na próxima quinta, recorrer no Board fica mais curto e mais sumário",
+      "deck": "Entra em vigor na quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals, a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN…",
+      "body": [
+       "Entra em vigor na quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals, a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240). O prazo para recorrer de uma decisão de juiz cai de 30 para 10 dias, ressalvado o mérito de asilo; a dispensa sumária — decisão de um único membro, sem opinião fundamentada — deixa de ser exceção e vira o padrão; as razões passam a ser apresentadas em 20 dias simultâneos, sem réplica; e o argumento não indicado no Notice of Appeal considera-se renunciado. O pano de fundo é a fila: o estoque do Board saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026. A norma é prospectiva — alcança apenas as decisões proferidas a partir de 17 de dezembro, sem tocar nos recursos pendentes —, mas quem receber decisão nos próximos dias já conta pelo relógio novo."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "As novas taxas do EB-5 seguem valendo — e quem decide o preço é o carimbo do correio",
+      "deck": "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a…",
+      "body": [
+       "Desde 30 de novembro vigoram as novas taxas do programa de investidores EB-5 (FR 2026-20016; 91 FR 61940; RIN 1615-AC93). A linha jurídica é a data de postagem: a seção DATES da regra manda aplicar o novo valor a qualquer petição ou pedido com carimbo do correio em 30 de novembro ou depois; quem postou antes, com comprovante, paga o valor antigo. O reajuste é expressivo — alta média ponderada da ordem de 70% sobre cerca de 16.600 protocolos por ano —, acrescenta 10% à contribuição ao Integrity Fund, cria um novo Formulário I-527 e codifica o EB-5 Reform and Integrity Act de 2022. Os pisos de investimento não mudaram: seguem em US$ 1.050.000, ou US$ 800.000 em área-alvo de emprego (TEA)."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-20016\">Federal Register 2026-20016 — USCIS Employment-Based Immigrant Visa (EB-5) Fees (regra final, 91 FR 61940, vigente 30/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "O papel virou exceção: o foro que julga o PERM negado só protocola por via eletrônica",
+      "deck": "Desde quarta-feira, 9 de dezembro, protocolar no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho passou a ser, como norma, apenas eletrônico (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18).",
+      "body": [
+       "Desde quarta-feira, 9 de dezembro, protocolar no Office of Administrative Law Judges (OALJ) do Departamento do Trabalho passou a ser, como norma, apenas eletrônico (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18). É o foro para onde sobe o recurso de uma certificação de trabalho negada — onde o Board of Alien Labor Certification Appeals (BALCA) decide — e onde correm as ações de fiscalização de salário em H-1B, H-2A e H-2B. O papel não desapareceu, mas virou exceção: só é admitido por justa causa comprovada e para a parte que atua sem advogado. Nada no mérito de qualquer processo muda; o que muda é a porta de entrada. Para quem pode ter de recorrer de um PERM negado, o recado operacional é confirmar agora que o cadastro no sistema está ativo e que login e senha funcionam, para não aprender a ferramenta no dia em que o prazo vence."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure for Administrative Hearings Before the OALJ (regra final, 91 FR 70790, vigente 09/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora ainda: o 20 CFR Parte 656 segue inteiro em vigor até que uma regra final nasça. A proposta aposentaria o anúncio impresso de domingo em jornal, trocando-o por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite para o ambiente eletrônico. O recesso de fim de ano consome os dias úteis de quem precisa redigir um comentário fundamentado — o rascunho convém pronto antes das festas, protocolado pelo regulations.gov."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Regra temporária",
+      "tagtype": "final",
+      "title": "H-2B: o governo libera 64.716 vagas extras para o ano fiscal de 2027",
+      "deck": "O Secretário de Segurança Interna, em consulta com o do Trabalho, exerceu a autoridade temporária do ano fiscal de 2027 para emitir até 64.716 vistos H-2B suplementares, além do teto legal de 66 mil (FR 2026-25257; 91…",
+      "body": [
+       "O Secretário de Segurança Interna, em consulta com o do Trabalho, exerceu a autoridade temporária do ano fiscal de 2027 para emitir até 64.716 vistos H-2B suplementares, além do teto legal de 66 mil (FR 2026-25257; 91 FR 82100; RIN 1205-AC35 e 1615-AD27; 8 CFR Parte 214 e 20 CFR Parte 655). A regra vale de 10 de dezembro de 2026 a 30 de setembro de 2027. As vagas extras são reservadas a empregadores americanos que atestem dano irreparável iminente — perda financeira permanente e grave — caso não consigam os trabalhadores, e ficam limitadas a nacionais de países designados; a distribuição se dá em três alocações, conforme a data de início da necessidade ao longo do ano fiscal. O H-2B atende o trabalho temporário não-agrícola — paisagismo, hotelaria, processamento de pescado, parques e afins."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY 2027 Numerical Limitation for the H-2B Program (regra temporária, 91 FR 82100, vigente 10/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Para o H-1B, o piso da vaga de entrada é o que mais sobe",
+      "deck": "A mesma regra de prevailing wage que redesenha o PERM atinge, do outro lado, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a…",
+      "body": [
+       "A mesma regra de prevailing wage que redesenha o PERM atinge, do outro lado, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a sair da tabela nova (FR 2026-25225; 91 FR 82032). O deslocamento é sentido com mais força no nível I, o da vaga de entrada, cujo percentil quase dobra — do 17º ao 34º —, justamente a faixa de muitos profissionais no início de carreira em H-1B. A mudança é prospectiva: alcança as LCAs apresentadas a partir de 9 de fevereiro de 2027 que tenham a OEWS como fonte, ou em que o empregador não tenha obtido a determinação salarial do NPC antes dessa data. Vale planejar extensões e novas LCAs tendo a virada em conta."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego aguardam regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam…",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comentários encerrados em 10 de novembro). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comentários encerrados em 13 de novembro): na prática, cada renovação poderia ser reexaminada do zero, mesmo sem mudança de fatos. A mensagem é de cautela redobrada em cada transição de emprego e renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Aviso",
+      "tagtype": "alert",
+      "title": "DHS encerra o parole de reunificação familiar — e o I-485 protocolado a tempo é o que protege",
+      "deck": "O DHS encerrou, a partir de 11 de dezembro, os programas de Family Reunification Parole (FRP) para nacionais de Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras e seus familiares imediatos — o aviso…",
+      "body": [
+       "O DHS encerrou, a partir de 11 de dezembro, os programas de Family Reunification Parole (FRP) para nacionais de Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras e seus familiares imediatos — o aviso substitui e supera o de mesmo título publicado em 15 de dezembro de 2025 (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Quem já foi admitido sob o FRP e cujo período inicial de parole ainda não expirou receberá aviso individual informando que o parole termina 60 dias depois da data do aviso, e a autorização de trabalho baseada nesse parole é revogada. Há uma exceção decisiva: se a pessoa protocolou o Formulário I-485 — pedido de ajuste de status — e ele foi recebido pelo USCIS até 11 de dezembro de 2026, o DHS não termina o parole. Quem fica sem base legal para permanecer deve deixar o país até a data de término do seu parole."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Family Reunification Parole Processes (aviso, 91 FR 81505, DHS/USCIS) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "A gangorra dos percentis: três tentativas até os níveis salariais de hoje",
+      "deck": "Por que a notícia do salário prevalecente volta, década após década, à mesma briga? Porque a lei nunca disse qual número usar.",
+      "body": [
+       "Por que a notícia do salário prevalecente volta, década após década, à mesma briga? Porque a lei nunca disse qual número usar. A tabela de quatro níveis sobre a qual o PERM e o H-1B calculam o piso salarial é administrativa, não estatutária: o Departamento do Trabalho a opera, com os percentis 17–34–50–67, desde meados dos anos 2000. O que o Congresso escreveu foi um critério, não uma cifra — que o salário prevalecente reflita experiência, educação e nível de supervisão (INA 212(p)(4)). Tudo o que fica entre esse critério e um percentil concreto é escolha de regulamento, e por isso disputável.",
+       "A regra desta semana é a terceira investida sobre esses números em poucos anos — e a própria regra conta a história. Em outubro de 2020, uma regra interina elevou os quatro níveis a aproximadamente o 45º, 62º, 78º e 95º percentis; tribunais federais a anularam, não pelo mérito dos percentis, mas porque o Departamento dispensara a consulta pública sem demonstrar a urgência exigida por lei. Em janeiro de 2021, uma regra final tentou de novo, ancorando o nível I por volta do 35º percentil e o nível IV perto do 90º, com implantação em etapas; foi adiada e não vingou. A tabela voltou, nos dois casos, aos percentis antigos.",
+       "Agora o Departamento repete a substância — 34º, 52º, 70º e 88º percentis — mas muda o caminho: desta vez houve notícia de regulação proposta, janela de comentários e resposta às contribuições (a NPRM saiu em 27 de março de 2026, 91 FR 15454), justamente o passo cuja falta derrubou a tentativa de 2020. O ponto jurídico de fundo segue o mesmo que ronda a discussão desde o começo: como o estatuto não fixa percentil algum, a validade de cada reescrita tende a depender menos do número escolhido e mais de o Departamento ter seguido o rito e fundamentado a escolha. A conta que o empregador paga muda em fevereiro; a pergunta de direito que a sustenta é antiga."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (regra final, 91 FR 82032; relata o histórico 2020–2021) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-15454\">Federal Register — NPRM que precedeu a regra (91 FR 15454, 27/03/2026) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
