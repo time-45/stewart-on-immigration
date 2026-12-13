@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-13",
+ "issue": 106,
+ "en": {
+  "date_long": "Sunday, December 13, 2026",
+  "date_short": "12/13/2026",
+  "lead": {
+   "kicker": "Weekend edition · Rules & Agencies",
+   "headline": "Two keys fewer: the Attorney General strips immigration judges of the power to pause or end a case",
+   "deck": "In a run of certified decisions issued this weekend, the Attorney General held that an immigration judge has no authority, under the general regulations, to administratively close or to terminate a removal case. The decision overrules Matter of Cruz-Valdez (2021) and Matter of Coronado Acevedo (2022) and declares part of the 2024 docket-management rule inoperative (Matter of F-B-, 30 I&N Dec. 324, A.G. 2026, Interim Decision #4287).",
+   "body": [
+    "Two instruments long underpinned a judge's control over the docket. <em>Administrative closure</em> takes a case off the active calendar without deciding it — an open-ended pause, used while waiting on an outside fact, such as the approval of a family or employment petition that would change the outcome. <em>Termination</em> ends the case outright. Together they were the two tools with which an immigration court could park or remove a case from the line without taking it all the way to a removal order.",
+    "In Matter of F-B-, the Attorney General took up the case and affirmed the Board's refusal to allow those exits by general authority. The reading is textual: neither 8 C.F.R. § 1003.10(b) (an immigration judge's powers) nor 8 C.F.R. § 1240.1(a)(1)(iv) confers, on its own, the authority to administratively close or to terminate — that power, the decision says, would have to come from a specific grant, not from the generic language describing the judge's role. On the same reasoning, the decision declares the 2024 Efficient Case and Docket Management rule (89 Fed. Reg. 46742) inoperative, by force of the Northern District of Texas order in <em>Texas v. Department of Justice</em>.",
+    "The practical effect is direct: until a specific grant says otherwise, a judge cannot, alone, pause a case indefinitely or make it disappear from the docket. Cases that would once have waited in abeyance — pending an I-130 or I-140, a collateral ruling — are more likely to stay active and be decided. It is a change in docket control that falls on everyone who was counting on the time those tools bought, and it lands days before the Board's appeal rule shortens, on Thursday, the window to challenge whatever the judge decides."
+   ],
+   "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1477186/dl?inline\">U.S. Department of Justice, EOIR — Matter of F-B-, 30 I&amp;N Dec. 324 (A.G. 2026), Interim Decision #4287 (decided 12/11/2026) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">EOIR — Volume 30 precedent decisions ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Thursday, 12/17 (in four days):</strong> the final rule on appeals to the Board of Immigration Appeals takes effect (FR 2026-23320) — the appeal window drops from 30 to 10 days and summary affirmance becomes the default, for decisions issued on or after that date.",
+   "<strong>Monday, 01/11/2027:</strong> the parties' briefs are due in Matter of C-H- (Interim Decision #4282), the Attorney General's certification on when a continuance may rest solely on the promise of other relief; amici and reply briefs by 01/25/2027.",
+   "<strong>Tuesday, 01/19/2027:</strong> comments close on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133) — the window runs between the holidays.",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — all four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date.",
+   "<strong>In effect since 12/10, through 09/30/2027:</strong> the 64,716 supplemental H-2B slots for fiscal year 2027 (FR 2026-25257) — for employers attesting imminent irreparable harm, limited to designated countries, in three tranches.",
+   "<strong>Since 12/11:</strong> Family Reunification Parole ended for seven countries (FR 2026-25224) — an I-485 received by USCIS by 12/11 protects the parole; others receive an individualized notice ending in 60 days.",
+   "<strong>Since 12/09:</strong> electronic filing is mandatory at the Labor Department's OALJ (FR 2026-22761) — the forum for denied PERM/BALCA; paper is now the exception.",
+   "<strong>In effect since 11/30:</strong> the new EB-5 fees (FR 2026-20016) — they turn on the postmark date; keep the mailing receipt as proof of which side of the line the case fell."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Precedent",
+      "tagtype": "final",
+      "title": "A refugee who goes wrong is now measured by the broader yardstick of inadmissibility",
+      "deck": "Also this weekend, the Attorney General decided Matter of V-I-, 30 I&N Dec. 305 (A.G.",
+      "body": [
+       "Also this weekend, the Attorney General decided Matter of V-I-, 30 I&amp;N Dec. 305 (A.G. 2026, Interim Decision #4285): a person's initial admission as a refugee under 8 U.S.C. § 1157 is temporary and conditional. After one year, the refugee goes through the inspection and examination for the adjustment contemplated by 8 U.S.C. § 1159; if admission is then denied, he is removable on grounds of <em>inadmissibility</em> — the broader net — rather than on the generally narrower grounds of deportability. The decision overrules Matter of D-K-, 25 I&amp;N Dec. 761 (BIA 2012), insofar as it held otherwise. In practice, a refugee who committed crimes involving moral turpitude after arrival can be reached by the inadmissibility catalog of 8 U.S.C. § 1182, which is wider than the deportability catalog of 8 U.S.C. § 1227."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1477176/dl?inline\">EOIR — Matter of V-I-, 30 I&amp;N Dec. 305 (A.G. 2026), Interim Decision #4285 (decided 12/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Pending",
+      "tagtype": "prop",
+      "title": "The Attorney General will decide when a continuance may rest on the mere promise of other relief",
+      "deck": "In Matter of C-H-, 30 I&N Dec. 302 (A.G.",
+      "body": [
+       "In Matter of C-H-, 30 I&amp;N Dec. 302 (A.G. 2026, Interim Decision #4282), the Attorney General certified the case to himself and invited briefing from the parties and amici on a question that shapes daily life in the immigration courts: under what circumstances, if any, may a judge find good cause to continue a hearing (the <em>continuance</em> of 8 C.F.R. § 1003.29) based solely on the likelihood that the person will obtain, outside the proceeding, relief that would change the result — such as a family petition still pending at USCIS. There is no holding yet: there is the question and a schedule. The parties' briefs are due January 11, 2027; amici and reply briefs, January 25. The answer will say how much breath is left in the continuance as a way to wait for relief that has not yet issued — a sibling of the administrative closure that today's lead decision has just narrowed."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1477161/dl?inline\">EOIR — Matter of C-H-, 30 I&amp;N Dec. 302 (A.G. 2026), Interim Decision #4282 (certification order, 12/11/2026) ↗</a>"
+     },
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "On Thursday, appealing to the Board gets shorter and more summary",
+      "deck": "On Thursday, December 17, the final rule rewriting appeals to the Board of Immigration Appeals — the body that reviews immigration judges' decisions — takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 C.F.R.",
+      "body": [
+       "On Thursday, December 17, the final rule rewriting appeals to the Board of Immigration Appeals — the body that reviews immigration judges' decisions — takes effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 C.F.R. Parts 1003, 1208 and 1240). The time to appeal a judge's decision drops from 30 to 10 days, except on the merits of asylum; summary affirmance — a single-member decision, with no reasoned opinion — ceases to be the exception and becomes the default; briefs are filed within 20 simultaneous days, with no reply; and any argument not identified in the Notice of Appeal is deemed waived. The backdrop is the backlog: the Board's inventory jumped from roughly 35,800 cases in fiscal 2017 to 325,800 in fiscal 2026. The rule is prospective — it reaches only decisions issued on or after December 17 — but anyone receiving a decision in the coming days is already on the new clock, and with the two off-docket exits narrowed by today's lead decision."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     },
+     {
+      "tag": "Precedent",
+      "tagtype": "final",
+      "title": "Asylum: \"children viewed as property\" is not a cognizable social group",
+      "deck": "The Board decided Matter of K-A-V-M- & J-J-V-M-, 30 I&N Dec. 296 (BIA 2026, Interim Decision #4281): the proposed particular social group — \"Salvadoran children viewed as property by virtue of their position in the…",
+      "body": [
+       "The Board decided Matter of K-A-V-M- &amp; J-J-V-M-, 30 I&amp;N Dec. 296 (BIA 2026, Interim Decision #4281): the proposed particular social group — \"Salvadoran children viewed as property by virtue of their position in the relationship\" — and other formulations built on the phrase \"viewed as property\" lack the <em>particularity</em> required to be cognizable in an asylum claim. Asylum on a particular-social-group theory requires a group with clear contours — not an elastic category that turns on the perception of others. Lacking particularity, the ground cannot stand, and the appeal was dismissed as to asylum, withholding of removal, and protection under the Convention Against Torture. The decision reinforces the line that, since Matter of A-C-V-M- (30 I&amp;N Dec. 236), has been tightening the particular-social-group test."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1476771/dl?inline\">EOIR — Matter of K-A-V-M- &amp; J-J-V-M-, 30 I&amp;N Dec. 296 (BIA 2026), Interim Decision #4281 (decided 12/10/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "The rule that lifts the wage floor for almost all PERM and H-1B is now on the calendar",
+      "deck": "The big measure of the week just past still stands, with a date: the final prevailing-wage rule, published Thursday, rewrites the four-tier table on which the wage floor is computed for PERM (EB-2 and EB-3) and for the…",
+      "body": [
+       "The big measure of the week just past still stands, with a date: the final prevailing-wage rule, published Thursday, rewrites the four-tier table on which the wage floor is computed for PERM (EB-2 and EB-3) and for the LCAs that underpin H-1B, H-1B1 and E-3 (FR 2026-25225; 91 FR 82032; RIN 1205-AC30; 20 C.F.R. Parts 655 and 656). All four levels rise at once: Level I leaves the 17th OEWS percentile and moves to the 34th; Level II, from the 34th to the 52nd; Level III, from the 50th to the 70th; and Level IV, from the 67th to the 88th. The Department anchors the increase in the statutory command that the prevailing wage reflect experience, education and supervision (INA 212(p)(4), 8 U.S.C. 1182(p)(4)). It applies only going forward — to prevailing-wage determination requests and OEWS-sourced LCAs filed on or after February 9, 2027 — and reopens nothing already approved. For anyone with PERM recruitment to plan, there is a concrete calendar to measure against."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul is still out for comment — and the window shrinks between the holidays",
+      "deck": "The largest revision of labor certification in twenty years remains out for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest revision of labor certification in twenty years remains out for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet: 20 C.F.R. Part 656 stands whole until a final rule issues. The proposal would retire the Sunday print newspaper advertisement, replacing it with a single electronic recruitment of at least 90 days; create a two-year bar for an employer that laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminate Schedule A; and move the whole process online. The year-end recess eats into the business days of anyone who must write a reasoned comment — the draft is best finished before the holidays, filed through regulations.gov."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     },
+     {
+      "tag": "Temporary rule",
+      "tagtype": "final",
+      "title": "H-2B: the government releases 64,716 extra slots for fiscal year 2027",
+      "deck": "The Secretary of Homeland Security, in consultation with the Secretary of Labor, exercised the fiscal-year-2027 time-limited authority to issue up to 64,716 supplemental H-2B visas, on top of the 66,000 statutory cap…",
+      "body": [
+       "The Secretary of Homeland Security, in consultation with the Secretary of Labor, exercised the fiscal-year-2027 time-limited authority to issue up to 64,716 supplemental H-2B visas, on top of the 66,000 statutory cap (FR 2026-25257; 91 FR 82100; RIN 1205-AC35 and 1615-AD27; 8 C.F.R. Part 214 and 20 C.F.R. Part 655). The rule runs from December 10, 2026 through September 30, 2027. The extra slots are reserved for U.S. employers who attest to imminent irreparable harm — serious, permanent financial loss — if they cannot secure the workers, and are limited to nationals of designated countries; the allocation is split into three tranches by start-date of need across the fiscal year. H-2B covers temporary non-agricultural work — landscaping, hospitality, seafood processing, parks and the like."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY 2027 Numerical Limitation for the H-2B Program (temporary rule, 91 FR 82100, effective 12/10/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Final rule",
+      "tagtype": "final",
+      "title": "For H-1B, the entry-level floor is the one that rises most",
+      "deck": "The same prevailing-wage rule that redraws PERM reaches, on the other side, H-1B, H-1B1 and E-3: the LCA that underpins those visas certifies that the employer will pay at least the prevailing wage, and that floor now…",
+      "body": [
+       "The same prevailing-wage rule that redraws PERM reaches, on the other side, H-1B, H-1B1 and E-3: the LCA that underpins those visas certifies that the employer will pay at least the prevailing wage, and that floor now comes from the new table (FR 2026-25225; 91 FR 82032). The shift is felt most at Level I, the entry-level wage, whose percentile nearly doubles — from the 17th to the 34th — precisely the band of many early-career professionals on H-1B. The change is prospective: it reaches LCAs filed on or after February 9, 2027 that use OEWS as the source, or where the employer did not obtain the NPC's wage determination before that date. It is worth planning extensions and new LCAs with the turn in mind."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that narrow the safety net for those who lose a job await a final rule",
+      "deck": "Two DHS projects that would weaken protection for workers in nonimmigrant status have already closed comments and await final action — and, until then, neither has any effect: today's rules still govern.",
+      "body": [
+       "Two DHS projects that would weaken protection for workers in nonimmigrant status have already closed comments and await final action — and, until then, neither has any effect: today's rules still govern. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comments closed November 10). That cushion, set out in 8 C.F.R. 214.1(l)(2), gives those in H-1B, L-1, O-1, E or TN up to 60 days — or the end of the status period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure. The second would remove the deference USCIS now gives to its own prior approvals when it adjudicates an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comments closed November 13): in practice, each renewal could be re-examined from scratch, even with no change in facts. The message is redoubled caution at every job transition and renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "Notice",
+      "tagtype": "alert",
+      "title": "DHS ends Family Reunification Parole — and the I-485 filed in time is what protects",
+      "deck": "DHS ended, as of December 11, the Family Reunification Parole (FRP) processes for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras and their immediate family members — the notice…",
+      "body": [
+       "DHS ended, as of December 11, the Family Reunification Parole (FRP) processes for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras and their immediate family members — the notice supersedes the one of the same title published December 15, 2025 (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Anyone already admitted under FRP whose initial parole period has not yet expired will receive an individualized notice stating that parole ends 60 days after the date of the notice, and the employment authorization based on that parole is revoked. There is one decisive exception: if the person filed Form I-485 — the application to adjust status — and USCIS received it by December 11, 2026, DHS does not terminate the parole. Anyone left without a legal basis to remain must depart by the end date of their parole."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Family Reunification Parole Processes (notice, 91 FR 81505, DHS/USCIS) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The seesaw of administrative closure: the same tool, switched on and off by three administrations",
+      "deck": "Why does the power to pause a case appear and vanish so quickly? Because, like the wage floor, it was never written into the statute.",
+      "body": [
+       "Why does the power to pause a case appear and vanish so quickly? Because, like the wage floor, it was never written into the statute. Administrative closure is a creature of immigration-court practice — a way to park a case off the active docket, without deciding it, while something outside the proceeding works itself out. Nothing in the statute creates it or forbids it; it lives on regulation and on each administration's reading of a judge's general powers. That is what makes it so easy to switch on and off.",
+       "The timeline is almost a seesaw. In 2012 the Board set the modern standard for the tool in Matter of Avetisyan, 25 I&amp;N Dec. 688 (BIA 2012), allowing administrative closure even over a party's objection. In 2018 the Attorney General flipped the switch in Matter of Castro-Tum, 27 I&amp;N Dec. 271 (A.G. 2018): judges and the Board had no general authority to close administratively, and hundreds of thousands of cases flowed back onto the docket. In 2021 the switch turned again in Matter of Cruz-Valdez, 28 I&amp;N Dec. 326 (A.G. 2021), which overruled Castro-Tum and restored the tool while the matter was regulated; termination got its own treatment in Matter of Coronado Acevedo, 28 I&amp;N Dec. 648 (A.G. 2022).",
+       "This weekend's decision is the next move of the same seesaw: Matter of F-B- switches the two exits off again, overruling Cruz-Valdez and Coronado Acevedo and reading the general regulations as insufficient to confer the power. The underlying legal point is what gives the tool its instability: because the authority is not in the statute, each administration can rediscover it or deny it by rereading the same few lines of regulation. What changes for litigants is not a technicality — it is knowing, at each turn, whether there is still a place where a case can wait without being decided."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1477186/dl?inline\">EOIR — Matter of F-B-, 30 I&amp;N Dec. 324 (A.G. 2026) (recounts and overrules Cruz-Valdez and Coronado Acevedo) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">EOIR — Volume 30 precedent decisions ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Domingo, 13 de dezembro de 2026",
+  "date_short": "13/12/2026",
+  "lead": {
+   "kicker": "Edição de fim de semana · Regras & Agências",
+   "headline": "Duas chaves a menos: o procurador-geral tira do juiz de imigração o poder de pausar ou encerrar um processo",
+   "deck": "Em uma leva de decisões certificadas neste fim de semana, o procurador-geral decidiu que o juiz de imigração não tem, pelas regras gerais, autoridade para fechar administrativamente nem para encerrar um processo de remoção. A decisão supera Matter of Cruz-Valdez (2021) e Matter of Coronado Acevedo (2022) e declara inoperante parte da regra de gestão de processos de 2024 (Matter of F-B-, 30 I&N Dec. 324, A.G. 2026, Interim Decision #4287).",
+   "body": [
+    "Dois instrumentos sustentavam, há anos, o controle do juiz sobre a própria pauta. O <em>fechamento administrativo</em> (administrative closure) tira o caso da lista ativa sem decidi-lo — uma pausa indefinida, usada enquanto se espera um fato externo, como a aprovação de uma petição de parente ou de trabalho que mudaria o desfecho. O <em>encerramento</em> (termination) fecha de vez o processo. Juntos, eram as duas ferramentas com que um tribunal de imigração estacionava ou retirava um caso da fila sem levá-lo até a ordem de remoção.",
+    "Em Matter of F-B-, o procurador-geral avocou o caso e afirmou a decisão do Board de não permitir essas saídas por via geral. A leitura é literal: nem o 8 CFR 1003.10(b) (poderes do juiz de imigração) nem o 8 CFR 1240.1(a)(1)(iv) conferem, por si, autoridade para fechar administrativamente ou encerrar — esse poder, diz a decisão, teria de vir de uma concessão específica, não do texto genérico que descreve a função do juiz. Na mesma linha, a decisão declara inoperante a regra de 2024 sobre gestão eficiente de processos (89 Fed. Reg. 46742), por força de ordem da corte federal do Distrito Norte do Texas em <em>Texas v. Department of Justice</em>.",
+    "O efeito prático é direto: até que uma concessão específica diga o contrário, o juiz não pode, sozinho, pausar indefinidamente nem fazer sumir um caso da pauta. Processos que antes ficariam em compasso de espera — à espera de uma petição I-130 ou I-140, de uma decisão colateral — tendem a seguir ativos e a ser decididos. É uma mudança de controle de fila que recai sobre todos que aguardavam o tempo que essas ferramentas compravam, e chega na véspera de a regra de recursos do Board encurtar, na quinta, o prazo para contestar o que o juiz decidir."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1477186/dl?inline\">U.S. Department of Justice, EOIR — Matter of F-B-, 30 I&amp;N Dec. 324 (A.G. 2026), Interim Decision #4287 (decidido 11/12/2026) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">EOIR — precedentes do Volume 30 ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Quinta-feira, 17/12 (em quatro dias):</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias e a dispensa sumária vira o padrão, para as decisões proferidas dessa data em diante.",
+   "<strong>Segunda-feira, 11/01/2027:</strong> prazo das razões das partes em Matter of C-H- (Interim Decision #4282), a certificação do procurador-geral sobre quando um adiamento pode se apoiar só na promessa de outro benefício; amici e réplicas até 25/01/2027.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data.",
+   "<strong>Em vigor desde 10/12, até 30/09/2027:</strong> as 64.716 vagas H-2B suplementares do ano fiscal de 2027 (FR 2026-25257) — para empregador que atesta dano irreparável iminente, limitadas a países designados, em três alocações.",
+   "<strong>Desde 11/12:</strong> encerrado o Family Reunification Parole para sete países (FR 2026-25224) — o I-485 recebido pelo USCIS até 11/12 protege o parole; os demais recebem aviso individual com término em 60 dias.",
+   "<strong>Desde 09/12:</strong> o protocolo eletrônico é obrigatório na OALJ do Departamento do Trabalho (FR 2026-22761) — foro do PERM negado/BALCA; o papel passou a ser exceção.",
+   "<strong>Em vigor desde 30/11:</strong> as novas taxas do EB-5 (FR 2026-20016) — valem pela data do carimbo do correio; guardar o recibo de postagem prova de que lado da linha o processo caiu."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Precedente",
+      "tagtype": "final",
+      "title": "Refugiado que erra passa a responder pela régua mais larga da inadmissibilidade",
+      "deck": "Também neste fim de semana, o procurador-geral decidiu Matter of V-I-, 30 I&N Dec. 305 (A.G.",
+      "body": [
+       "Também neste fim de semana, o procurador-geral decidiu Matter of V-I-, 30 I&amp;N Dec. 305 (A.G. 2026, Interim Decision #4285): a admissão de alguém como refugiado, sob o 8 U.S.C. 1157, é temporária e condicional. Depois de um ano, o refugiado passa pela inspeção e exame para o ajuste de status previsto no 8 U.S.C. 1159; se a admissão é então negada, ele responde pelos fundamentos de <em>inadmissibilidade</em> — rede mais larga — e não pelos fundamentos, em geral mais estreitos, de deportabilidade. A decisão supera, nesse ponto, Matter of D-K-, 25 I&amp;N Dec. 761 (BIA 2012), que sustentava o contrário. Na prática, o refugiado que cometeu crimes de torpeza moral depois da chegada pode ser alcançado pelo catálogo de inadmissibilidade do 8 U.S.C. 1182, mais abrangente do que o de deportabilidade do 8 U.S.C. 1227."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1477176/dl?inline\">EOIR — Matter of V-I-, 30 I&amp;N Dec. 305 (A.G. 2026), Interim Decision #4285 (decidido 11/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Em aberto",
+      "tagtype": "prop",
+      "title": "O procurador-geral vai decidir quando um adiamento pode se apoiar só na promessa de outro benefício",
+      "deck": "Em Matter of C-H-, 30 I&N Dec. 302 (A.G.",
+      "body": [
+       "Em Matter of C-H-, 30 I&amp;N Dec. 302 (A.G. 2026, Interim Decision #4282), o procurador-geral avocou o caso e abriu consulta a amici e às partes sobre uma pergunta que molda o dia a dia dos tribunais de imigração: em que circunstâncias, se alguma, o juiz pode reconhecer justa causa para adiar uma audiência (o <em>continuance</em> do 8 CFR 1003.29) apoiando-se apenas na probabilidade de a pessoa obter, fora do processo, um benefício que mudaria o resultado — como uma petição de parente ainda pendente no USCIS. Ainda não há tese fixada: o que há é a pergunta posta e um calendário. As razões das partes vão até 11 de janeiro de 2027; amici e réplicas, até 25 de janeiro. A resposta dirá quanto fôlego resta ao adiamento como forma de esperar por um benefício que ainda não saiu — tema irmão do fechamento administrativo que a decisão líder de hoje acaba de estreitar."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1477161/dl?inline\">EOIR — Matter of C-H-, 30 I&amp;N Dec. 302 (A.G. 2026), Interim Decision #4282 (ordem de certificação, 11/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Na quinta, recorrer no Board fica mais curto e mais sumário",
+      "deck": "Entra em vigor na quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals, a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN…",
+      "body": [
+       "Entra em vigor na quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals, a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240). O prazo para recorrer de uma decisão de juiz cai de 30 para 10 dias, ressalvado o mérito de asilo; a dispensa sumária — decisão de um único membro, sem opinião fundamentada — deixa de ser exceção e vira o padrão; as razões passam a ser apresentadas em 20 dias simultâneos, sem réplica; e o argumento não indicado no Notice of Appeal considera-se renunciado. O pano de fundo é a fila: o estoque do Board saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026. A norma é prospectiva — alcança apenas as decisões proferidas a partir de 17 de dezembro —, mas quem receber decisão nos próximos dias já conta pelo relógio novo, e com as duas saídas de pauta estreitadas pela decisão líder de hoje."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Precedente",
+      "tagtype": "final",
+      "title": "Asilo: \"crianças vistas como propriedade\" não forma um grupo social reconhecível",
+      "deck": "O Board decidiu Matter of K-A-V-M- & J-J-V-M-, 30 I&N Dec. 296 (BIA 2026, Interim Decision #4281): o grupo social particular proposto — \"crianças salvadorenhas vistas como propriedade em razão de sua posição na relação\"…",
+      "body": [
+       "O Board decidiu Matter of K-A-V-M- &amp; J-J-V-M-, 30 I&amp;N Dec. 296 (BIA 2026, Interim Decision #4281): o grupo social particular proposto — \"crianças salvadorenhas vistas como propriedade em razão de sua posição na relação\" — e outras formulações construídas sobre a expressão \"vistas como propriedade\" não têm a <em>particularidade</em> exigida para serem reconhecíveis em pedido de asilo. O asilo com base em grupo social particular exige um grupo definido com contornos nítidos — não uma categoria elástica que dependa da percepção de terceiros. Faltando a particularidade, o fundamento não se sustenta, e o recurso foi negado quanto ao asilo, à retenção de remoção e à proteção sob a Convenção contra a Tortura. A decisão reforça a linha que, desde Matter of A-C-V-M- (30 I&amp;N Dec. 236), vem apertando o teste do grupo social particular."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1476771/dl?inline\">EOIR — Matter of K-A-V-M- &amp; J-J-V-M-, 30 I&amp;N Dec. 296 (BIA 2026), Interim Decision #4281 (decidido 10/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "A regra que eleva o piso salarial de quase todo PERM e H-1B já está no calendário",
+      "deck": "A grande medida da semana que passou segue de pé e com data: a regra final de prevailing wage, publicada na quinta, reescreve a tabela de quatro níveis sobre a qual se calcula o piso salarial do PERM (EB-2 e EB-3) e das…",
+      "body": [
+       "A grande medida da semana que passou segue de pé e com data: a regra final de prevailing wage, publicada na quinta, reescreve a tabela de quatro níveis sobre a qual se calcula o piso salarial do PERM (EB-2 e EB-3) e das LCAs que sustentam H-1B, H-1B1 e E-3 (FR 2026-25225; 91 FR 82032; RIN 1205-AC30; 20 CFR Partes 655 e 656). Os quatro níveis sobem de uma vez: o nível I deixa o 17º percentil da OEWS e vai ao 34º; o II, do 34º ao 52º; o III, do 50º ao 70º; e o IV, do 67º ao 88º. O Departamento ancora a alta no comando legal de que o salário prevalecente reflita experiência, educação e supervisão (INA 212(p)(4), 8 U.S.C. 1182(p)(4)). Vale só para a frente — para os pedidos de determinação salarial e as LCAs com fonte OEWS a partir de 9 de fevereiro de 2027 — e não reabre nada já aprovado. Para quem tem recrutamento de PERM a planejar, há um calendário concreto a medir."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora ainda: o 20 CFR Parte 656 segue inteiro em vigor até que uma regra final nasça. A proposta aposentaria o anúncio impresso de domingo em jornal, trocando-o por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite para o ambiente eletrônico. O recesso de fim de ano consome os dias úteis de quem precisa redigir um comentário fundamentado — o rascunho convém pronto antes das festas, protocolado pelo regulations.gov."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Regra temporária",
+      "tagtype": "final",
+      "title": "H-2B: o governo libera 64.716 vagas extras para o ano fiscal de 2027",
+      "deck": "O Secretário de Segurança Interna, em consulta com o do Trabalho, exerceu a autoridade temporária do ano fiscal de 2027 para emitir até 64.716 vistos H-2B suplementares, além do teto legal de 66 mil (FR 2026-25257; 91…",
+      "body": [
+       "O Secretário de Segurança Interna, em consulta com o do Trabalho, exerceu a autoridade temporária do ano fiscal de 2027 para emitir até 64.716 vistos H-2B suplementares, além do teto legal de 66 mil (FR 2026-25257; 91 FR 82100; RIN 1205-AC35 e 1615-AD27; 8 CFR Parte 214 e 20 CFR Parte 655). A regra vale de 10 de dezembro de 2026 a 30 de setembro de 2027. As vagas extras são reservadas a empregadores americanos que atestem dano irreparável iminente — perda financeira permanente e grave — caso não consigam os trabalhadores, e ficam limitadas a nacionais de países designados; a distribuição se dá em três alocações, conforme a data de início da necessidade ao longo do ano fiscal. O H-2B atende o trabalho temporário não-agrícola — paisagismo, hotelaria, processamento de pescado, parques e afins."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY 2027 Numerical Limitation for the H-2B Program (regra temporária, 91 FR 82100, vigente 10/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra final",
+      "tagtype": "final",
+      "title": "Para o H-1B, o piso da vaga de entrada é o que mais sobe",
+      "deck": "A mesma regra de prevailing wage que redesenha o PERM atinge, do outro lado, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a…",
+      "body": [
+       "A mesma regra de prevailing wage que redesenha o PERM atinge, do outro lado, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a sair da tabela nova (FR 2026-25225; 91 FR 82032). O deslocamento é sentido com mais força no nível I, o da vaga de entrada, cujo percentil quase dobra — do 17º ao 34º —, justamente a faixa de muitos profissionais no início de carreira em H-1B. A mudança é prospectiva: alcança as LCAs apresentadas a partir de 9 de fevereiro de 2027 que tenham a OEWS como fonte, ou em que o empregador não tenha obtido a determinação salarial do NPC antes dessa data. Vale planejar extensões e novas LCAs tendo a virada em conta."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego aguardam regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam…",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum dos dois produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22; comentários encerrados em 10 de novembro). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26; comentários encerrados em 13 de novembro): na prática, cada renovação poderia ser reexaminada do zero, mesmo sem mudança de fatos. A mensagem é de cautela redobrada em cada transição de emprego e renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Aviso",
+      "tagtype": "alert",
+      "title": "DHS encerra o parole de reunificação familiar — e o I-485 protocolado a tempo é o que protege",
+      "deck": "O DHS encerrou, a partir de 11 de dezembro, os programas de Family Reunification Parole (FRP) para nacionais de Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras e seus familiares imediatos — o aviso…",
+      "body": [
+       "O DHS encerrou, a partir de 11 de dezembro, os programas de Family Reunification Parole (FRP) para nacionais de Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras e seus familiares imediatos — o aviso substitui e supera o de mesmo título publicado em 15 de dezembro de 2025 (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Quem já foi admitido sob o FRP e cujo período inicial de parole ainda não expirou receberá aviso individual informando que o parole termina 60 dias depois da data do aviso, e a autorização de trabalho baseada nesse parole é revogada. Há uma exceção decisiva: se a pessoa protocolou o Formulário I-485 — pedido de ajuste de status — e ele foi recebido pelo USCIS até 11 de dezembro de 2026, o DHS não termina o parole. Quem fica sem base legal para permanecer deve deixar o país até a data de término do seu parole."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Family Reunification Parole Processes (aviso, 91 FR 81505, DHS/USCIS) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "A gangorra do fechamento administrativo: a mesma ferramenta, ligada e desligada por três governos",
+      "deck": "Por que o poder de pausar um caso aparece e desaparece tão depressa? Porque, como o piso salarial, ele nunca esteve escrito em letra de lei.",
+      "body": [
+       "Por que o poder de pausar um caso aparece e desaparece tão depressa? Porque, como o piso salarial, ele nunca esteve escrito em letra de lei. O fechamento administrativo é uma criatura da prática dos tribunais de imigração — um modo de estacionar um caso fora da pauta ativa, sem decidi-lo, enquanto algo fora do processo não se resolve. Nada no estatuto o cria ou o proíbe; ele vive do regulamento e da leitura que cada administração faz dos poderes gerais do juiz. Por isso é tão fácil de ligar e desligar.",
+       "A linha do tempo é quase uma gangorra. Em 2012, o Board fixou o padrão moderno da ferramenta em Matter of Avetisyan, 25 I&amp;N Dec. 688 (BIA 2012), permitindo o fechamento administrativo mesmo contra a objeção de uma das partes. Em 2018, o procurador-geral virou a chave em Matter of Castro-Tum, 27 I&amp;N Dec. 271 (A.G. 2018): os juízes e o Board não teriam autoridade geral para fechar administrativamente, e centenas de milhares de casos voltaram ao fluxo. Em 2021, a chave girou de novo em Matter of Cruz-Valdez, 28 I&amp;N Dec. 326 (A.G. 2021), que superou Castro-Tum e restaurou a ferramenta enquanto se regulava a matéria; o encerramento ganhou tratamento próprio em Matter of Coronado Acevedo, 28 I&amp;N Dec. 648 (A.G. 2022).",
+       "A decisão deste fim de semana é o movimento seguinte da mesma gangorra: Matter of F-B- desliga de novo as duas saídas, superando Cruz-Valdez e Coronado Acevedo e lendo os regulamentos gerais como insuficientes para conferir o poder. O ponto jurídico de fundo é o que dá à ferramenta sua instabilidade: como a autoridade não está no estatuto, cada administração pode reencontrá-la ou negá-la relendo as mesmas poucas linhas de regulamento. O que muda para quem litiga não é um detalhe técnico — é saber, a cada virada, se ainda existe um lugar onde um caso pode esperar sem ser decidido."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1477186/dl?inline\">EOIR — Matter of F-B-, 30 I&amp;N Dec. 324 (A.G. 2026) (relata e supera Cruz-Valdez e Coronado Acevedo) ↗</a> · <a href=\"https://www.justice.gov/eoir/volume-30\">EOIR — precedentes do Volume 30 ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
