@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-16",
+ "issue": 109,
+ "en": {
+  "date_long": "Wednesday, December 16, 2026",
+  "date_short": "",
+  "lead": {
+   "kicker": "Rules & Agencies · Board of Immigration Appeals",
+   "headline": "Tomorrow the Board gets back the power to turn down an appeal in a single line",
+   "deck": "The final rule rewriting how appeals work at the Board of Immigration Appeals — the body that reviews immigration judges' decisions — takes effect this Thursday, December 17. The deadline to appeal drops from 30 days to 10; summary dismissal, decided by a single member with no written opinion, stops being the exception and becomes the default again. It is the deepest change to how the Board operates in more than two decades, and it applies to every judge's decision issued from tomorrow on.",
+   "body": [
+    "The rule (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208, and 1240) reorganizes every stage of the appeal. The noncitizen — or the government — who wants to challenge an immigration judge's order will, as a general matter, have 10 days to file the Notice of Appeal rather than 30; only the merits of an asylum claim keep the wider window. Briefs are due in 20 days, filed simultaneously by both sides with no reply, and any argument not stated in the Notice of Appeal is deemed waived. Whoever loses before the judge now needs the appeal essentially ready before filing it.",
+    "The centerpiece, though, is summary dismissal. The rule restores the Board's ability to affirm a judge's decision through a single member, in a short order with no reasoned opinion, as the routine rather than an exception reserved for the simplest cases. The backdrop is the queue: the appeals backlog jumped from roughly 35,800 cases in fiscal 2017 to 325,800 in fiscal 2026, and the Department of Justice frames the rule as a response to that build-up. The rule is prospective — it reaches only decisions issued on or after December 17.",
+    "In practice, three things change for anyone litigating from tomorrow on. First, the clock: an adverse decision demands near-immediate action, with the appeal and its grounds already organized. Second, the depth of review: a single-member affirmance with no reasoning leaves less material to build the next step on — the petition for review before the federal court of appeals. Third, the discipline of the Notice of Appeal: because anything not raised there is lost, how the appeal is framed at the outset now decides what can still be argued later."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Tomorrow, Thursday, 12/17:</strong> the final rule on Board of Immigration Appeals appeals takes effect (FR 2026-23320) — the appeal deadline drops from 30 to 10 days and single-member summary dismissal becomes the default, for decisions issued on or after that date.",
+   "<strong>Tuesday, 12/29:</strong> the comment period closes on the CDC order suspending entry of those who have been in the Democratic Republic of the Congo, Uganda, or South Sudan on account of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> the parties' briefs are due in Matter of C-H- (Interim Decision #4282), the Attorney General's certification on when a continuance may rest solely on the promise of a collateral benefit; amici and replies through 01/25/2027.",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period closes on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133) — the window runs through the holidays.",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date.",
+   "<strong>Friday, 02/12/2027:</strong> Lebanon's TPS designation ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> the comment period closes on the USCIS proposal on the premium-processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — it includes raising EB-1A and EB-1B from 15 to 30 business days.",
+   "<strong>Since 12/11:</strong> Family Reunification Parole ended for seven countries (FR 2026-25224) — an I-485 received by USCIS on or before 12/11 protects the parole; the rest receive individual notice ending in 60 days."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Executive Order",
+      "tagtype": "alert",
+      "title": "A crime executive order asks the States to penalize those who shield illegal aliens",
+      "deck": "The President signed Executive Order 14443, \"Establishing the National Compact To Defeat Violent Crime,\" published today in the Federal Register (91 FR 83169; signed 12/10/2026).",
+      "body": [
+       "The President signed Executive Order 14443, \"Establishing the National Compact To Defeat Violent Crime,\" published today in the Federal Register (91 FR 83169; signed 12/10/2026). The order is, at its core, about public safety: it tasks the Attorney General with building, together with willing governors, a \"national compact\" and a set of model laws against violent crime. Immigration enters through one of its state-legislation objectives — providing civil penalties against local elected officials and judges who knowingly show excessive leniency toward repeat offenders or who knowingly \"harbor illegal aliens.\" It is the language of anti-sanctuary measures recast as a model the White House wants adopted state by state. The order does not itself change federal immigration law and, as usual, states that it creates no judicially enforceable right; its reach will depend on how many state legislatures take up the model."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25680\">Federal Register 2026-25680 — Executive Order 14443, \"Establishing the National Compact To Defeat Violent Crime\" (presidential document, 91 FR 83169, signed 12/10/2026, published 12/16/2026) ↗</a>"
+     },
+     {
+      "tag": "In effect",
+      "tagtype": "final",
+      "title": "Lebanon's temporary protection now has an end date",
+      "deck": "DHS terminated Lebanon's designation for Temporary Protected Status, with the end set for 11:59 p.m. local time on February 12, 2027 — the 60-day notice the statute requires (FR 2026-25329; 91 FR 82262; grounded in INA…",
+      "body": [
+       "DHS terminated Lebanon's designation for Temporary Protected Status, with the end set for 11:59 p.m. local time on February 12, 2027 — the 60-day notice the statute requires (FR 2026-25329; 91 FR 82262; grounded in INA 244/8 U.S.C. 1254a). Until then, the roughly 727 beneficiaries keep their status, and qualifying EADs are automatically extended through that date. The government bases the termination on its assessment that the conflict in southern Lebanon has eased since mid-2026 and on national-interest factors. For those who depend on the designation, the window between now and February 12 is the time to seek another basis to remain, if one exists."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25329\">Federal Register 2026-25329 — Termination of the Designation of Lebanon for Temporary Protected Status (91 FR 82262, ending 02/12/2027) ↗</a>"
+     },
+     {
+      "tag": "Alert",
+      "tagtype": "alert",
+      "title": "The comment window on the Ebola-linked entry suspension is still open",
+      "deck": "Still in effect, and open for comment through December 29, is the CDC order suspending the entry of \"covered aliens\" — including lawful permanent residents — who have been in the Democratic Republic of the Congo,…",
+      "body": [
+       "Still in effect, and open for comment through December 29, is the CDC order suspending the entry of \"covered aliens\" — including lawful permanent residents — who have been in the Democratic Republic of the Congo, Uganda, or South Sudan within the prior 21 days, on account of Ebola outbreaks (FR 2026-25288; docket CDC-2026-0892; grounded in the Public Health Service Act, 42 U.S.C. 265/268, and 42 CFR 71.40). There are exceptions for U.S. citizens and nationals. Anyone traveling from those regions, or advising someone who is, should map the 21-day exposure and the exceptions before boarding — and, if they wish, file a comment by month's end."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25288\">Federal Register 2026-25288 — Suspension of the Right To Introduce Certain Persons (CDC, 42 CFR 71.40, comments through 12/29/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul is still out for comment — and the window shrinks over the holidays",
+      "deck": "The largest overhaul of labor certification in twenty years remains open for public comment through Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest overhaul of labor certification in twenty years remains open for public comment through Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet: 20 CFR Part 656 stays fully in effect until a final rule is born. The proposal would retire the Sunday print newspaper ad, replacing it with a single electronic recruitment of at least 90 days; create a two-year bar for an employer that has laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminate Schedule A; and move the whole process online. The year-end recess eats into the working days of anyone who needs to draft a reasoned comment — best to have it ready before the holidays, filed through regulations.gov."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments through 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "The new prevailing-wage table lifts all four PERM levels at once",
+      "deck": "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027, and resets the four OEWS wage levels at markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027, and resets the four OEWS wage levels at markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th (FR 2026-25225; 91 FR 82032; grounded in INA 212(p)(4)). The change is prospective only: it reaches prevailing-wage determinations submitted to the OFLC NPC and filings made on or after that date, without reopening any PWD, PERM, or LCA already approved; redetermination and Center Director review keep the methodology of the original PWD. For planning new PERM cases, the benchmark wage for the role is now computed on a costlier ruler."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "In effect",
+      "tagtype": "final",
+      "title": "At the forum that hears denied-PERM appeals, paper is now the exception",
+      "deck": "Since December 9, electronic filing has been mandatory at the Department of Labor's Office of the Chief Administrative Law Judge (OALJ) — the forum that decides appeals from denied PERM cases and from H-1B, H-2A, and…",
+      "body": [
+       "Since December 9, electronic filing has been mandatory at the Department of Labor's Office of the Chief Administrative Law Judge (OALJ) — the forum that decides appeals from denied PERM cases and from H-1B, H-2A, and H-2B enforcement (FR 2026-22761; 91 FR 70790; 29 CFR Part 18). Paper is now accepted only by exception: demonstrated good cause, or a party acting without counsel. For anyone with an appeal to file in that forum, the operational lesson is to keep the e-filing account tested and current, because that is where the clock now runs."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure; Mandatory Electronic Filing Before the OALJ (91 FR 70790, effective 12/09/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "USCIS wants to change how the premium clock runs — and double the EB-1A and EB-1B window",
+      "deck": "Still out for comment is the USCIS proposed rule redesigning premium processing — the paid service that guarantees an answer within a fixed time (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562;…",
+      "body": [
+       "Still out for comment is the USCIS proposed rule redesigning premium processing — the paid service that guarantees an answer within a fixed time (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562; comments through February 16, 2027). Nothing is in force yet. Three changes alter how the clock is counted across all eligible categories: it would start only after USCIS receives everything it needs to decide — including the form and the fee; it would stop and restart whenever the agency schedules biometrics or an interview; and the end of the window would become the date the officer decides, not the date the notice goes out. For I-140 cases, there is a notable shift: for extraordinary-ability petitions (EB-1A) and outstanding professors and researchers (EB-1B) filed on Form I-907, the window would rise from 15 to 30 business days — double. The 45-day categories — multinational executives and managers and the national interest waiver — do not change. The proposal would also allow USCIS to retain the premium fee, rather than refund it, when the case is tied to an investigation, audit, or related litigation."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (proposed rule, 91 FR 82691, comments through 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 (comment) ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "For the H-1B, it is the entry-level wage floor that rises the most",
+      "deck": "The same new prevailing-wage table reaches, on the temporary-visa side, the H-1B, H-1B1, and E-3: the LCA that underpins these visas attests that the employer will pay at least the prevailing wage, and that floor will…",
+      "body": [
+       "The same new prevailing-wage table reaches, on the temporary-visa side, the H-1B, H-1B1, and E-3: the LCA that underpins these visas attests that the employer will pay at least the prevailing wage, and that floor will come from the raised table beginning February 9, 2027 (FR 2026-25225; 91 FR 82032). The shift is felt most at Level I, the entry-level rate, whose percentile nearly doubles — from the 17th to the 34th — precisely the band of many early-career professionals. Because the rule is prospective, it is worth planning extensions and new LCAs with the February turn in mind."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that would thin the safety net for workers who lose a job still await a final rule",
+      "deck": "Two DHS proposals that would weaken protections for people on work visas have already closed their comment periods and await final action — and until then, neither has any effect: today's rules still govern.",
+      "body": [
+       "Two DHS proposals that would weaken protections for people on work visas have already closed their comment periods and await final action — and until then, neither has any effect: today's rules still govern. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22). That cushion, set out in 8 CFR 214.1(l)(2), gives those in H-1B, L-1, O-1, E, or TN status up to 60 days — or the end of the authorized period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure. The second would remove the deference USCIS now gives its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). The message is redoubled caution at every job change and renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "In effect",
+      "tagtype": "final",
+      "title": "Family reunification parole has ended for seven countries — but a timely I-485 protects",
+      "deck": "Since December 11, DHS has terminated the Family Reunification Parole (FRP) programs for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "Since December 11, DHS has terminated the Family Reunification Parole (FRP) programs for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Anyone already in the country under that parole receives individual notice ending it in 60 days and has the EAD revoked. There is, however, an exception worth knowing: an adjustment-of-status application (Form I-485) received by USCIS on or before December 11 preserves the parole while the adjustment is pending. For the families affected, what decides the outcome is the date the I-485 reached USCIS."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, effective 12/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Executive Order",
+      "tagtype": "alert",
+      "title": "Visa screening by conduct — and, for immigrants, by loyalty — is already in play",
+      "deck": "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" took the stage yesterday (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15).",
+      "body": [
+       "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" took the stage yesterday (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15). It directs the consular officer, in every visa application, to consider whether the applicant has committed or endorsed eight categories of serious conduct — from sexual crimes against women and children to human trafficking and violence against women and police officers. For the immigrant visa — the one that leads to a green card — it adds a further test: whether the person holds animosity toward the citizens, culture, government, institutions, or founding principles of the United States. Section 2 delegates to the Secretary of State the presidential authority of section 215(a) of the Act (8 U.S.C. 1185), and Section 4 directs USCIS to adjust its guidance; the order creates no enforceable right and names no countries. Because it is an instruction from the Executive to its own officers, it applies from signing — but the practical contours will depend on the guidance the State Department and USCIS have yet to write."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (presidential document, 91 FR 82959, published 12/15/2026) ↗</a>"
+     },
+     {
+      "tag": "In effect",
+      "tagtype": "final",
+      "title": "A new commercial port of entry at Douglas, on the Arizona border",
+      "deck": "In the same set of presidential documents today, a Presidential Permit of December 11 authorizes the General Services Administration to construct, maintain, and operate the Douglas Commercial Land Port of Entry, a…",
+      "body": [
+       "In the same set of presidential documents today, a Presidential Permit of December 11 authorizes the General Services Administration to construct, maintain, and operate the Douglas Commercial Land Port of Entry, a commercial crossing on the Arizona–Mexico border (91 FR 83169). A presidential permit is the instrument by which the Executive clears construction that crosses the border line. For cargo and people moving through the Douglas area, the act sets up new crossing infrastructure — a reminder that border policy is also made at the ports where entry is, after all, lawful."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25680\">Federal Register — Presidential Permit of 12/11/2026 authorizing GSA to construct, maintain, and operate the Douglas Commercial Land Port of Entry (presidential documents, 91 FR 83169, published 12/16/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Where the summary dismissal that returns tomorrow comes from",
+      "deck": "The device the rule puts back at the center of the Board tomorrow — affirmance by a single member, with no reasoned opinion — is not a 2026 invention.",
+      "body": [
+       "The device the rule puts back at the center of the Board tomorrow — affirmance by a single member, with no reasoned opinion — is not a 2026 invention. It was born of a 2002 case-management reform, when the Department of Justice, under Attorney General John Ashcroft, published \"Board of Immigration Appeals: Procedural Reforms To Improve Case Management\" (67 FR 54878, August 26, 2002). That rule created single-member review as the norm and affirmance without opinion — upholding the judge's decision without writing out reasons — and shortened deadlines. The stated goal was the same as today's: to relieve a queue that would not stop growing.",
+       "What came next is the part worth recalling. In the years after 2002, the number of unreasoned decisions soared, and with it the volume of petitions for review taken to the federal courts of appeals, which suddenly received a flood of immigration cases. Several circuit judges complained, in opinions and articles, that affirming without explaining made judicial review harder — because the court of appeals needs reasons to test whether a decision holds up. The efficiency gained at the Board reappeared as a cost further down the line, in the courts.",
+       "It is that seesaw the rule reactivates tomorrow. By restoring summary dismissal to the status of default and, at the same time, cutting the appeal deadline from 30 to 10 days, the 2026 rule echoes the 2002 logic — resolving in bulk a queue that jumped from 35,800 to 325,800 cases. The question the 2002 history leaves is whether the relief holds, or whether it migrates again, case by case, to the courts that review the Board. For the practitioner, the operational answer has been the same ever since: when the second-instance decision comes short, what was said already before the judge and in the Notice of Appeal is what remains to support the next step."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/documents/2002/08/26/02-21545/board-of-immigration-appeals-procedural-reforms-to-improve-case-management\">Federal Register 02-21545 — Board of Immigration Appeals: Procedural Reforms To Improve Case Management (final rule, 67 FR 54878, 08/26/2002) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (91 FR 73876) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Quarta-feira, 16 de dezembro de 2026",
+  "date_short": "16/12/2026",
+  "lead": {
+   "kicker": "Regras & Agências · Board of Immigration Appeals",
+   "headline": "Amanhã, o Board recupera o poder de recusar um recurso em uma só linha",
+   "deck": "Entra em vigor nesta quinta-feira, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals — a instância que revê as decisões dos juízes de imigração. O prazo para recorrer cai de 30 para 10 dias, ressalvado o mérito de asilo; a dispensa sumária, decidida por um único membro e sem opinião fundamentada, deixa de ser exceção e volta a ser o padrão. É a mais profunda mudança no funcionamento do Board em mais de duas décadas, e começa a valer para toda decisão de juiz proferida a partir de amanhã.",
+   "body": [
+    "A regra (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240) reorganiza cada etapa do recurso. O estrangeiro — ou o governo — que quiser contestar uma ordem do juiz de imigração terá, em regra, 10 dias para protocolar o Notice of Appeal, e não mais 30; só o mérito de um pedido de asilo mantém a janela mais larga. As razões escritas vão em 20 dias, simultâneos para as duas partes e sem direito a réplica, e o argumento que não constar do Notice of Appeal considera-se renunciado. Quem perde no juiz passa a precisar do recurso praticamente pronto antes de recorrer.",
+    "A peça central, porém, é a dispensa sumária. A regra devolve ao Board a possibilidade de confirmar a decisão do juiz por um único membro, em despacho curto e sem opinião fundamentada, como rotina e não como exceção reservada aos casos mais simples. O pano de fundo é a fila: o estoque de recursos saltou de cerca de 35,8 mil casos no exercício de 2017 para 325,8 mil no de 2026, e o Departamento de Justiça apresenta a norma como resposta a esse acúmulo. A regra é prospectiva — alcança apenas as decisões proferidas a partir de 17 de dezembro.",
+    "Na prática, três coisas mudam para quem litiga a partir de amanhã. Primeiro, o relógio: uma decisão desfavorável exige reação quase imediata, com o recurso e os fundamentos já organizados. Segundo, a profundidade da revisão: uma confirmação de um só membro, sem fundamentação, dá menos material para sustentar o passo seguinte — a petição de revisão perante o tribunal federal de apelação. Terceiro, a disciplina do Notice of Appeal: como o que não for suscitado ali se perde, o enquadramento do recurso, logo de saída, passa a decidir o que ainda poderá ser discutido depois."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Amanhã, quinta-feira, 17/12:</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias e a dispensa sumária por um único membro vira o padrão, para as decisões proferidas dessa data em diante.",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> prazo das razões das partes em Matter of C-H- (Interim Decision #4282), a certificação do procurador-geral sobre quando um adiamento pode se apoiar só na promessa de outro benefício; amici e réplicas até 25/01/2027.",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data.",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis.",
+   "<strong>Desde 11/12:</strong> encerrado o Family Reunification Parole para sete países (FR 2026-25224) — o I-485 recebido pelo USCIS até 11/12 protege o parole; os demais recebem aviso individual com término em 60 dias."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Decreto",
+      "tagtype": "alert",
+      "title": "Um decreto sobre crime pede aos Estados que punam quem acoberta imigrante ilegal",
+      "deck": "O presidente assinou o Decreto Executivo 14443, \"Establishing the National Compact To Defeat Violent Crime\", publicado hoje no Federal Register (91 FR 83169; assinado 10/12/2026).",
+      "body": [
+       "O presidente assinou o Decreto Executivo 14443, \"Establishing the National Compact To Defeat Violent Crime\", publicado hoje no Federal Register (91 FR 83169; assinado 10/12/2026). O decreto é, no essencial, sobre segurança pública: encarrega o procurador-geral de montar, com os governadores dispostos, um \"pacto nacional\" e um conjunto de leis-modelo contra o crime violento. A imigração entra por uma de suas metas de legislação estadual — a de prever penalidades civis contra autoridades eleitas e juízes locais que, de modo consciente, sejam excessivamente lenientes com reincidentes ou \"acobertem imigrantes ilegais\". É a linguagem das leis contra políticas de santuário transposta para um modelo que a Casa Branca quer ver adotado Estado a Estado. O decreto não altera, por si, a lei federal de imigração e declara, como de praxe, não criar direito exigível em juízo; seu alcance dependerá de quantas legislaturas estaduais encamparem o modelo."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25680\">Federal Register 2026-25680 — Executive Order 14443, \"Establishing the National Compact To Defeat Violent Crime\" (decreto presidencial, 91 FR 83169, assinado 10/12/2026, publicado 16/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "A proteção temporária do Líbano tem data para acabar",
+      "deck": "O DHS encerrou a designação do Líbano para o Temporary Protected Status, com término marcado para as 23h59 do horário local de 12 de fevereiro de 2027 — o aviso de 60 dias exigido por lei (FR 2026-25329; 91 FR 82262;…",
+      "body": [
+       "O DHS encerrou a designação do Líbano para o Temporary Protected Status, com término marcado para as 23h59 do horário local de 12 de fevereiro de 2027 — o aviso de 60 dias exigido por lei (FR 2026-25329; 91 FR 82262; base no INA 244/8 U.S.C. 1254a). Até lá, os cerca de 727 beneficiários conservam o status, e os EADs qualificados ficam prorrogados automaticamente até essa data. O governo fundamenta o fim na avaliação de que o conflito no sul do Líbano amainou desde meados de 2026 e em fatores de interesse nacional. Para quem depende da designação, a janela entre agora e 12 de fevereiro é o tempo de buscar outra base de permanência, se houver."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25329\">Federal Register 2026-25329 — Termination of the Designation of Lebanon for Temporary Protected Status (91 FR 82262, término em 12/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Alerta",
+      "tagtype": "alert",
+      "title": "Segue aberto o prazo para comentar a suspensão de entrada ligada ao ebola",
+      "deck": "Continua em vigor, e em consulta até 29 de dezembro, a ordem do CDC que suspende a entrada de \"covered aliens\" — inclusive residentes permanentes — que tenham estado na República Democrática do Congo, em Uganda ou no…",
+      "body": [
+       "Continua em vigor, e em consulta até 29 de dezembro, a ordem do CDC que suspende a entrada de \"covered aliens\" — inclusive residentes permanentes — que tenham estado na República Democrática do Congo, em Uganda ou no Sudão do Sul nos 21 dias anteriores, em razão de surtos de ebola (FR 2026-25288; processo CDC-2026-0892; base na Public Health Service Act, 42 U.S.C. 265/268, e no 42 CFR 71.40). Há exceções para cidadãos e nacionais dos Estados Unidos. Quem viaja a partir dessas regiões, ou orienta quem viaja, deve mapear a exposição nos 21 dias e as exceções antes de embarcar — e, querendo, registrar comentário até o fim do mês."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25288\">Federal Register 2026-25288 — Suspension of the Right To Introduce Certain Persons (CDC, 42 CFR 71.40, comentários até 29/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora ainda: o 20 CFR Parte 656 segue inteiro em vigor até que uma regra final nasça. A proposta aposentaria o anúncio impresso de domingo em jornal, trocando-o por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite para o ambiente eletrônico. O recesso de fim de ano consome os dias úteis de quem precisa redigir um comentário fundamentado — convém deixá-lo pronto antes das festas, protocolado pelo regulations.gov."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "A tabela nova de prevailing wage eleva os quatro níveis do PERM de uma vez",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º percentil, o II do 34º ao 52º, o III do 50º ao 70º e o IV do 67º ao 88º (FR 2026-25225; 91 FR 82032; base no INA 212(p)(4)). A mudança é só prospectiva: alcança as determinações de salário submetidas ao NPC do OFLC e os pedidos protocolados a partir dessa data, sem reabrir PWD, PERM ou LCA já aprovados; a redeterminação e a revisão pelo Center Director mantêm a metodologia do PWD original. Para o planejamento de casos novos de PERM, o salário de referência do cargo passa a ser calculado por uma régua mais cara."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "No foro que julga o PERM negado, o papel já virou exceção",
+      "deck": "Desde 9 de dezembro, o protocolo eletrônico é obrigatório no Office of the Chief Administrative Law Judge (OALJ) do Departamento do Trabalho — o foro que decide os recursos de PERM negado e da fiscalização de H-1B, H-2A…",
+      "body": [
+       "Desde 9 de dezembro, o protocolo eletrônico é obrigatório no Office of the Chief Administrative Law Judge (OALJ) do Departamento do Trabalho — o foro que decide os recursos de PERM negado e da fiscalização de H-1B, H-2A e H-2B (FR 2026-22761; 91 FR 70790; 29 CFR Parte 18). O documento em papel passou a ser aceito só por exceção: justa causa demonstrada ou parte que atue sem advogado. Para quem tem recurso a interpor nesse foro, a lição operacional é manter o cadastro eletrônico testado e em dia, porque é por ali que o prazo agora corre."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-22761\">Federal Register 2026-22761 — Rules of Practice and Procedure; Mandatory Electronic Filing Before the OALJ (91 FR 70790, vigente 09/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "O USCIS quer mudar como corre o relógio do premium — e dobrar o prazo do EB-1A e do EB-1B",
+      "deck": "Segue em consulta a regra proposta do USCIS que redesenha o processamento premium — o serviço pago que garante uma resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; processo USCIS-2026-0562; comentários…",
+      "body": [
+       "Segue em consulta a regra proposta do USCIS que redesenha o processamento premium — o serviço pago que garante uma resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; processo USCIS-2026-0562; comentários até 16 de fevereiro de 2027). Nada vigora ainda. Três mudanças alteram o cálculo do prazo em todas as categorias elegíveis: o relógio só começaria depois que o USCIS recebesse tudo o que precisa para decidir — inclusive o formulário e a taxa; pararia e reiniciaria quando o órgão marcasse biometria ou entrevista; e o fim do prazo passaria a ser a data em que o oficial decide, não a data em que a notificação sai. Para os casos de I-140, há uma mudança sensível: nas petições de habilidade extraordinária (EB-1A) e de professores e pesquisadores destacados (EB-1B) feitas com o Formulário I-907, o prazo subiria de 15 para 30 dias úteis — o dobro. As categorias de 45 dias — executivos e gerentes multinacionais e o national interest waiver — não mudam. A proposta também permitiria reter a taxa do premium, em vez de devolvê-la, quando o pedido estiver ligado a investigação, auditoria ou ação judicial."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (regra proposta, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "Para o H-1B, é o piso da vaga de entrada que mais sobe",
+      "deck": "A mesma tabela nova de prevailing wage atinge, do lado dos vistos temporários, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa…",
+      "body": [
+       "A mesma tabela nova de prevailing wage atinge, do lado dos vistos temporários, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a sair da tabela elevada a partir de 9 de fevereiro de 2027 (FR 2026-25225; 91 FR 82032). O deslocamento é sentido com mais força no nível I, o da vaga de entrada, cujo percentil quase dobra — do 17º ao 34º —, justamente a faixa de muitos profissionais no início de carreira. Como a regra é prospectiva, vale planejar extensões e novas LCAs com a virada de fevereiro em conta."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego seguem aguardando regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum produz efeito: as regras de hoje continuam valendo.",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). A mensagem é de cautela redobrada em cada transição de emprego e renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "O parole de reunião familiar acabou para sete países — mas o I-485 a tempo protege",
+      "deck": "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Quem já estava no país sob esse parole recebe aviso individual com término em 60 dias e tem o EAD revogado. Há, porém, uma exceção que vale conhecer: o pedido de ajuste de status (Formulário I-485) recebido pelo USCIS até 11 de dezembro preserva o parole enquanto o ajuste tramita. Para as famílias alcançadas, o que define o desfecho é a data em que o I-485 chegou ao USCIS."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, vigente 11/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Decreto",
+      "tagtype": "alert",
+      "title": "Já vale a triagem de vistos pela conduta — e, no imigrante, pela lealdade",
+      "deck": "Entrou em cena ontem o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12).",
+      "body": [
+       "Entrou em cena ontem o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12). Ele manda o oficial consular, em todo pedido de visto, considerar se o solicitante praticou ou endossou oito categorias de conduta grave — de crimes sexuais contra mulheres e crianças ao tráfico de pessoas e à violência contra mulheres e policiais. Para o visto de imigrante — o que leva ao green card —, acrescenta um teste a mais: se a pessoa nutre animosidade contra os cidadãos, a cultura, o governo, as instituições ou os princípios fundadores dos Estados Unidos. A Seção 2 delega ao Secretário de Estado a autoridade presidencial da seção 215(a) da lei (8 U.S.C. 1185) e a Seção 4 manda o USCIS ajustar suas orientações; o decreto não cria direito exigível nem nomeia países. Como é instrução do Executivo aos próprios oficiais, vale desde a assinatura — mas os contornos práticos dependerão das orientações que o Departamento de Estado e o USCIS ainda vão escrever."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (decreto presidencial, 91 FR 82959, publicado 15/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "Um novo porto de entrada comercial em Douglas, na fronteira do Arizona",
+      "deck": "No mesmo caderno de atos presidenciais de hoje, uma Permissão Presidencial de 11 de dezembro autoriza a General Services Administration a construir, manter e operar o Douglas Commercial Land Port of Entry, um porto de…",
+      "body": [
+       "No mesmo caderno de atos presidenciais de hoje, uma Permissão Presidencial de 11 de dezembro autoriza a General Services Administration a construir, manter e operar o Douglas Commercial Land Port of Entry, um porto de entrada comercial na fronteira do Arizona com o México (91 FR 83169). A permissão presidencial é o instrumento com que o Executivo libera obras que cruzam a linha de fronteira. Para o trânsito de carga e pessoas na região de Douglas, o ato prepara infraestrutura nova de atravessamento — um lembrete de que a política de fronteira se faz também pelos portos por onde a entrada é, afinal, legal."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25680\">Federal Register — Presidential Permit de 11/12/2026 autorizando a GSA a construir, manter e operar o Douglas Commercial Land Port of Entry (atos presidenciais, 91 FR 83169, publicado 16/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "De onde vem a dispensa sumária que amanhã volta a ser regra",
+      "deck": "A peça que a regra de amanhã recoloca no centro do Board — a confirmação por um único membro, sem opinião fundamentada — não é invenção de 2026.",
+      "body": [
+       "A peça que a regra de amanhã recoloca no centro do Board — a confirmação por um único membro, sem opinião fundamentada — não é invenção de 2026. Ela nasceu de uma reforma de gestão de 2002, quando o Departamento de Justiça, sob o procurador-geral John Ashcroft, publicou o \"Board of Immigration Appeals: Procedural Reforms To Improve Case Management\" (67 FR 54878, de 26 de agosto de 2002). Aquela norma criou a revisão por membro único como regra e a affirmance without opinion — a confirmação da decisão do juiz sem redigir fundamentação —, além de encurtar prazos. O objetivo declarado era o mesmo de hoje: desafogar uma fila que não parava de crescer.",
+       "O que veio depois é a parte que vale lembrar. Nos anos seguintes a 2002, o número de decisões sem fundamentação disparou, e com ele a quantidade de petições de revisão levadas aos tribunais federais de apelação, que de repente receberam uma enxurrada de casos de imigração. Vários juízes de circuito reclamaram, em votos e artigos, que confirmar sem explicar dificultava a revisão judicial — porque o tribunal de apelação precisa de fundamentos para aferir se a decisão se sustenta. A eficiência ganha no Board reaparecia como custo mais adiante, no Judiciário.",
+       "É essa gangorra que a regra de amanhã reativa. Ao devolver a dispensa sumária à condição de padrão e, ao mesmo tempo, encurtar o prazo de recurso de 30 para 10 dias, a norma de 2026 ecoa a lógica de 2002 — resolver no atacado uma fila que saltou de 35,8 mil para 325,8 mil casos. A pergunta que a história de 2002 deixa é se o alívio se sustenta, ou se volta a migrar, caso a caso, para os tribunais que revisam o Board. Para o advogado, a resposta operacional é a mesma desde então: quando a decisão de segunda instância vem curta, o que foi dito já no juiz e no Notice of Appeal é o que resta para sustentar o passo seguinte."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/documents/2002/08/26/02-21545/board-of-immigration-appeals-procedural-reforms-to-improve-case-management\">Federal Register 02-21545 — Board of Immigration Appeals: Procedural Reforms To Improve Case Management (regra final, 67 FR 54878, 26/08/2002) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (91 FR 73876) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
