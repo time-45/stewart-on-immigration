@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-17",
+ "issue": 110,
+ "en": {
+  "date_long": "Thursday, December 17, 2026",
+  "date_short": "12/17/2026",
+  "lead": {
+   "kicker": "Rules & Agencies · H-2B Program",
+   "headline": "The government opens the year's largest extra batch of seasonal work visas",
+   "deck": "DHS and the Department of Labor released up to 64,716 supplemental H-2B visas for fiscal year 2027 — nearly double an ordinary half-year ceiling — reserved mostly for workers who have already been in the program. Petitions for the first batch, of 22,000 visas, can already be filed.",
+   "body": [
+    "The joint DHS–Labor rule (FR 2026-25257; 91 FR 82100; a new clause at 8 CFR 214.2(h)(6) and provisions of 20 CFR 655), published December 11 and effective since December 10, uses the time-limited authority Congress granted the Executive — in Public Law 119-103, which extends section 5016 of an earlier statute — to lift, for this fiscal year only, the 66,000 statutory H-2B ceiling. The H-2B is the visa for the temporary non-agricultural worker: landscaping, hospitality, seafood processing, parks and fairs, seasonal construction.",
+    "The increase comes in three batches. The first, 22,000 visas, is only for returning workers — those issued an H-2B visa or granted H-2B status in one of the last three fiscal years — and covers jobs starting between December 1, 2026 and March 31, 2027; those petitions may already be filed. The second, 24,716 visas, also for returning workers only, covers April jobs. The third, 18,000, is for jobs from May through September and does waive the returning-worker requirement. The whole supplement is limited to nationals of countries the two departments designate.",
+    "In exchange for the extra numbers, the employer takes on commitments under penalty of perjury: it must attest that it is suffering, or will imminently suffer, irreparable harm — severe, permanent financial loss — if it cannot hire all the H-2B workers requested, keep written proof of that harm, and cooperate with audits, retaining records for three years. There is a hard final clock: DHS will not accept supplemental petitions after September 15, 2027, nor approve them after September 30. For anyone planning the season, the reading is plain — the extra door exists, but it opens in stages and closes early."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program (rule, 91 FR 82100, published 12/11/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Today, Thursday, 12/17:</strong> the final rule on appeals at the Board of Immigration Appeals takes effect (FR 2026-23320) — the appeal deadline drops from 30 to 10 days and single-member summary disposition becomes the standard, for decisions issued from that date onward.",
+   "<strong>Already accepted:</strong> petitions for the first batch of the H-2B supplement (22,000 visas, returning workers), for jobs starting between 12/01/2026 and 03/31/2027 (FR 2026-25257) — DHS will not accept supplemental petitions after 09/15/2027.",
+   "<strong>Tuesday, 12/29:</strong> the comment period closes on the CDC order suspending the entry of those who have passed through the Democratic Republic of the Congo, Uganda or South Sudan on account of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> the comment period closes on the Head Start proposal on status verification through SAVE (FR 2026-25211).",
+   "<strong>Thursday, 01/15/2027:</strong> the comment period closes (30-day notice) on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period closes on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133) — the window runs through the holidays.",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date.",
+   "<strong>Friday, 02/12/2027:</strong> Lebanon's TPS designation ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> the comment period closes on the USCIS proposal on the premium processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — it includes the EB-1A and EB-1B rise from 15 to 30 business days."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Effective today",
+      "tagtype": "final",
+      "title": "The reform that shortens appeals at the immigration Board takes effect today",
+      "deck": "Effective as of today, December 17, the final rule that rewrites appeals at the Board of Immigration Appeals — the body that reviews immigration judges' decisions — is in force (FR 2026-23320; 91 FR 73876; RIN…",
+      "body": [
+       "Effective as of today, December 17, the final rule that rewrites appeals at the Board of Immigration Appeals — the body that reviews immigration judges' decisions — is in force (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Parts 1003, 1208 and 1240). The deadline to appeal a judge's order drops from 30 to 10 days, except for the merits of an asylum claim; written briefs are due in 20 days, simultaneously for both sides and with no reply; and an argument not raised in the Notice of Appeal is deemed waived. The centerpiece is summary disposition: affirmance of the judge's decision by a single member, in a short order with no reasoned opinion, returns to being the standard rather than the exception. The rule is prospective — it reaches only decisions issued from today onward. In practice, an unfavorable order now demands an almost immediate response, with the appeal and its grounds already organized."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "A proposal would bring status verification to Head Start",
+      "deck": "The Department of Health and Human Services, through the Administration for Children and Families, proposed requiring verification of citizenship or immigration status for enrollment in Head Start, the federal…",
+      "body": [
+       "The Department of Health and Human Services, through the Administration for Children and Families, proposed requiring verification of citizenship or immigration status for enrollment in Head Start, the federal early-childhood program for low-income families (FR 2026-25211; 91 FR 81419; comments until January 11, 2027). The proposal would add a new \"eligibility verification\" chapter to the program's rules: for new enrollments, the child and at least one parent or guardian would have to be a U.S. citizen, a U.S. national, or a \"qualified alien\" as defined at 8 U.S.C. 1641(b); for pregnant Early Head Start applicants, the applicant herself. The check would run through USCIS's SAVE system, which in practice falls on governmental providers, since SAVE access is limited to public entities. Nothing is in force yet: it is only a proposal, open to comment, and its application would be conditioned on SAVE's availability and on the absence of any court order blocking it."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25211\">Federal Register 2026-25211 — Ensuring Program Integrity for Head Start Programs (proposed rule, 91 FR 81419, comments until 01/11/2027) ↗</a>"
+     },
+     {
+      "tag": "Forms",
+      "tagtype": "alert",
+      "title": "USCIS begins reworking the public charge bond forms",
+      "deck": "In a single block of notices published on December 16, USCIS put out for comment the revision of two public charge bond forms — the bond itself (Immigration Public Charge Bond) and the request to cancel it (Request for…",
+      "body": [
+       "In a single block of notices published on December 16, USCIS put out for comment the revision of two public charge bond forms — the bond itself (Immigration Public Charge Bond) and the request to cancel it (Request for Cancellation of Public Charge Bond), each with a 60-day comment window — and, in a 30-day notice, the revision of Form I-130, the Petition for Alien Relative, with comments due January 15, 2027 (FR 2026-25540, 2026-25542 and 2026-25582). A public charge bond is the instrument by which an immigrant deemed likely to become a \"public charge\" may still be admitted if someone posts security on their behalf. Reworking both the bond and the form to cancel it at the same time signals that the government is tooling up the machinery to operate these bonds under the July public charge rule — an administrative move worth watching for anyone sponsoring a relative."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25540\">Federal Register 2026-25540 — Immigration Public Charge Bond (60-day notice, published 12/16/2026) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-25582\">Federal Register 2026-25582 — Petition for Alien Relative, I-130 (30-day notice, comments until 01/15/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul stays out for comment — and the window shrinks over the holidays",
+      "deck": "The largest revision of labor certification in twenty years remains out for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest revision of labor certification in twenty years remains out for public comment until Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet: all of 20 CFR Part 656 stays in effect until a final rule is born. The proposal would retire the Sunday print newspaper ad, replacing it with a single electronic recruitment of at least 90 days; create a two-year bar for an employer that has laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker through I-140 approval and to report the layoff to the government within five business days; eliminate Schedule A; and move the whole process into the electronic environment. The year-end recess eats into the business days of anyone who needs to write a reasoned comment — best to have it ready before the holidays, filed through regulations.gov."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments until 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "The new prevailing-wage table lifts all four PERM levels at once",
+      "deck": "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027 and resets the four OEWS wage levels at markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027 and resets the four OEWS wage levels at markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th (FR 2026-25225; 91 FR 82032; under INA 212(p)(4)). The change is prospective only: it reaches wage determinations submitted to the OFLC's NPC and applications filed on or after that date, without reopening any PWD, PERM or LCA already approved; redetermination and Center Director review keep the original PWD's methodology. For planning new PERM cases, the reference wage for the position is now computed on a costlier ruler."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "USCIS wants to change how the premium clock runs — and double the EB-1A and EB-1B window",
+      "deck": "USCIS's proposed rule redesigning premium processing — the paid service that guarantees a response within a fixed time — remains out for comment (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562;…",
+      "body": [
+       "USCIS's proposed rule redesigning premium processing — the paid service that guarantees a response within a fixed time — remains out for comment (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562; comments until February 16, 2027). Nothing is in force yet. Three changes alter how the clock is computed across all eligible categories: it would start only after USCIS receives everything it needs to decide — including the form and the fee; it would stop and restart if the agency schedules biometrics or an interview; and the end of the window would become the date the officer decides, not the date the notice goes out. For I-140 cases there is a meaningful change: for extraordinary-ability petitions (EB-1A) and outstanding professors and researchers (EB-1B) filed on Form I-907, the window would rise from 15 to 30 business days — double. The 45-day categories — multinational executives and managers and the national interest waiver — do not change."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (proposed rule, 91 FR 82691, comments until 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 (comment) ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "For the H-1B, it is the entry-level floor that rises most",
+      "deck": "The same new prevailing-wage table reaches, on the temporary-visa side, the H-1B, the H-1B1 and the E-3: the LCA that supports those visas attests that the employer will pay at least the prevailing wage, and that floor…",
+      "body": [
+       "The same new prevailing-wage table reaches, on the temporary-visa side, the H-1B, the H-1B1 and the E-3: the LCA that supports those visas attests that the employer will pay at least the prevailing wage, and that floor now comes from the higher table as of February 9, 2027 (FR 2026-25225; 91 FR 82032). The shift is felt most sharply at Level I, the entry-level rate, whose percentile nearly doubles — from the 17th to the 34th — precisely the band of many early-career professionals. Because the rule is prospective, it pays to plan extensions and new LCAs with the February turn in mind."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that would thin the safety net for those who lose a job still await a final rule",
+      "deck": "Two DHS projects that would weaken protections for workers on work visas have already closed their comment periods and await final action — and until then neither has any effect: today's rules still apply.",
+      "body": [
+       "Two DHS projects that would weaken protections for workers on work visas have already closed their comment periods and await final action — and until then neither has any effect: today's rules still apply. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22). That cushion, under 8 CFR 214.1(l)(2), gives those in H-1B, L-1, O-1, E or TN status up to 60 days — or the end of the status period, whichever comes first — after employment ends to find a new sponsor, change status, or arrange departure. The second would remove the deference USCIS currently gives its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). The message is heightened caution at every job transition and renewal — without, however, anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "In force",
+      "tagtype": "final",
+      "title": "Family reunification parole has ended for seven countries — but a timely I-485 protects",
+      "deck": "As of December 11, DHS terminated the Family Reunification Parole (FRP) for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "As of December 11, DHS terminated the Family Reunification Parole (FRP) for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Those already in the country under that parole receive individual notice ending it in 60 days and have their EAD revoked. There is, however, an exception worth knowing: an adjustment-of-status application (Form I-485) received by USCIS on or before December 11 preserves the parole while the adjustment is pending. For the families affected, what decides the outcome is the date the I-485 reached USCIS."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, effective 12/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Executive order",
+      "tagtype": "alert",
+      "title": "Visa screening by conduct is now in force — and, for immigrants, by loyalty",
+      "deck": "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" is in force (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15).",
+      "body": [
+       "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" is in force (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15). It directs the consular officer, in every visa application, to consider whether the applicant has engaged in or endorsed eight categories of serious conduct — from sexual crimes against women and children to human trafficking and violence against women and police officers. For the immigrant visa — the one that leads to the green card — it adds one further test: whether the person harbors animosity toward the citizens, culture, government, institutions or founding principles of the United States. Section 2 delegates to the Secretary of State the presidential authority under section 215(a) of the Act (8 U.S.C. 1185); the order creates no enforceable right and names no countries. As an Executive instruction to its own officers, it applies from signing — but the practical contours will depend on the guidance the State Department and USCIS have yet to write."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (presidential document, 91 FR 82959, published 12/15/2026) ↗</a>"
+     },
+     {
+      "tag": "Visa Bulletin",
+      "tagtype": "final",
+      "title": "December's bulletin warns: retrogression may be needed in the coming months",
+      "deck": "The Visa Bulletin in force is December 2026 — January 2027 has not yet been released — and it carries a warning worth the attention of anyone waiting on an employment-based green card.",
+      "body": [
+       "The Visa Bulletin in force is December 2026 — January 2027 has not yet been released — and it carries a warning worth the attention of anyone waiting on an employment-based green card. The State Department notes that immigrant-visa issuance has slowed because of presidential proclamations (10949 and 10998) and that \"retrogression may be necessary in the upcoming months,\" with categories possibly going \"Unavailable\" if they reach their annual limits. Among final action dates, India and China remain the most backlogged: India's EB-2 is stuck at November 1, 2013 and China's at October 1, 2021; India's EB-3 at January 22, 2014. For someone born in India or China, that means a recent priority date still waits years; for other countries, the dates move more freely. It is worth checking a case's priority date against the bulletin before filing any adjustment."
+      ],
+      "src": "Official source: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html\">U.S. Department of State — Visa Bulletin for December 2026 (current bulletin) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "The yearly ritual of \"extra\" H-2B visas — and the ceiling Congress won't touch",
+      "deck": "Today's supplemental batch is no improvisation of 2026: it is the repetition of a ritual nearly a decade old. The H-2B statutory ceiling — 66,000 visas a year, 33,000 for jobs starting in the first half of the fiscal…",
+      "body": [
+       "Today's supplemental batch is no improvisation of 2026: it is the repetition of a ritual nearly a decade old. The H-2B statutory ceiling — 66,000 visas a year, 33,000 for jobs starting in the first half of the fiscal year and 33,000 in the second — was set by Congress and has not been revisited since the 1990s. Seasonal demand, though, blew past that number years ago, and Congress itself found an escape valve: instead of raising the ceiling by permanent law, it began building into the appropriations bills a \"time-limited authority\" that lets the Executive release extra visas for that fiscal year alone.",
+       "The piece that reappears each season is the figure of the \"returning worker.\" It was born in 2005, when the Save Our Small and Seasonal Businesses Act exempted from the count anyone who had held an H-2B visa in one of the recent years — so that an employer calling back the same worker did not consume a new slot. That exemption lapsed after 2007, and with it the squeeze returned. Since then, the worker's return stopped being an automatic exemption and became the priority criterion for the extra batches: that is why, of today's numbers, 46,716 are reserved for those who have already been in the program, and only 18,000 — the May-to-September ones — open the door to new faces.",
+       "The design says a great deal about the politics behind the visa. By tying the supplement to the worker who has already come and to the \"irreparable\" harm the employer must swear to, the government tries to reconcile two pressures — that of the industry that cannot find seasonal labor, and that of those who fear the program displaces the American worker. The result is a ceiling no one raises and an annual mechanism that works around it by administrative decree. For the employer, the practical lesson repeats every year: the extra slot exists, but it is contested, conditioned and timed — and whoever depends on it must be ready the day the window opens."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY2027 Numerical Limitation for the H-2B Program (91 FR 82100) ↗</a> · <a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/cap-count-for-h-2b-nonimmigrants\">USCIS — Cap Count for H-2B Nonimmigrants (66,000 statutory ceiling, half-year split) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Quinta-feira, 17 de dezembro de 2026",
+  "date_short": "17/12/2026",
+  "lead": {
+   "kicker": "Regras & Agências · Programa H-2B",
+   "headline": "O governo abre a maior leva extra de vistos de trabalho sazonal do ano",
+   "deck": "O DHS e o Departamento do Trabalho liberaram até 64.716 vistos H-2B suplementares para o ano fiscal de 2027 — quase o dobro do teto de um semestre comum —, reservados em sua maior parte a trabalhadores que já estiveram no programa. As petições da primeira leva, de 22 mil vistos, já podem ser protocoladas.",
+   "body": [
+    "A regra conjunta do DHS e do Departamento do Trabalho (FR 2026-25257; 91 FR 82100; nova alínea no 8 CFR 214.2(h)(6) e dispositivos do 20 CFR 655), publicada em 11 de dezembro e vigente desde 10 de dezembro, usa a autoridade temporária que o Congresso concedeu ao Executivo — na Lei Pública 119-103, que prorroga a seção 5016 de uma lei anterior — para elevar, só neste ano fiscal, o teto legal de 66 mil vistos H-2B. O H-2B é o visto do trabalhador temporário não-agrícola: paisagismo, hotelaria, processamento de pescado, parques e feiras, construção sazonal.",
+    "O acréscimo vem em três levas. A primeira, de 22 mil vistos, é só para trabalhadores retornantes — quem recebeu visto ou status H-2B em um dos três últimos anos fiscais — e cobre empregos que começam entre 1º de dezembro de 2026 e 31 de março de 2027; essas petições já podem ser protocoladas. A segunda, de 24.716 vistos, também só para retornantes, atende empregos de abril. A terceira, de 18 mil, vale para empregos de maio a setembro e, essa sim, dispensa a exigência de trabalhador retornante. O conjunto é destinado a nacionais de países que os dois departamentos designam.",
+    "A troco de usar as vagas extras, o empregador assume compromissos sob pena de perjúrio: tem de atestar que sofre, ou sofrerá iminentemente, dano irreparável — prejuízo financeiro grave e permanente — se não puder contratar todos os H-2B pedidos, guardar prova escrita desse dano e cooperar com auditorias, mantendo os registros por três anos. Há um relógio final rígido: o DHS não aceitará petições deste suplemento depois de 15 de setembro de 2027 nem as aprovará depois de 30 de setembro. Para quem planeja a temporada, a leitura é direta — a porta extra existe, mas abre por etapas e fecha cedo."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program (regra, 91 FR 82100, publicada 11/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Hoje, quinta-feira, 17/12:</strong> entra em vigor a regra final dos recursos no Board of Immigration Appeals (FR 2026-23320) — o prazo de recurso cai de 30 para 10 dias e a dispensa sumária por um único membro vira o padrão, para as decisões proferidas dessa data em diante.",
+   "<strong>Já aceitas:</strong> as petições da primeira leva do suplemento de H-2B (22.000 vistos, trabalhadores retornantes), para empregos que começam entre 1º/12/2026 e 31/03/2027 (FR 2026-25257) — o DHS não aceita petições do suplemento após 15/09/2027.",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Quinta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados.",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data.",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Em vigor hoje",
+      "tagtype": "final",
+      "title": "Entra em vigor hoje a reforma que encurta o recurso no Board de imigração",
+      "deck": "Vigora a partir de hoje, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals — a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8…",
+      "body": [
+       "Vigora a partir de hoje, 17 de dezembro, a regra final que reescreve a apelação no Board of Immigration Appeals — a instância que revê as decisões dos juízes de imigração (FR 2026-23320; 91 FR 73876; RIN 1125-AB37; 8 CFR Partes 1003, 1208 e 1240). O prazo para recorrer de uma ordem do juiz cai de 30 para 10 dias, ressalvado o mérito do pedido de asilo; as razões escritas vão em 20 dias, simultâneos para as duas partes e sem direito a réplica; e o argumento que não constar do Notice of Appeal considera-se renunciado. A peça central é a dispensa sumária: a confirmação da decisão do juiz por um único membro, em despacho curto e sem opinião fundamentada, volta a ser o padrão, e não a exceção. A regra é prospectiva — alcança apenas as decisões proferidas de hoje em diante. Na prática, uma ordem desfavorável passa a exigir reação quase imediata, com recurso e fundamentos já organizados."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Uma proposta levaria a verificação de status migratório ao Head Start",
+      "deck": "O Departamento de Saúde, pela Administration for Children and Families, propôs exigir a verificação de cidadania ou status migratório para a entrada no Head Start, o programa federal de educação infantil para famílias…",
+      "body": [
+       "O Departamento de Saúde, pela Administration for Children and Families, propôs exigir a verificação de cidadania ou status migratório para a entrada no Head Start, o programa federal de educação infantil para famílias de baixa renda (FR 2026-25211; 91 FR 81419; comentários até 11 de janeiro de 2027). A proposta criaria um novo capítulo de \"verificação de elegibilidade\" nas regras do programa: para novas matrículas, a criança e ao menos um dos pais ou responsáveis teriam de ser cidadão americano, nacional dos EUA ou \"qualified alien\" na definição do 8 U.S.C. 1641(b); nos casos de gestantes no Early Head Start, a própria beneficiária. A checagem correria pelo sistema SAVE, do USCIS, o que, na prática, recai sobre os provedores governamentais, já que o acesso ao SAVE é restrito a entes públicos. Nada vigora ainda: é apenas proposta, aberta a comentário, e sua aplicação ficaria condicionada à disponibilidade do SAVE e à ausência de ordem judicial que a bloqueie."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25211\">Federal Register 2026-25211 — Ensuring Program Integrity for Head Start Programs (regra proposta, 91 FR 81419, comentários até 11/01/2027) ↗</a>"
+     },
+     {
+      "tag": "Formulários",
+      "tagtype": "alert",
+      "title": "O USCIS começa a mexer nos formulários da fiança de public charge",
+      "deck": "Num mesmo bloco de avisos publicado em 16 de dezembro, o USCIS pôs em consulta a revisão de dois formulários da fiança de \"public charge\" — o da própria fiança (Immigration Public Charge Bond) e o do pedido de…",
+      "body": [
+       "Num mesmo bloco de avisos publicado em 16 de dezembro, o USCIS pôs em consulta a revisão de dois formulários da fiança de \"public charge\" — o da própria fiança (Immigration Public Charge Bond) e o do pedido de cancelamento dela (Request for Cancellation of Public Charge Bond), ambos com janela de 60 dias de comentário — e, em aviso de 30 dias, a revisão do I-130, a Petição por Parente Estrangeiro, com comentários até 15 de janeiro de 2027 (FR 2026-25540, 2026-25542 e 2026-25582). A fiança de public charge é o instrumento pelo qual um imigrante tido como provável \"encargo público\" ainda pode ser admitido se alguém depositar uma garantia em seu favor. Mexer ao mesmo tempo na fiança e no formulário de cancelá-la sinaliza que o governo está aparelhando a máquina para operar essas fianças sob a regra de public charge de julho — um movimento administrativo que convém acompanhar por quem patrocina parentes."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25540\">Federal Register 2026-25540 — Immigration Public Charge Bond (aviso de 60 dias, publicado 16/12/2026) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-25582\">Federal Register 2026-25582 — Petition for Alien Relative, I-130 (aviso de 30 dias, comentários até 15/01/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua em consulta pública até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora ainda: o 20 CFR Parte 656 segue inteiro em vigor até que uma regra final nasça. A proposta aposentaria o anúncio impresso de domingo em jornal, trocando-o por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos para o empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite para o ambiente eletrônico. O recesso de fim de ano consome os dias úteis de quem precisa redigir um comentário fundamentado — convém deixá-lo pronto antes das festas, protocolado pelo regulations.gov."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "A tabela nova de prevailing wage eleva os quatro níveis do PERM de uma vez",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º percentil, o II do 34º ao 52º, o III do 50º ao 70º e o IV do 67º ao 88º (FR 2026-25225; 91 FR 82032; base no INA 212(p)(4)). A mudança é só prospectiva: alcança as determinações de salário submetidas ao NPC do OFLC e os pedidos protocolados a partir dessa data, sem reabrir PWD, PERM ou LCA já aprovados; a redeterminação e a revisão pelo Center Director mantêm a metodologia do PWD original. Para o planejamento de casos novos de PERM, o salário de referência do cargo passa a ser calculado por uma régua mais cara."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "O USCIS quer mudar como corre o relógio do premium — e dobrar o prazo do EB-1A e do EB-1B",
+      "deck": "Segue em consulta a regra proposta do USCIS que redesenha o processamento premium — o serviço pago que garante uma resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; processo USCIS-2026-0562; comentários…",
+      "body": [
+       "Segue em consulta a regra proposta do USCIS que redesenha o processamento premium — o serviço pago que garante uma resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; processo USCIS-2026-0562; comentários até 16 de fevereiro de 2027). Nada vigora ainda. Três mudanças alteram o cálculo do prazo em todas as categorias elegíveis: o relógio só começaria depois que o USCIS recebesse tudo o que precisa para decidir — inclusive o formulário e a taxa; pararia e reiniciaria quando o órgão marcasse biometria ou entrevista; e o fim do prazo passaria a ser a data em que o oficial decide, não a data em que a notificação sai. Para os casos de I-140, há uma mudança sensível: nas petições de habilidade extraordinária (EB-1A) e de professores e pesquisadores destacados (EB-1B) feitas com o Formulário I-907, o prazo subiria de 15 para 30 dias úteis — o dobro. As categorias de 45 dias — executivos e gerentes multinacionais e o national interest waiver — não mudam."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (regra proposta, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "Para o H-1B, é o piso da vaga de entrada que mais sobe",
+      "deck": "A mesma tabela nova de prevailing wage atinge, do lado dos vistos temporários, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa…",
+      "body": [
+       "A mesma tabela nova de prevailing wage atinge, do lado dos vistos temporários, o H-1B, o H-1B1 e o E-3: a LCA que sustenta esses vistos declara que o empregador pagará ao menos o salário prevalecente, e esse piso passa a sair da tabela elevada a partir de 9 de fevereiro de 2027 (FR 2026-25225; 91 FR 82032). O deslocamento é sentido com mais força no nível I, o da vaga de entrada, cujo percentil quase dobra — do 17º ao 34º —, justamente a faixa de muitos profissionais no início de carreira. Como a regra é prospectiva, vale planejar extensões e novas LCAs com a virada de fevereiro em conta."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego seguem aguardando regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum produz efeito: as regras de hoje continuam valendo.",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, nenhum produz efeito: as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22). Esse colchão, previsto no 8 CFR 214.1(l)(2), dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador, mudar de status ou organizar a saída. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). A mensagem é de cautela redobrada em cada transição de emprego e renovação — sem, porém, antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "O parole de reunião familiar acabou para sete países — mas o I-485 a tempo protege",
+      "deck": "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Quem já estava no país sob esse parole recebe aviso individual com término em 60 dias e tem o EAD revogado. Há, porém, uma exceção que vale conhecer: o pedido de ajuste de status (Formulário I-485) recebido pelo USCIS até 11 de dezembro preserva o parole enquanto o ajuste tramita. Para as famílias alcançadas, o que define o desfecho é a data em que o I-485 chegou ao USCIS."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, vigente 11/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Decreto",
+      "tagtype": "alert",
+      "title": "Já vale a triagem de vistos pela conduta — e, no imigrante, pela lealdade",
+      "deck": "Está em vigor o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12).",
+      "body": [
+       "Está em vigor o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12). Ele manda o oficial consular, em todo pedido de visto, considerar se o solicitante praticou ou endossou oito categorias de conduta grave — de crimes sexuais contra mulheres e crianças ao tráfico de pessoas e à violência contra mulheres e policiais. Para o visto de imigrante — o que leva ao green card —, acrescenta um teste a mais: se a pessoa nutre animosidade contra os cidadãos, a cultura, o governo, as instituições ou os princípios fundadores dos Estados Unidos. A Seção 2 delega ao Secretário de Estado a autoridade presidencial da seção 215(a) da lei (8 U.S.C. 1185); o decreto não cria direito exigível nem nomeia países. Como é instrução do Executivo aos próprios oficiais, vale desde a assinatura — mas os contornos práticos dependerão das orientações que o Departamento de Estado e o USCIS ainda vão escrever."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (decreto presidencial, 91 FR 82959, publicado 15/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Visa Bulletin",
+      "tagtype": "final",
+      "title": "O boletim de dezembro adverte: pode haver retrocesso nos próximos meses",
+      "deck": "O Visa Bulletin em vigor é o de dezembro de 2026 — o de janeiro de 2027 ainda não foi divulgado — e traz um aviso que merece atenção de quem aguarda o green card por emprego.",
+      "body": [
+       "O Visa Bulletin em vigor é o de dezembro de 2026 — o de janeiro de 2027 ainda não foi divulgado — e traz um aviso que merece atenção de quem aguarda o green card por emprego. O Departamento de Estado anota que o ritmo de emissão de vistos de imigrante caiu por força de proclamações presidenciais (10949 e 10998) e que \"pode ser necessário retroceder datas nos próximos meses\", com categorias podendo ficar \"indisponíveis\" se atingirem o limite anual. Nas datas de ação final, as filas de Índia e China seguem as mais represadas: o EB-2 da Índia está preso em 1º de novembro de 2013 e o da China em 1º de outubro de 2021; o EB-3 da Índia, em 22 de janeiro de 2014. Para o nascido na Índia ou na China, isso significa que uma prioridade recente ainda espera anos; para os demais países, as datas correm mais soltas. Vale conferir a data de prioridade do caso contra o boletim antes de qualquer protocolo de ajuste."
+      ],
+      "src": "Fonte oficial: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html\">U.S. Department of State — Visa Bulletin for December 2026 (boletim vigente) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "O ritual anual dos vistos H-2B \"extras\" — e o teto que o Congresso não mexe",
+      "deck": "A leva suplementar de hoje não é um improviso de 2026: é a repetição de um ritual que já dura quase uma década. O teto legal do H-2B — 66 mil vistos por ano, 33 mil para empregos que começam no primeiro semestre do ano…",
+      "body": [
+       "A leva suplementar de hoje não é um improviso de 2026: é a repetição de um ritual que já dura quase uma década. O teto legal do H-2B — 66 mil vistos por ano, 33 mil para empregos que começam no primeiro semestre do ano fiscal e 33 mil no segundo — foi fixado pelo Congresso e não é revisto desde os anos 1990. A demanda sazonal, porém, estourou esse número muitos anos atrás, e o próprio Congresso achou uma válvula de escape: em vez de elevar o teto por lei permanente, passou a embutir, nas leis de orçamento, uma \"autoridade temporária\" que permite ao Executivo liberar vistos a mais só naquele ano fiscal.",
+       "A peça que reaparece a cada temporada é a figura do \"trabalhador retornante\". Ela nasceu em 2005, quando o Save Our Small and Seasonal Businesses Act isentou da contagem do teto quem já tivera visto H-2B em um dos anos recentes — de modo que o empregador que chamava de volta o mesmo trabalhador não consumia uma vaga nova. Aquela isenção caducou depois de 2007, e com ela voltou o aperto. Desde então, o retorno do trabalhador deixou de ser uma isenção automática e virou o critério de prioridade das levas extras: é por isso que, das vagas de hoje, 46.716 são reservadas a quem já esteve no programa, e só 18 mil, as de maio a setembro, abrem a porta a rostos novos.",
+       "O desenho diz muito sobre a política por trás do visto. Ao amarrar o suplemento ao trabalhador que já veio e ao dano \"irreparável\" que o empregador precisa jurar, o governo tenta conciliar duas pressões — a do setor que não acha mão de obra sazonal e a de quem teme que o programa desloque o trabalhador americano. O resultado é um teto que ninguém eleva e uma engrenagem anual que o contorna por decreto administrativo. Para o empregador, a lição prática se repete todo ano: a vaga extra existe, mas é disputada, condicionada e cronometrada — e quem depende dela precisa estar pronto no dia em que a janela abre."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25257\">Federal Register 2026-25257 — Exercise of Time-Limited Authority To Increase the FY2027 Numerical Limitation for the H-2B Program (91 FR 82100) ↗</a> · <a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/cap-count-for-h-2b-nonimmigrants\">USCIS — Cap Count for H-2B Nonimmigrants (teto estatutário de 66.000, divisão por semestre) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
