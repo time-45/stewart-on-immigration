@@ -1,0 +1,256 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Stewart on Immigration — Saturday, December 19, 2026</title><meta name="description" content="In a new precedent decision, the Board of Immigration Appeals held that DACA — the deferred action that shields those who came to the United States as children — does not authorize closing or terminating a removal case. And, in the same asylum matter, it rejected a proposed &quot;social group&quot; of Salvadorans who report crimes to the police, for lacking both definition and social recognition."><style>/* Stewart on Immigration — design system (aprovado). Tokens + edição + home. */
+:root{
+  --paper:#f7f2e6;--card:#fffdf6;--ink:#1b1a17;--muted:#6a6355;--faint:#8c8575;--line:#e2d9c4;--hair:rgba(27,26,23,.10);
+  --accent:#8a1b1b;--accent2:#0f4c5c;--tagfb:#e2efe4;--tagf:#0f6e2e;--tagpb:#f4ecd8;--tagp:#8a5a00;--tagab:#f3e0e0;--taga:#8a1b1b;
+  --bar:rgba(247,242,230,.72);--baredge:rgba(255,255,255,.65);--glass:rgba(255,253,246,.62);--glassln:rgba(255,255,255,.5);
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 8px 26px rgba(27,26,23,.08);--shadow2:0 2px 6px rgba(27,26,23,.08),0 18px 44px rgba(27,26,23,.14);
+  --bg1:#efe8d8;--bg2:#e7e9e4;
+  --serif:'Iowan Old Style',Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root[data-theme=auto]{
+  --paper:#15181b;--card:#1b1f23;--ink:#ece7db;--muted:#a39c8e;--faint:#857e70;--line:#2c3137;--hair:rgba(255,255,255,.08);
+  --accent:#e6736b;--accent2:#5bc0d6;--tagfb:rgba(40,90,55,.4);--tagf:#7fd79a;--tagpb:rgba(90,70,20,.4);--tagp:#e5b865;--tagab:rgba(100,45,45,.4);--taga:#f0918a;
+  --bar:rgba(21,24,27,.72);--baredge:rgba(255,255,255,.08);--glass:rgba(27,31,35,.6);--glassln:rgba(255,255,255,.07);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.45);--shadow2:0 2px 6px rgba(0,0,0,.35),0 18px 44px rgba(0,0,0,.55);--bg1:#0f1316;--bg2:#141a1b;
+}}
+:root[data-theme=dark]{
+  --paper:#15181b;--card:#1b1f23;--ink:#ece7db;--muted:#a39c8e;--faint:#857e70;--line:#2c3137;--hair:rgba(255,255,255,.08);
+  --accent:#e6736b;--accent2:#5bc0d6;--tagfb:rgba(40,90,55,.4);--tagf:#7fd79a;--tagpb:rgba(90,70,20,.4);--tagp:#e5b865;--tagab:rgba(100,45,45,.4);--taga:#f0918a;
+  --bar:rgba(21,24,27,.72);--baredge:rgba(255,255,255,.08);--glass:rgba(27,31,35,.6);--glassln:rgba(255,255,255,.07);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.45);--shadow2:0 2px 6px rgba(0,0,0,.35),0 18px 44px rgba(0,0,0,.55);--bg1:#0f1316;--bg2:#141a1b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(170deg,var(--bg1),var(--bg2));background-attachment:fixed;color:var(--ink);font-family:var(--serif);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* ===== barra superior (glass) ===== */
+.rprog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:60;transition:width .1s linear}
+.ebar{position:sticky;top:0;z-index:50;background:var(--bar);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border-top:1px solid var(--baredge);transition:box-shadow .3s ease}
+.ebar.scrolled{box-shadow:0 1px 0 var(--hair),0 10px 30px rgba(0,0,0,.10)}
+.ebar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:11px 24px;font-family:var(--sans)}
+.ewm{font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+.ewm b{color:var(--accent)}
+.ebar nav{display:flex;gap:18px;margin-left:10px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ebar nav a{position:relative;padding:2px 0}
+.ebar nav a:hover{color:var(--accent)}
+.ebar nav a.on{color:var(--ink)}
+.ebar nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;background:var(--accent);border-radius:2px}
+.ebar .sp{flex:1}
+.eicon{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--glassln);background:var(--glass);color:var(--ink);font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:transform .14s ease,box-shadow .2s ease}
+.eicon:hover{box-shadow:var(--shadow)}.eicon:active{transform:scale(.96)}
+.eicon svg{width:16px;height:16px;display:block}
+@media(max-width:760px){.ebar nav{display:none}.ewm{font-size:15px}.ebar-in{gap:9px;padding:10px 15px}}
+
+main{max-width:1180px;margin:0 auto;padding:26px 24px 10px}
+
+/* ===== página de EDIÇÃO (folha única) ===== */
+.sheet{max-width:1000px;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow2);padding:40px 56px 46px;position:relative;overflow:hidden}
+.sheet::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.toprule{display:flex;justify-content:space-between;font-family:var(--sans);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--hair);padding-bottom:7px}
+.masthead{text-align:center;padding:6px 0 14px;border-bottom:1px solid var(--line)}
+.masthead h1{font-family:var(--serif);font-weight:700;letter-spacing:-.025em;margin:.08em 0;color:var(--ink);font-size:clamp(34px,6vw,54px)}
+.masthead .sub{font-family:var(--sans);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.masthead .byline{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:700;margin-top:4px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-family:var(--sans);font-size:12px;color:var(--muted);padding:9px 0;border-bottom:1px solid var(--line);margin-bottom:18px}
+.lead{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:10px}
+.kicker{font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+.lead h2{font-family:var(--serif);font-size:clamp(26px,4.4vw,38px);letter-spacing:-.02em;line-height:1.08;margin:8px 0 10px;color:var(--ink)}
+.lead .deck{font-family:var(--sans);font-size:18px;line-height:1.5;color:var(--muted);margin:0 0 12px}
+.lead p,.item p{font-size:16.5px;line-height:1.62;margin:.45em 0;color:var(--ink);text-align:left}
+.sechead{display:flex;align-items:center;gap:12px;margin:22px 0 12px}
+.sechead h3{font-family:var(--sans);font-size:14.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent2);white-space:nowrap;margin:0}
+.sechead::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid.one{grid-template-columns:1fr}
+.grid > .item.wide{grid-column:1 / -1}
+.item{padding:2px 0 14px;margin-bottom:2px;border-bottom:1px solid var(--line)}
+.item h4{font-family:var(--serif);font-size:20px;line-height:1.25;letter-spacing:-.01em;margin:6px 0 7px;color:var(--ink)}
+.src{font-family:var(--sans);font-size:12px;color:var(--faint);margin-top:7px}
+.src a{color:var(--accent2)}
+.sheet .src a:hover,.sheet p a:hover,.brief a:hover,.exped a:hover{text-decoration:underline}
+.tag{display:inline-block;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.t-final{background:var(--tagfb);color:var(--tagf)}
+.t-prop{background:var(--tagpb);color:var(--tagp)}
+.t-alert{background:var(--tagab);color:var(--taga)}
+.brief{font-family:var(--sans);font-size:15px;line-height:1.5;margin:0;padding-left:18px}
+.brief li{margin:8px 0;padding-bottom:8px;border-bottom:1px dotted var(--line)}
+.brief a{color:var(--accent2)}
+.exped{margin-top:18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--sans);font-size:13px;color:var(--muted);text-align:center}
+.exped a{color:var(--accent2);font-weight:700}
+.disclaimer{font-family:var(--sans);font-size:11.5px;line-height:1.5;color:var(--muted);background:var(--glass);border:1px solid var(--glassln);border-radius:12px;padding:11px 15px;margin-top:14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* ===== rodapé compartilhado (ícones sociais) ===== */
+.sitefoot{max-width:1000px;margin:26px auto 40px;font-family:var(--sans);color:var(--faint)}
+.social{display:flex;justify-content:center;gap:18px;margin:8px 0}
+.social a{color:var(--muted);display:inline-flex;text-decoration:none;transition:color .15s}
+.social a:hover{color:var(--accent2)}
+.social svg{width:20px;height:20px;display:block}
+.contact{font-family:var(--sans);font-size:11.5px;text-align:center;color:var(--muted);margin-top:4px}
+.contact b{color:var(--ink);font-weight:600}
+.legal{font-size:11.5px;line-height:1.5;color:var(--faint);border-top:1px solid var(--line);padding-top:12px;margin-top:12px;max-width:760px;margin-left:auto;margin-right:auto;text-align:center}
+.stamp{font-family:var(--sans);font-size:12px;color:var(--faint);text-align:center;margin-top:8px}
+.stamp b{color:var(--muted)}
+
+/* ===== HOME (estilo Law360) ===== */
+.home{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+.hero{grid-column:1 / -1;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);padding:30px 34px 28px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.hero .eyebrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--faint)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 11px;border-radius:999px;background:var(--tagfb);color:var(--tagf)}
+.hero h2{font-family:var(--serif);font-size:clamp(30px,5vw,50px);line-height:1.05;letter-spacing:-.025em;margin:14px 0 10px;color:var(--ink)}
+.hero .deck{font-family:var(--sans);font-size:18px;line-height:1.5;color:var(--muted);margin:0 0 18px;max-width:64ch}
+.herobtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:14px;font-weight:700;padding:11px 20px;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .14s,box-shadow .2s,background .2s}
+.btn:hover{box-shadow:var(--shadow)}.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{box-shadow:0 8px 22px rgba(138,27,27,.3)}
+.btn svg{width:16px;height:16px}
+.iconbtn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer}
+.iconbtn:hover{color:var(--accent2);box-shadow:var(--shadow)}
+.iconbtn svg{width:16px;height:16px}
+
+.col-main{min-width:0;display:flex;flex-direction:column;gap:6px}
+.secrule{display:flex;align-items:center;gap:12px;margin:18px 0 4px}
+.secrule h3{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent2);margin:0;white-space:nowrap}
+.secrule::after{content:"";flex:1;height:1px;background:var(--line)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ncard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .16s ease,box-shadow .22s ease;position:relative}
+.ncard:hover,.ncard:focus-within{transform:translateY(-2px);box-shadow:var(--shadow2)}
+/* link esticado: o card inteiro é clicável; botões/links reais ficam acima (z-index:2) */
+.cardlink{position:absolute;inset:0;z-index:1;border-radius:16px}
+.ncard .cfoot .iconbtn,.ncard .csrc a{position:relative;z-index:2}
+.ncard:hover h4{color:var(--accent)}
+.ncard h4{font-family:var(--serif);font-size:19px;line-height:1.22;letter-spacing:-.01em;margin:9px 0 7px;color:var(--ink);transition:color .15s}
+.ncard .cdeck{font-family:var(--sans);font-size:14.5px;line-height:1.5;color:var(--muted);margin:0 0 12px;flex:1}
+.ncard .cfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.ncard .csrc{font-family:var(--sans);font-size:11.5px;color:var(--faint)}
+.ncard .csrc a{color:var(--accent2)}
+.ncard.span{grid-column:1 / -1}
+
+/* Feature em destaque na home */
+.featcard{grid-column:1 / -1;position:relative;display:flex;gap:22px;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .16s ease,box-shadow .22s ease}
+.featcard:hover,.featcard:focus-within{transform:translateY(-2px);box-shadow:var(--shadow2)}
+.featcard .fcimg{flex:0 0 38%;min-height:200px;background:linear-gradient(135deg,var(--accent),var(--accent2));background-size:cover;background-position:center}
+.featcard .fcbody{flex:1;min-width:0;padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.featcard .fckick{font-family:var(--sans);font-size:11.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+.featcard h3{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.12;letter-spacing:-.02em;margin:8px 0 8px;color:var(--ink)}
+.featcard .fcdeck{font-family:var(--sans);font-size:15.5px;line-height:1.5;color:var(--muted);margin:0 0 12px}
+.featcard .fcmore{font-family:var(--sans);font-size:13.5px;font-weight:700;color:var(--accent2);display:inline-flex;align-items:center;gap:7px}
+.featcard .fcmore svg{width:15px;height:15px}
+@media(max-width:760px){.featcard{flex-direction:column}.featcard .fcimg{flex-basis:160px}}
+
+aside.rail{display:flex;flex-direction:column;gap:18px;position:sticky;top:70px}
+.railcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.railcard h3{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--accent2);margin:0 0 12px}
+.railcard ul{font-family:var(--sans);font-size:14px;line-height:1.5;margin:0;padding-left:18px;color:var(--ink)}
+.railcard li{margin:9px 0;padding-bottom:9px;border-bottom:1px dotted var(--line)}
+.railcard li:last-child{border-bottom:0}
+.railcard a{color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--sans);font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--glass);transition:all .14s}
+.chip:hover{border-color:var(--accent);color:var(--ink)}
+.railmore{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-size:13px;font-weight:700;color:var(--accent2);margin-top:14px}
+.railmore svg{width:15px;height:15px}
+
+/* About / páginas simples */
+.panel{max-width:860px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);padding:34px 40px}
+.panel h2{font-family:var(--serif);font-size:30px;letter-spacing:-.02em;margin:0 0 14px;color:var(--ink)}
+.panel p{font-family:var(--sans);font-size:16px;line-height:1.62;color:var(--ink);margin:.6em 0}
+.panel p.muted{color:var(--muted)}
+/* arquivo interativo */
+.arcbar{max-width:860px;margin:0 auto 6px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.arcsearch{flex:1;min-width:200px;font-family:var(--sans);font-size:15px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.arcsearch:focus{outline:none;border-color:var(--accent)}
+.arccount{font-family:var(--sans);font-size:13px;color:var(--muted);white-space:nowrap}
+.arccount b{color:var(--ink)}
+.yearchips{max-width:860px;margin:10px auto 2px;display:flex;flex-wrap:wrap;gap:8px}
+.ychip{font-family:var(--sans);font-size:13px;font-weight:600;padding:5px 13px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--glass);cursor:pointer;transition:all .14s}
+.ychip:hover,.ychip.on{border-color:var(--accent);color:var(--ink)}
+.arcyear{max-width:860px;margin:22px auto 8px;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);display:flex;align-items:center;gap:12px}
+.arcyear::after{content:"";flex:1;height:1px;background:var(--line)}
+.arcempty{max-width:860px;margin:30px auto;text-align:center;font-family:var(--sans);color:var(--muted)}
+.scrollhint{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:40;display:flex;flex-direction:column;align-items:center;gap:2px;font-family:var(--sans);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--glass);border:1px solid var(--glassln);border-radius:999px;padding:7px 14px;backdrop-filter:blur(10px);box-shadow:var(--shadow);transition:opacity .3s;animation:hintbob 1.8s ease-in-out infinite}
+.scrollhint.hide{opacity:0;pointer-events:none}
+.scrollhint svg{width:15px;height:15px}
+@keyframes hintbob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.scrollhint{animation:none}}
+.arclist{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2px}
+.arcrow{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 20px;box-shadow:var(--shadow);transition:transform .14s,box-shadow .2s}
+.arcrow:hover{transform:translateY(-1px);box-shadow:var(--shadow2)}
+.arcrow .n{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+.arcrow .dt{font-family:var(--sans);font-size:12.5px;color:var(--faint);white-space:nowrap}
+.arcrow .hl{font-family:var(--serif);font-size:17px;line-height:1.25;color:var(--ink);flex:1 1 320px;min-width:0}
+.arcrow .lk{font-family:var(--sans);font-size:12px;color:var(--accent2);white-space:nowrap}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13px;font-weight:600;padding:10px 18px;border-radius:999px;z-index:80;transition:opacity .25s,transform .25s;box-shadow:var(--shadow2);font-family:var(--sans)}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* animação de entrada — só com JS (sem JS, tudo visível); respeita reduce-motion */
+html.js .reveal{opacity:0;transform:translateY(14px)}
+html.js .reveal.in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s cubic-bezier(.22,.7,.2,1)}
+
+@media(max-width:900px){.home{grid-template-columns:1fr}aside.rail{position:static}.cards{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.sheet{padding:30px 22px 34px}.hero{padding:24px 22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal{opacity:1;transform:none}.rprog{transition:none}}
+@media print{.ebar,.rprog,.toast{display:none!important}.sheet{box-shadow:none!important;border:0!important;border-radius:0!important;max-width:none!important;padding:0!important}body{background:#fff!important}}
+</style></head><body><div class="rprog" id="rprog"></div><header class="ebar" id="ebar"><div class="ebar-in"><a class="ewm" href="../index.html">Stewart <b>on</b> Immigration</a><nav><a href="../index.html" class="on">Latest</a><a href="../archive.html">Archive</a><a href="../about.html">About</a></nav><span class="sp"></span><a class="eicon" href="2026-12-19-pt.html" title="Ler em português">PT</a><span style="position:relative"><button class="eicon" id="shareBtn" title="Share" aria-haspopup="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button><div class="shmenu" id="shMenu" style="position:absolute;right:0;top:42px;min-width:168px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow2);padding:6px;display:none;flex-direction:column;z-index:70;font-family:var(--sans)"><button data-sh="copy" style="display:flex;align-items:center;gap:10px;padding:9px 11px;border:0;background:none;color:var(--ink);font-size:13px;font-weight:600;cursor:pointer;border-radius:9px;text-align:left;width:100%">Copy link</button><a data-sh="li" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;padding:9px 11px;color:var(--ink);font-size:13px;font-weight:600;border-radius:9px">LinkedIn</a><a data-sh="wa" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;padding:9px 11px;color:var(--ink);font-size:13px;font-weight:600;border-radius:9px">WhatsApp</a></div></span><button class="eicon" id="themeBtn" title="Theme" aria-label="Theme"><svg id="thIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg></button></div></header><main><div class="sheet" lang="en"><div class="toprule"><span></span><span>Issue No. 112 · 12/19/2026</span></div><div class="masthead"><h1>Stewart on Immigration</h1><div class="sub byline">Joel Stewart, P.A.</div></div><div class="dateline"><span>Saturday, December 19, 2026</span><span>Rules &amp; Agencies &middot; PERM &amp; Labor Certification &middot; High Skilled Individuals &middot; AOS — Adjustment of Status &middot; Consular &amp; Visa Bulletin &middot; In Perspective</span></div><div class="lead"><div class="kicker">Rules &amp; Agencies · Board of Immigration Appeals</div><h2>The Board rules that not even DACA can pause a removal case</h2><div class="deck">In a new precedent decision, the Board of Immigration Appeals held that DACA — the deferred action that shields those who came to the United States as children — does not authorize closing or terminating a removal case. And, in the same asylum matter, it rejected a proposed &quot;social group&quot; of Salvadorans who report crimes to the police, for lacking both definition and social recognition.</div><p>The decision is Matter of S-D-F-, et al. (Interim Decision #4290; 30 I&amp;N Dec. 353), decided Thursday, December 18, and it caps a week in which the Board had already overruled Matter of Avetisyan and narrowed administrative closure on more than one front. The case bundled two distinct requests: the Salvadoran respondent's asylum claim and a request that her minor children's proceedings be closed or terminated on account of DACA.</p><p>On DACA, the Board was categorical: Deferred Action for Childhood Arrivals is not a valid basis to administratively close or to terminate a removal case. The program, the Board noted, is an exercise of enforcement discretion and, under its own regulation (8 C.F.R. § 236.21(c)(1)), "does not confer any right or entitlement to remain in or reenter" the country; requests for deferred action do not justify delaying proceedings, in line with Matter of Quintero and Matter of Yauri. The Board added that a removal order does not guarantee actual removal either — many with final orders are never removed — so carrying the minors' proceedings to conclusion does not prejudice them.</p><p>On asylum, the Board confirmed that the proposed "particular social group" — "Salvadorans who report serious crimes to law enforcement" — is not legally cognizable. The group is amorphous and without boundaries: it does not distinguish a person who testifies in the open from one who files an anonymous tip, nor does it account for the witness's relationship to the perpetrator or the type of crime, so it could sweep in everyone from domestic-violence victims to lawyers, passersby and even public officials. There was also no evidence that Salvadoran society views such people as a group apart — the "social distinction" requirement. With no valid group, there is no asylum and no withholding.</p><p>The Board noted that its DACA analysis is an independent ground — it does not depend on the Attorney General's decision in Matter of F-B- (30 I&amp;N Dec. 324), which last week denied that any general regulatory authority exists for administrative closure — and set aside the 2024 EOIR docket-management rule, already vacated in court. The appeal was dismissed and the request to close the minors' cases was denied. It is one more brick in the wall that, this December, has been built against the indefinite pausing of cases.</p><div class="src">Official source: <a href="https://www.justice.gov/eoir/media/1478466/dl?inline=">U.S. Department of Justice / EOIR — Matter of S-D-F-, et al., Interim Decision #4290, 30 I&amp;N Dec. 353 (BIA, decided 12/18/2026) ↗</a></div></div><div class="sechead"><h3>Rules &amp; Agencies</h3></div><div class="grid"><div class="item" id="in-a-new-bond-precedent-the-board-orders-detention-without-b" style="scroll-margin-top:72px"><span class="tag t-alert">Precedent</span><h4>In a new bond precedent, the Board orders detention without bond for a visa obtained by fraud</h4><p>The Board designated as precedent Matter of Mba Nsi (Interim Decision #4289; 30 I&amp;N Dec. 350), a bond appeal in which DHS challenged a noncitizen's release on a $2,500 bond. The underlying rule did not change — the noncitizen must prove she is not a flight risk and that a bond can ensure her appearance at hearings (Matter of Guerra, 24 I&amp;N Dec. 37), with the Board reviewing that judgment de novo but the underlying facts only for clear error. On review, the Board pointed out that she had obtained her student visa through fraud and never enrolled, gave no fixed address for roughly four of her five years in the country, offered conflicting housing plans, and had on the horizon only a U.S.-citizen husband's I-130 — not enough to show prima facie eligibility for any relief. It concluded that her flight risk is high enough that no reasonable bond would ensure her appearance, vacated the Immigration Judge's order, and ordered detention without bond.</p><div class="src">Official source: <a href="https://www.justice.gov/eoir/media/1477926/dl?inline=">U.S. Department of Justice / EOIR — Matter of Mba Nsi, Interim Decision #4289, 30 I&amp;N Dec. 350 (BIA 2026) ↗</a></div></div><div class="item" id="the-board-s-appeals-overhaul-moves-through-its-first-week-in" style="scroll-margin-top:72px"><span class="tag t-final">In effect since 12/17</span><h4>The Board&#x27;s appeals overhaul moves through its first week in force</h4><p>Since Wednesday, December 17, the final rule that rewrote appeals at the Board of Immigration Appeals has been in effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37). For decisions issued on or after 12/17, the deadline to appeal an Immigration Judge's order dropped from 30 to 10 days — except on the merits of an asylum claim — briefing now runs 20 simultaneous days with no reply, and summary dismissal by a single member, without a reasoned opinion, is once again the default. Together with this week's decisions on administrative closure, the procedural shift recalibrates two of the Board's powers at once: the power to dispose of an appeal quickly and the power to refuse an indefinite pause of a case. In practice, an adverse order now demands an almost immediate response, with the appeal and its grounds already organized.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-23320">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a></div></div></div><div class="sechead"><h3>PERM &amp; Labor Certification</h3></div><div class="grid"><div class="item" id="the-perm-overhaul-remains-open-for-comment-and-the-window-na" style="scroll-margin-top:72px"><span class="tag t-prop">Proposed rule</span><h4>The PERM overhaul remains open for comment — and the window narrows through the holidays</h4><p>The largest rewrite of labor certification in twenty years remains open for public comment through Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet — all of 20 C.F.R. Part 656 remains in effect until a final rule is issued. The proposal would replace the Sunday print newspaper advertisement with a single electronic recruitment of at least 90 days; create a two-year bar on an employer that has laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker until the I-140 is approved and to report the layoff to the government within five business days; eliminate Schedule A; and move the entire process online. Between Christmas and New Year's, the business days to draft a reasoned comment are few — better to have it ready and file it through regulations.gov before the recess.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-23370">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href="https://www.regulations.gov/docket/ETA-2026-0133">regulations.gov — docket ETA-2026-0133 (comment) ↗</a></div></div><div class="item" id="the-new-prevailing-wage-table-lifts-all-four-perm-levels-at-" style="scroll-margin-top:72px"><span class="tag t-final">Effective 02/09/2027</span><h4>The new prevailing-wage table lifts all four PERM levels at once</h4><p>The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027, and resets the four OEWS wage levels to markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th (FR 2026-25225; 91 FR 82032; based on INA 212(p)(4)). The change is prospective only: it reaches prevailing-wage determinations submitted to the OFLC NPC and filings made on or after that date, without reopening approved PWDs, PERMs or LCAs; redeterminations and Center Director review keep the methodology of the original PWD. For planning new cases, the wage benchmark for a position now comes off a costlier ruler — and it is worth modeling the impact now on offers landing in February.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-25225">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a></div></div></div><div class="sechead"><h3>High Skilled Individuals</h3></div><div class="grid"><div class="item" id="the-proposal-that-resets-the-premium-clock-and-doubles-the-e" style="scroll-margin-top:72px"><span class="tag t-prop">Proposed rule</span><h4>The proposal that resets the premium clock — and doubles the EB-1A and EB-1B timeframe — stays open for comment</h4><p>USCIS's proposed rule redesigning premium processing, the paid service that guarantees a response within a fixed time, remains open for comment through February 16, 2027 (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562). Nothing is in force yet. The clock would start only after USCIS receives everything it needs to decide — form and fee included — would stop and restart at each biometrics appointment or interview, and would end on the date the officer decides, not the date the notice goes out. For the I-140, extraordinary-ability (EB-1A) and outstanding professor and researcher (EB-1B) petitions filed on Form I-907 would see their timeframe doubled, from 15 to 30 business days; the 45-day categories — multinational executives and managers and the national interest waiver — do not change.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-25482">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (proposed rule, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href="https://www.regulations.gov/docket/USCIS-2026-0562">regulations.gov — docket USCIS-2026-0562 (comment) ↗</a></div></div><div class="item" id="two-proposals-that-narrow-the-safety-net-for-those-who-lose-" style="scroll-margin-top:72px"><span class="tag t-prop">Proposed rule</span><h4>Two proposals that narrow the safety net for those who lose a job await a final rule</h4><p>Two DHS projects that would weaken protections for workers in a job-based status have already closed for comment and await final action — and until then, today's rules still apply. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22), the cushion in 8 C.F.R. § 214.1(l)(2) that gives H-1B, L-1, O-1, E or TN holders up to 60 days — or the end of the authorized period, whichever comes first — after employment ends to find a new sponsor or change status. The second would remove the deference USCIS now gives to its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). The takeaway is redoubled caution at every job change and renewal — without anticipating a change that does not yet exist.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-18631">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href="https://www.federalregister.gov/d/2026-20941">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a></div></div></div><div class="sechead"><h3>AOS — Adjustment of Status</h3></div><div class="grid one"><div class="item" id="family-reunification-parole-remains-ended-for-seven-countrie" style="scroll-margin-top:72px"><span class="tag t-final">In effect</span><h4>Family reunification parole remains ended for seven countries — and a timely I-485 protects</h4><p>Since December 11, DHS has ended Family Reunification Parole (FRP) for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Those in the country under that parole receive individual notice with a 60-day end date and have their EAD revoked. There is, however, one exception that decides the outcome: an adjustment-of-status application (Form I-485) received by USCIS on or before December 11 preserves the parole while the adjustment is pending. For the families affected, everything turns on the date the I-485 reached USCIS.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-25224">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, effective 12/11/2026) ↗</a></div></div></div><div class="sechead"><h3>Consular &amp; Visa Bulletin</h3></div><div class="grid"><div class="item" id="visa-screening-by-conduct-and-for-immigrants-by-loyalty-rema" style="scroll-margin-top:72px"><span class="tag t-alert">Executive Order</span><h4>Visa screening by conduct — and, for immigrants, by loyalty — remains in force</h4><p>Executive Order 14442, "Protecting Americans From Foreign Extremism," remains in force (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15). It directs the consular officer, on every visa application, to consider whether the applicant has committed or endorsed eight categories of serious conduct — from sexual offenses against women and children to human trafficking and violence against women and police. For the immigrant visa — the one that leads to a green card — it adds one more test: whether the person harbors animosity toward the citizens, culture, government, institutions or founding principles of the United States. Section 2 delegates to the Secretary of State the presidential authority of section 215(a) of the Act (8 U.S.C. 1185); the order creates no enforceable right and names no countries. Because it is an Executive instruction to the government's own officers, it applies from signing — but its practical contours depend on the guidance the State Department and USCIS have yet to write.</p><div class="src">Official source: <a href="https://www.federalregister.gov/d/2026-25588">Federal Register 2026-25588 — Executive Order 14442, "Protecting Americans From Foreign Extremism" (presidential document, 91 FR 82959, published 12/15/2026) ↗</a></div></div><div class="item" id="the-december-bulletin-remains-in-effect-and-warns-retrogress" style="scroll-margin-top:72px"><span class="tag t-final">Visa Bulletin</span><h4>The December bulletin remains in effect and warns: retrogression may come in the months ahead</h4><p>The Visa Bulletin in force is still the one for December 2026 — the January 2027 bulletin has not yet been released — and it carries a warning worth the attention of anyone waiting for an employment green card. The State Department notes that the pace of immigrant-visa issuance has fallen because of presidential proclamations (10949 and 10998) and that it may be necessary to retrogress dates in the coming months, with categories possibly becoming unavailable if they hit the annual limit. In the final action dates, India and China remain the most backlogged: EB-2 India is stuck at November 1, 2013 and China at October 1, 2021; EB-3 India at January 22, 2014. For someone born in India or China, a recent priority date still waits years; for the rest of the world, the dates move more freely. It is worth checking a case's priority date against the bulletin before any adjustment filing.</p><div class="src">Official source: <a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html">U.S. Department of State — Visa Bulletin for December 2026 (current bulletin) ↗</a></div></div></div><div class="sechead"><h3>In Perspective</h3></div><div class="grid one"><div class="item" id="where-the-particular-social-group-comes-from-and-why-it-is-s" style="scroll-margin-top:72px"><span class="tag t-final"></span><h4>Where the &quot;particular social group&quot; comes from — and why it is so hard to define</h4><p>When the Board this week rejected the group of "Salvadorans who report crimes to the police," it was applying one of the most slippery ideas in asylum law. The statute lists five grounds of persecution that open the door to refuge — race, religion, nationality, political opinion and "membership in a particular social group" (INA 101(a)(42); 8 U.S.C. 1101(a)(42)). The first four have shape; the fifth was born open-ended, and it fell to the administrative tribunals to fill it in.</p><p>The cornerstone is Matter of Acosta, 19 I&amp;N Dec. 211, from 1985. There the Board read "particular social group" by the company of the other four grounds and held that the group must turn on an immutable characteristic — one its members cannot change, or should not be required to change because it is fundamental to their identity or conscience. Sex, kinship ties, a shared past experience: all could qualify. What would not suffice was a chosen or circumstantial trait.</p><p>Decades later, in two 2014 decisions — Matter of M-E-V-G-, 26 I&amp;N Dec. 227, and Matter of W-G-R-, 26 I&amp;N Dec. 208 — the Board layered two more requirements on that first one. Beyond the immutable characteristic, the group must be defined with "particularity" (clear boundaries that say who is in and who is out) and have "social distinction" (be perceived as a group apart by the society of origin itself). It is that three-part test the Board applied now: the witness group would be too broad — it could hold the lawyer, the victim, the passerby — and there was no proof that El Salvador views a person who reports a crime as a distinct class. The category the statute left open remains, four decades on, the most contested in asylum — and the one that most depends on how the group is drawn in the petition.</p><div class="src">Official source: <a href="https://www.usdoj.gov/eoir/vll/intdec/vol26/3795.pdf">U.S. Department of Justice / EOIR — Matter of M-E-V-G-, 26 I&amp;N Dec. 227 (BIA 2014) ↗</a> · <a href="https://www.usdoj.gov/eoir/vll/intdec/vol26/3794.pdf">EOIR — Matter of W-G-R-, 26 I&amp;N Dec. 208 (BIA 2014) ↗</a></div></div></div><div class="exped"><a href="https://www.joelstewartpa.com/">Joel Stewart, P.A.</a></div><div class="disclaimer">General information only; not legal advice. Reading this bulletin, or interacting with any linked content, creates no attorney-client relationship. Compiled from official and primary sources.</div></div></main><footer class="sitefoot"><div class="social"><a href="https://www.joelstewartpa.com/" target="_blank" rel="noopener" title="Website" aria-label="Website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a><a href="https://www.linkedin.com/in/joelstewartpa" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.5 8h4V24h-4zM8 8h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 4 0 4.7 2.6 4.7 6V24h-4v-7.1c0-1.7 0-3.9-2.4-3.9s-2.7 1.8-2.7 3.8V24H8z"/></svg></a><a href="https://www.reddit.com/user/JS-FGI" target="_blank" rel="noopener" title="Reddit" aria-label="Reddit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="9"/><circle cx="8.5" cy="13" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="13" r="1.1" fill="currentColor" stroke="none"/><path d="M9 16.5c1.8 1.2 4.2 1.2 6 0"/><circle cx="19" cy="6.5" r="1.4"/><path d="M15 5.2 16.8 5"/></svg></a><a href="https://joelstewartpa.substack.com" target="_blank" rel="noopener" title="Substack" aria-label="Substack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M4 4h16v2.4H4zM4 8.3h16V22l-8-4.2L4 22z"/></svg></a><a href="https://www.instagram.com/joel.miami" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a></div><div class="contact">Written contact only: <b>js@joelstewartpa.com</b> · WhatsApp <b>+1 954-772-7600</b></div><div class="legal"><b>Disclaimer:</b> This bulletin is provided for general informational purposes only and does not constitute legal advice. Reading it, or interacting with any linked content, creates no attorney-client relationship. Consult a qualified attorney before acting on any matter.</div><div class="stamp">&copy; 2026 <b>Joel Stewart, P.A.</b> · All rights reserved.</div></footer><script>/* Stewart on Immigration — interações compartilhadas (tema, progresso, share, reveal). */
+(function(){
+  var root=document.documentElement, tkey='soi-theme';
+  root.classList.add('js');
+  var SUN='<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8l1.8-1.8M18 6l1.8-1.8"/>';
+  var MOON='<path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/>';
+  function get(){var t=null;try{t=localStorage.getItem(tkey)}catch(e){} return t||'light';}
+  function apply(t){root.setAttribute('data-theme',t);var ic=document.getElementById('thIcon');if(ic)ic.innerHTML=(t==='dark')?SUN:MOON;}
+  apply(get());
+  var tb=document.getElementById('themeBtn');
+  if(tb)tb.addEventListener('click',function(){var c=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(c);try{localStorage.setItem(tkey,c)}catch(e){}});
+
+  // barra: sombra ao rolar + progresso de leitura (página inteira, standalone)
+  var bar=document.getElementById('ebar'), rp=document.getElementById('rprog');
+  function onScroll(){
+    var h=document.documentElement, sc=h.scrollTop||document.body.scrollTop, mx=(h.scrollHeight-h.clientHeight)||1;
+    if(bar){ if(sc>6) bar.classList.add('scrolled'); else bar.classList.remove('scrolled'); }
+    if(rp){ rp.style.width=(100*sc/mx)+'%'; }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  // toast
+  var toast=document.createElement('div'); toast.className='toast'; document.body.appendChild(toast); var tt;
+  function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1800);}
+  window.__soiToast=say;
+
+  // menu compartilhar
+  var sb=document.getElementById('shareBtn'), menu=document.getElementById('shMenu');
+  function cur(){return {u:location.href,t:document.title};}
+  if(sb&&menu){
+    sb.addEventListener('click',function(e){e.stopPropagation();var x=cur();
+      var li=menu.querySelector('[data-sh=li]'); if(li) li.href='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(x.u);
+      var wa=menu.querySelector('[data-sh=wa]'); if(wa) wa.href='https://wa.me/?text='+encodeURIComponent(x.t+' '+x.u);
+      menu.classList.toggle('on');});
+    var cp=menu.querySelector('[data-sh=copy]');
+    if(cp) cp.addEventListener('click',function(){var x=cur();
+      if(navigator.share){navigator.share({title:x.t,url:x.u}).catch(function(){});}
+      else if(navigator.clipboard){navigator.clipboard.writeText(x.u).then(function(){say('Link copiado')},function(){say(x.u)});}
+      else say(x.u); menu.classList.remove('on');});
+    document.addEventListener('click',function(){menu.classList.remove('on');});
+  }
+  // botões "compartilhar" de card (data-share no card com data-url/data-title)
+  document.querySelectorAll('[data-cardshare]').forEach(function(b){
+    b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();
+      var u=b.getAttribute('data-url')||location.href, t=b.getAttribute('data-title')||document.title;
+      if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});}
+      else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){say('Link copiado')},function(){say(u)});}
+      else say(u);});
+  });
+
+  // reveal on scroll
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window && els.length){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    els.forEach(function(el){io.observe(el);});
+  } else { els.forEach(function(el){el.classList.add('in');}); }
+
+  // registra leitura (conveniência local)
+  try{var slug=location.pathname.split('/').pop();localStorage.setItem('soi-last',JSON.stringify({u:slug,t:document.title,ts:Date.now()}));}catch(e){}
+})();
+</script></body></html>

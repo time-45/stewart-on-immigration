@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-19",
+ "issue": 112,
+ "en": {
+  "date_long": "Saturday, December 19, 2026",
+  "date_short": "12/19/2026",
+  "lead": {
+   "kicker": "Rules & Agencies · Board of Immigration Appeals",
+   "headline": "The Board rules that not even DACA can pause a removal case",
+   "deck": "In a new precedent decision, the Board of Immigration Appeals held that DACA — the deferred action that shields those who came to the United States as children — does not authorize closing or terminating a removal case. And, in the same asylum matter, it rejected a proposed \"social group\" of Salvadorans who report crimes to the police, for lacking both definition and social recognition.",
+   "body": [
+    "The decision is Matter of S-D-F-, et al. (Interim Decision #4290; 30 I&amp;N Dec. 353), decided Thursday, December 18, and it caps a week in which the Board had already overruled Matter of Avetisyan and narrowed administrative closure on more than one front. The case bundled two distinct requests: the Salvadoran respondent's asylum claim and a request that her minor children's proceedings be closed or terminated on account of DACA.",
+    "On DACA, the Board was categorical: Deferred Action for Childhood Arrivals is not a valid basis to administratively close or to terminate a removal case. The program, the Board noted, is an exercise of enforcement discretion and, under its own regulation (8 C.F.R. § 236.21(c)(1)), \"does not confer any right or entitlement to remain in or reenter\" the country; requests for deferred action do not justify delaying proceedings, in line with Matter of Quintero and Matter of Yauri. The Board added that a removal order does not guarantee actual removal either — many with final orders are never removed — so carrying the minors' proceedings to conclusion does not prejudice them.",
+    "On asylum, the Board confirmed that the proposed \"particular social group\" — \"Salvadorans who report serious crimes to law enforcement\" — is not legally cognizable. The group is amorphous and without boundaries: it does not distinguish a person who testifies in the open from one who files an anonymous tip, nor does it account for the witness's relationship to the perpetrator or the type of crime, so it could sweep in everyone from domestic-violence victims to lawyers, passersby and even public officials. There was also no evidence that Salvadoran society views such people as a group apart — the \"social distinction\" requirement. With no valid group, there is no asylum and no withholding.",
+    "The Board noted that its DACA analysis is an independent ground — it does not depend on the Attorney General's decision in Matter of F-B- (30 I&amp;N Dec. 324), which last week denied that any general regulatory authority exists for administrative closure — and set aside the 2024 EOIR docket-management rule, already vacated in court. The appeal was dismissed and the request to close the minors' cases was denied. It is one more brick in the wall that, this December, has been built against the indefinite pausing of cases."
+   ],
+   "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1478466/dl?inline=\">U.S. Department of Justice / EOIR — Matter of S-D-F-, et al., Interim Decision #4290, 30 I&amp;N Dec. 353 (BIA, decided 12/18/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>In effect since Wednesday, 12/17:</strong> the Board's final appeals rule (FR 2026-23320) — appeal deadline from 30 to 10 days and single-member summary dismissal as the default, for decisions issued on or after 12/17.",
+   "<strong>This week, at the Board:</strong> two new precedents — Matter of S-D-F- (#4290), denying DACA as a basis to close a case, and Matter of Mba Nsi (#4289), on detention and flight risk arising from visa fraud.",
+   "<strong>Tuesday, 12/29:</strong> comments close on the CDC order suspending the entry of those who passed through the Democratic Republic of the Congo, Uganda or South Sudan because of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> comments close on the Head Start proposal on immigration-status verification through SAVE (FR 2026-25211).",
+   "<strong>Thursday, 01/15/2027:</strong> comments close (30-day notice) on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> comments close on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133) — the window runs through the holidays; the same day, the NIFA research-stipend rule, reserved to citizens, nationals and lawful permanent residents, takes effect (FR 2026-25780).",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — all four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date.",
+   "<strong>Friday, 02/12/2027:</strong> Lebanon's TPS designation ends (FR 2026-25329) — qualifying EADs are automatically extended to that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> comments close on the USCIS proposal on the premium-processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — including the rise of EB-1A and EB-1B from 15 to 30 business days."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "Precedent",
+      "tagtype": "alert",
+      "title": "In a new bond precedent, the Board orders detention without bond for a visa obtained by fraud",
+      "deck": "The Board designated as precedent Matter of Mba Nsi (Interim Decision #4289; 30 I&N Dec. 350), a bond appeal in which DHS challenged a noncitizen's release on a $2,500 bond.",
+      "body": [
+       "The Board designated as precedent Matter of Mba Nsi (Interim Decision #4289; 30 I&amp;N Dec. 350), a bond appeal in which DHS challenged a noncitizen's release on a $2,500 bond. The underlying rule did not change — the noncitizen must prove she is not a flight risk and that a bond can ensure her appearance at hearings (Matter of Guerra, 24 I&amp;N Dec. 37), with the Board reviewing that judgment de novo but the underlying facts only for clear error. On review, the Board pointed out that she had obtained her student visa through fraud and never enrolled, gave no fixed address for roughly four of her five years in the country, offered conflicting housing plans, and had on the horizon only a U.S.-citizen husband's I-130 — not enough to show prima facie eligibility for any relief. It concluded that her flight risk is high enough that no reasonable bond would ensure her appearance, vacated the Immigration Judge's order, and ordered detention without bond."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1477926/dl?inline=\">U.S. Department of Justice / EOIR — Matter of Mba Nsi, Interim Decision #4289, 30 I&amp;N Dec. 350 (BIA 2026) ↗</a>"
+     },
+     {
+      "tag": "In effect since 12/17",
+      "tagtype": "final",
+      "title": "The Board's appeals overhaul moves through its first week in force",
+      "deck": "Since Wednesday, December 17, the final rule that rewrote appeals at the Board of Immigration Appeals has been in effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37).",
+      "body": [
+       "Since Wednesday, December 17, the final rule that rewrote appeals at the Board of Immigration Appeals has been in effect (FR 2026-23320; 91 FR 73876; RIN 1125-AB37). For decisions issued on or after 12/17, the deadline to appeal an Immigration Judge's order dropped from 30 to 10 days — except on the merits of an asylum claim — briefing now runs 20 simultaneous days with no reply, and summary dismissal by a single member, without a reasoned opinion, is once again the default. Together with this week's decisions on administrative closure, the procedural shift recalibrates two of the Board's powers at once: the power to dispose of an appeal quickly and the power to refuse an indefinite pause of a case. In practice, an adverse order now demands an almost immediate response, with the appeal and its grounds already organized."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (final rule, 91 FR 73876, effective 12/17/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The PERM overhaul remains open for comment — and the window narrows through the holidays",
+      "deck": "The largest rewrite of labor certification in twenty years remains open for public comment through Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133).",
+      "body": [
+       "The largest rewrite of labor certification in twenty years remains open for public comment through Tuesday, January 19, 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; docket ETA-2026-0133). Nothing is in force yet — all of 20 C.F.R. Part 656 remains in effect until a final rule is issued. The proposal would replace the Sunday print newspaper advertisement with a single electronic recruitment of at least 90 days; create a two-year bar on an employer that has laid off U.S. workers in the same occupation, with a duty to consider the laid-off worker until the I-140 is approved and to report the layoff to the government within five business days; eliminate Schedule A; and move the entire process online. Between Christmas and New Year's, the business days to draft a reasoned comment are few — better to have it ready and file it through regulations.gov before the recess."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (proposed rule, 91 FR 73916, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 (comment) ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "The new prevailing-wage table lifts all four PERM levels at once",
+      "deck": "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027, and resets the four OEWS wage levels to markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule takes effect on February 9, 2027, and resets the four OEWS wage levels to markedly higher percentiles: Level I rises from the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th (FR 2026-25225; 91 FR 82032; based on INA 212(p)(4)). The change is prospective only: it reaches prevailing-wage determinations submitted to the OFLC NPC and filings made on or after that date, without reopening approved PWDs, PERMs or LCAs; redeterminations and Center Director review keep the methodology of the original PWD. For planning new cases, the wage benchmark for a position now comes off a costlier ruler — and it is worth modeling the impact now on offers landing in February."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "The proposal that resets the premium clock — and doubles the EB-1A and EB-1B timeframe — stays open for comment",
+      "deck": "USCIS's proposed rule redesigning premium processing, the paid service that guarantees a response within a fixed time, remains open for comment through February 16, 2027 (FR 2026-25482; 91 FR 82691; RIN 1615-AD25;…",
+      "body": [
+       "USCIS's proposed rule redesigning premium processing, the paid service that guarantees a response within a fixed time, remains open for comment through February 16, 2027 (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; docket USCIS-2026-0562). Nothing is in force yet. The clock would start only after USCIS receives everything it needs to decide — form and fee included — would stop and restart at each biometrics appointment or interview, and would end on the date the officer decides, not the date the notice goes out. For the I-140, extraordinary-ability (EB-1A) and outstanding professor and researcher (EB-1B) petitions filed on Form I-907 would see their timeframe doubled, from 15 to 30 business days; the 45-day categories — multinational executives and managers and the national interest waiver — do not change."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (proposed rule, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 (comment) ↗</a>"
+     },
+     {
+      "tag": "Proposed rule",
+      "tagtype": "prop",
+      "title": "Two proposals that narrow the safety net for those who lose a job await a final rule",
+      "deck": "Two DHS projects that would weaken protections for workers in a job-based status have already closed for comment and await final action — and until then, today's rules still apply.",
+      "body": [
+       "Two DHS projects that would weaken protections for workers in a job-based status have already closed for comment and await final action — and until then, today's rules still apply. The first would eliminate the discretionary grace period of up to 60 days (FR 2026-18631; 91 FR 57807; RIN 1615-AD22), the cushion in 8 C.F.R. § 214.1(l)(2) that gives H-1B, L-1, O-1, E or TN holders up to 60 days — or the end of the authorized period, whichever comes first — after employment ends to find a new sponsor or change status. The second would remove the deference USCIS now gives to its own prior approvals when reviewing an extension (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). The takeaway is redoubled caution at every job change and renewal — without anticipating a change that does not yet exist."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (proposed rule, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "In effect",
+      "tagtype": "final",
+      "title": "Family reunification parole remains ended for seven countries — and a timely I-485 protects",
+      "deck": "Since December 11, DHS has ended Family Reunification Parole (FRP) for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "Since December 11, DHS has ended Family Reunification Parole (FRP) for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Those in the country under that parole receive individual notice with a 60-day end date and have their EAD revoked. There is, however, one exception that decides the outcome: an adjustment-of-status application (Form I-485) received by USCIS on or before December 11 preserves the parole while the adjustment is pending. For the families affected, everything turns on the date the I-485 reached USCIS."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, effective 12/11/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Executive Order",
+      "tagtype": "alert",
+      "title": "Visa screening by conduct — and, for immigrants, by loyalty — remains in force",
+      "deck": "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" remains in force (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15).",
+      "body": [
+       "Executive Order 14442, \"Protecting Americans From Foreign Extremism,\" remains in force (FR 2026-25588; 91 FR 82959; signed 12/09, published 12/15). It directs the consular officer, on every visa application, to consider whether the applicant has committed or endorsed eight categories of serious conduct — from sexual offenses against women and children to human trafficking and violence against women and police. For the immigrant visa — the one that leads to a green card — it adds one more test: whether the person harbors animosity toward the citizens, culture, government, institutions or founding principles of the United States. Section 2 delegates to the Secretary of State the presidential authority of section 215(a) of the Act (8 U.S.C. 1185); the order creates no enforceable right and names no countries. Because it is an Executive instruction to the government's own officers, it applies from signing — but its practical contours depend on the guidance the State Department and USCIS have yet to write."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (presidential document, 91 FR 82959, published 12/15/2026) ↗</a>"
+     },
+     {
+      "tag": "Visa Bulletin",
+      "tagtype": "final",
+      "title": "The December bulletin remains in effect and warns: retrogression may come in the months ahead",
+      "deck": "The Visa Bulletin in force is still the one for December 2026 — the January 2027 bulletin has not yet been released — and it carries a warning worth the attention of anyone waiting for an employment green card.",
+      "body": [
+       "The Visa Bulletin in force is still the one for December 2026 — the January 2027 bulletin has not yet been released — and it carries a warning worth the attention of anyone waiting for an employment green card. The State Department notes that the pace of immigrant-visa issuance has fallen because of presidential proclamations (10949 and 10998) and that it may be necessary to retrogress dates in the coming months, with categories possibly becoming unavailable if they hit the annual limit. In the final action dates, India and China remain the most backlogged: EB-2 India is stuck at November 1, 2013 and China at October 1, 2021; EB-3 India at January 22, 2014. For someone born in India or China, a recent priority date still waits years; for the rest of the world, the dates move more freely. It is worth checking a case's priority date against the bulletin before any adjustment filing."
+      ],
+      "src": "Official source: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html\">U.S. Department of State — Visa Bulletin for December 2026 (current bulletin) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Where the \"particular social group\" comes from — and why it is so hard to define",
+      "deck": "When the Board this week rejected the group of \"Salvadorans who report crimes to the police,\" it was applying one of the most slippery ideas in asylum law.",
+      "body": [
+       "When the Board this week rejected the group of \"Salvadorans who report crimes to the police,\" it was applying one of the most slippery ideas in asylum law. The statute lists five grounds of persecution that open the door to refuge — race, religion, nationality, political opinion and \"membership in a particular social group\" (INA 101(a)(42); 8 U.S.C. 1101(a)(42)). The first four have shape; the fifth was born open-ended, and it fell to the administrative tribunals to fill it in.",
+       "The cornerstone is Matter of Acosta, 19 I&amp;N Dec. 211, from 1985. There the Board read \"particular social group\" by the company of the other four grounds and held that the group must turn on an immutable characteristic — one its members cannot change, or should not be required to change because it is fundamental to their identity or conscience. Sex, kinship ties, a shared past experience: all could qualify. What would not suffice was a chosen or circumstantial trait.",
+       "Decades later, in two 2014 decisions — Matter of M-E-V-G-, 26 I&amp;N Dec. 227, and Matter of W-G-R-, 26 I&amp;N Dec. 208 — the Board layered two more requirements on that first one. Beyond the immutable characteristic, the group must be defined with \"particularity\" (clear boundaries that say who is in and who is out) and have \"social distinction\" (be perceived as a group apart by the society of origin itself). It is that three-part test the Board applied now: the witness group would be too broad — it could hold the lawyer, the victim, the passerby — and there was no proof that El Salvador views a person who reports a crime as a distinct class. The category the statute left open remains, four decades on, the most contested in asylum — and the one that most depends on how the group is drawn in the petition."
+      ],
+      "src": "Official source: <a href=\"https://www.usdoj.gov/eoir/vll/intdec/vol26/3795.pdf\">U.S. Department of Justice / EOIR — Matter of M-E-V-G-, 26 I&amp;N Dec. 227 (BIA 2014) ↗</a> · <a href=\"https://www.usdoj.gov/eoir/vll/intdec/vol26/3794.pdf\">EOIR — Matter of W-G-R-, 26 I&amp;N Dec. 208 (BIA 2014) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Sábado, 19 de dezembro de 2026",
+  "date_short": "19/12/2026",
+  "lead": {
+   "kicker": "Regras & Agências · Board of Immigration Appeals",
+   "headline": "O Board decide que nem o DACA serve para pausar um processo de remoção",
+   "deck": "Em nova decisão designada precedente, o Board of Immigration Appeals negou que o DACA — a ação diferida que protege quem chegou aos Estados Unidos ainda criança — autorize fechar ou encerrar um processo de remoção. E, no mesmo caso de asilo, rejeitou um \"grupo social\" de salvadorenhos que denunciam crimes à polícia, por lhe faltarem contorno e reconhecimento social.",
+   "body": [
+    "A decisão é o Matter of S-D-F-, et al. (Interim Decision #4290; 30 I&amp;N Dec. 353), julgada na quinta-feira, 18 de dezembro, e vem fechar uma semana em que o Board já havia derrubado o Matter of Avetisyan e estreitado, em mais de uma frente, o fechamento administrativo. O caso reunia dois pedidos distintos: o de asilo da requerente salvadorenha e o pedido de que os processos de seus filhos menores fossem fechados ou encerrados em razão do DACA.",
+    "Sobre o DACA, o Board foi categórico: o Deferred Action for Childhood Arrivals não é fundamento válido para fechar administrativamente nem para encerrar um processo de remoção. O programa, lembrou o Board, é exercício de discricionariedade de execução e, pelo próprio regulamento (8 CFR 236.21(c)(1)), \"não confere direito ou expectativa de permanecer ou reentrar no país\"; pedidos de ação diferida não justificam adiar o processo, na linha do Matter of Quintero e do Matter of Yauri. O Board acrescentou que uma ordem de remoção tampouco garante a remoção efetiva — muitos com ordem final nunca chegam a ser removidos —, de modo que levar o processo dos menores até o fim não lhes causa prejuízo.",
+    "Sobre o asilo, o Board confirmou que o \"grupo social particular\" proposto — \"salvadorenhos que denunciam crimes graves à polícia\" — não é reconhecível em direito. O grupo seria amorfo e sem contorno: não distingue quem presta depoimento pessoalmente de quem faz uma denúncia anônima, nem leva em conta a relação da testemunha com o criminoso ou o tipo de crime, podendo abranger desde vítimas de violência doméstica até advogados, transeuntes e até agentes públicos. Faltava, ainda, prova de que a sociedade salvadorenha enxergue essas pessoas como um grupo à parte — a chamada \"distinção social\". Sem grupo válido, não há asilo nem withholding.",
+    "O Board registrou que sua análise do DACA é fundamento autônomo — independe da decisão do procurador-geral no Matter of F-B- (30 I&amp;N Dec. 324), que na semana passada negou existir autoridade regulamentar geral para o fechamento administrativo — e deixou de lado a regra de gestão de pauta de 2024 do EOIR, já anulada em juízo. O recurso foi negado e o pedido de fechamento dos menores, indeferido. É mais um tijolo no muro que, neste dezembro, foi erguido contra a pausa indefinida de processos."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1478466/dl?inline=\">U.S. Department of Justice / EOIR — Matter of S-D-F-, et al., Interim Decision #4290, 30 I&amp;N Dec. 353 (BIA, decidida 18/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Em vigor desde quarta, 17/12:</strong> a regra final dos recursos no Board (FR 2026-23320) — recurso de 30 para 10 dias e dispensa sumária por um único membro como padrão, para as decisões proferidas de 17/12 em diante.",
+   "<strong>Esta semana, no Board:</strong> dois novos precedentes — Matter of S-D-F- (#4290), que nega o DACA como base para fechar um processo, e Matter of Mba Nsi (#4289), sobre detenção e risco de fuga por fraude de visto.",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Quinta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados; no mesmo dia entra em vigor a regra de bolsas de pesquisa da NIFA, reservada a cidadãos, nacionais e residentes permanentes (FR 2026-25780).",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data.",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Precedente",
+      "tagtype": "alert",
+      "title": "Em novo precedente de fiança, o Board manda deter sem fiança quem obteve o visto por fraude",
+      "deck": "O Board designou precedente o Matter of Mba Nsi (Interim Decision #4289; 30 I&N Dec. 350), um recurso de fiança em que o DHS atacou a soltura de uma estrangeira mediante fiança de US$ 2.500.",
+      "body": [
+       "O Board designou precedente o Matter of Mba Nsi (Interim Decision #4289; 30 I&amp;N Dec. 350), um recurso de fiança em que o DHS atacou a soltura de uma estrangeira mediante fiança de US$ 2.500. A regra de fundo não mudou — cabe ao estrangeiro provar que não é risco de fuga e que uma fiança garante seu comparecimento às audiências (Matter of Guerra, 24 I&amp;N Dec. 37), e o Board revê esse juízo de novo, mas confere os fatos subjacentes só por erro manifesto. Ao reexaminar o caso, o Board apontou que a mulher obtivera o visto de estudante por fraude e não se matriculou, não deu endereço fixo por cerca de quatro de seus cinco anos no país, apresentou planos de moradia contraditórios e tinha, no horizonte, apenas um I-130 do marido cidadão — insuficiente para mostrar elegibilidade prima facie a algum alívio. Concluiu que o risco de fuga é tão alto que nenhuma fiança razoável garantiria o comparecimento, anulou a ordem do juiz e determinou a detenção sem fiança."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1477926/dl?inline=\">U.S. Department of Justice / EOIR — Matter of Mba Nsi, Interim Decision #4289, 30 I&amp;N Dec. 350 (BIA 2026) ↗</a>"
+     },
+     {
+      "tag": "Em vigor desde 17/12",
+      "tagtype": "final",
+      "title": "A reforma dos recursos no Board atravessa sua primeira semana de vigência",
+      "deck": "Desde quarta-feira, 17 de dezembro, está em vigor a regra final que reescreveu a apelação no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37).",
+      "body": [
+       "Desde quarta-feira, 17 de dezembro, está em vigor a regra final que reescreveu a apelação no Board of Immigration Appeals (FR 2026-23320; 91 FR 73876; RIN 1125-AB37). Para as decisões proferidas de 17/12 em diante, o prazo para recorrer de uma ordem do juiz de imigração caiu de 30 para 10 dias — ressalvado o mérito do pedido de asilo —, as razões escritas correm em 20 dias simultâneos sem réplica, e a dispensa sumária por um único membro, em despacho sem opinião fundamentada, voltou a ser o padrão. Somada às decisões da semana sobre o fechamento administrativo, a virada de rito recalibra ao mesmo tempo dois poderes do Board: o de descartar depressa um recurso e o de recusar a pausa indefinida de um processo. Na prática, uma ordem desfavorável agora exige reação quase imediata, com recurso e fundamentos já organizados."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23320\">Federal Register 2026-23320 — Appellate Procedures for the Board of Immigration Appeals (regra final, 91 FR 73876, vigente 17/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A reforma do PERM segue em consulta — e a janela encolhe entre os feriados",
+      "deck": "A maior revisão da certificação de trabalho em vinte anos continua aberta a comentário público até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133).",
+      "body": [
+       "A maior revisão da certificação de trabalho em vinte anos continua aberta a comentário público até terça-feira, 19 de janeiro de 2027 (FR 2026-23370; 91 FR 73916; RIN 1205-AC29; processo ETA-2026-0133). Nada vigora ainda — o 20 CFR Parte 656 segue inteiro em vigor até que nasça uma regra final. A proposta trocaria o anúncio impresso de domingo em jornal por um único recrutamento eletrônico de pelo menos 90 dias; criaria uma trava de dois anos ao empregador que tenha demitido trabalhadores americanos na mesma ocupação, com dever de considerar o demitido até a aprovação do I-140 e de reportar o layoff ao governo em cinco dias úteis; eliminaria a Schedule A; e levaria todo o trâmite ao meio eletrônico. Entre o Natal e o Ano-Novo, os dias úteis para redigir um comentário fundamentado são poucos — convém deixá-lo pronto e protocolá-lo pelo regulations.gov antes do recesso."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Program (regra proposta, 91 FR 73916, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "A nova tabela de prevailing wage eleva os quatro níveis do PERM de uma vez",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho entra em vigor em 9 de fevereiro de 2027 e recoloca os quatro níveis salariais da base OEWS em percentis bem mais altos: o nível I sobe do 17º ao 34º percentil, o II do 34º ao 52º, o III do 50º ao 70º e o IV do 67º ao 88º (FR 2026-25225; 91 FR 82032; base no INA 212(p)(4)). A mudança é só prospectiva: alcança as determinações de salário submetidas ao NPC do OFLC e os pedidos protocolados a partir dessa data, sem reabrir PWD, PERM ou LCA já aprovados; a redeterminação e a revisão pelo Center Director mantêm a metodologia do PWD original. Para o planejamento de casos novos, o salário de referência do cargo passa a sair de uma régua mais cara — e vale calcular desde já o impacto nas ofertas que entrarão em fevereiro."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "A proposta que muda o relógio do premium — e dobra o prazo do EB-1A e do EB-1B — segue em consulta",
+      "deck": "Continua aberta a comentário, até 16 de fevereiro de 2027, a regra proposta do USCIS que redesenha o processamento premium, o serviço pago que garante resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25;…",
+      "body": [
+       "Continua aberta a comentário, até 16 de fevereiro de 2027, a regra proposta do USCIS que redesenha o processamento premium, o serviço pago que garante resposta em prazo fixo (FR 2026-25482; 91 FR 82691; RIN 1615-AD25; processo USCIS-2026-0562). Nada vigora ainda. O relógio só começaria depois que o USCIS recebesse tudo o que precisa para decidir — formulário e taxa inclusos —, pararia e reiniciaria a cada biometria ou entrevista marcada, e terminaria na data em que o oficial decide, não na data em que a notificação sai. Para o I-140, as petições de habilidade extraordinária (EB-1A) e de professores e pesquisadores destacados (EB-1B) feitas com o Formulário I-907 teriam o prazo dobrado, de 15 para 30 dias úteis; as categorias de 45 dias — executivos e gerentes multinacionais e o national interest waiver — não mudam."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (regra proposta, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 (comentar) ↗</a>"
+     },
+     {
+      "tag": "Regra proposta",
+      "tagtype": "prop",
+      "title": "Duas propostas que estreitam a rede de quem perde o emprego aguardam regra final",
+      "deck": "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, as regras de hoje continuam valendo.",
+      "body": [
+       "Dois projetos do DHS que enfraqueceriam a proteção de quem está em visto de trabalho já tiveram os comentários encerrados e aguardam ato final — e, até lá, as regras de hoje continuam valendo. O primeiro eliminaria o período de graça discricionário de até 60 dias (FR 2026-18631; 91 FR 57807; RIN 1615-AD22), o colchão do 8 CFR 214.1(l)(2) que dá a quem está em H-1B, L-1, O-1, E ou TN até 60 dias — ou o fim do período de status, o que vier antes — após cessar o emprego para achar novo patrocinador ou mudar de status. O segundo removeria a deferência que o USCIS hoje dá às próprias aprovações anteriores ao analisar uma extensão (FR 2026-20941; 91 FR 65119; RIN 1615-AD26). A leitura é de cautela redobrada em cada troca de emprego e renovação — sem antecipar mudança que ainda não existe."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-18631\">Federal Register 2026-18631 — Eliminating the Discretionary 60-Day Grace Period (regra proposta, 91 FR 57807) ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-20941\">Federal Register 2026-20941 — Removing Deference to Prior USCIS Determinations (regra proposta, 91 FR 65119) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Em vigor",
+      "tagtype": "final",
+      "title": "O parole de reunião familiar segue encerrado para sete países — e o I-485 a tempo protege",
+      "deck": "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12).",
+      "body": [
+       "Desde 11 de dezembro, o DHS encerrou o Family Reunification Parole (FRP) para Colômbia, Cuba, Equador, El Salvador, Guatemala, Haiti e Honduras (FR 2026-25224; 91 FR 81505; RIN 1615-ZC12). Quem estava no país sob esse parole recebe aviso individual com término em 60 dias e tem o EAD revogado. Há, porém, uma exceção que define o desfecho: o pedido de ajuste de status (Formulário I-485) recebido pelo USCIS até 11 de dezembro preserva o parole enquanto o ajuste tramita. Para as famílias alcançadas, tudo depende da data em que o I-485 chegou ao USCIS."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25224\">Federal Register 2026-25224 — Termination of Categorical Parole Programs (Family Reunification Parole, 91 FR 81505, vigente 11/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Decreto",
+      "tagtype": "alert",
+      "title": "Segue em vigor a triagem de vistos pela conduta — e, no imigrante, pela lealdade",
+      "deck": "Continua em vigor o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12).",
+      "body": [
+       "Continua em vigor o Decreto Executivo 14442, \"Protecting Americans From Foreign Extremism\" (FR 2026-25588; 91 FR 82959; assinado 09/12, publicado 15/12). Ele manda o oficial consular, em todo pedido de visto, considerar se o solicitante praticou ou endossou oito categorias de conduta grave — de crimes sexuais contra mulheres e crianças ao tráfico de pessoas e à violência contra mulheres e policiais. Para o visto de imigrante — o que leva ao green card — acrescenta um teste a mais: se a pessoa nutre animosidade contra os cidadãos, a cultura, o governo, as instituições ou os princípios fundadores dos Estados Unidos. A Seção 2 delega ao Secretário de Estado a autoridade presidencial da seção 215(a) da lei (8 U.S.C. 1185); o decreto não cria direito exigível nem nomeia países. Como é instrução do Executivo aos próprios oficiais, vale desde a assinatura — mas os contornos práticos dependem das orientações que o Departamento de Estado e o USCIS ainda vão escrever."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25588\">Federal Register 2026-25588 — Executive Order 14442, \"Protecting Americans From Foreign Extremism\" (decreto presidencial, 91 FR 82959, publicado 15/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Visa Bulletin",
+      "tagtype": "final",
+      "title": "O boletim de dezembro segue valendo e adverte: pode haver retrocesso nos próximos meses",
+      "deck": "O Visa Bulletin em vigor continua sendo o de dezembro de 2026 — o de janeiro de 2027 ainda não foi divulgado — e traz um aviso que merece atenção de quem aguarda o green card por emprego.",
+      "body": [
+       "O Visa Bulletin em vigor continua sendo o de dezembro de 2026 — o de janeiro de 2027 ainda não foi divulgado — e traz um aviso que merece atenção de quem aguarda o green card por emprego. O Departamento de Estado anota que o ritmo de emissão de vistos de imigrante caiu por força de proclamações presidenciais (10949 e 10998) e que pode ser necessário retroceder datas nos próximos meses, com categorias podendo ficar indisponíveis se atingirem o limite anual. Nas datas de ação final, as filas de Índia e China seguem as mais represadas: o EB-2 da Índia está preso em 1º de novembro de 2013 e o da China em 1º de outubro de 2021; o EB-3 da Índia, em 22 de janeiro de 2014. Para o nascido na Índia ou na China, uma prioridade recente ainda espera anos; para os demais países, as datas correm mais soltas. Vale conferir a data de prioridade do caso contra o boletim antes de qualquer protocolo de ajuste."
+      ],
+      "src": "Fonte oficial: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html\">U.S. Department of State — Visa Bulletin for December 2026 (boletim vigente) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "De onde vem o \"grupo social particular\" — e por que ele é tão difícil de definir",
+      "deck": "Quando o Board, nesta semana, rejeitou o grupo dos \"salvadorenhos que denunciam crimes à polícia\", aplicou uma das noções mais escorregadias do direito de asilo.",
+      "body": [
+       "Quando o Board, nesta semana, rejeitou o grupo dos \"salvadorenhos que denunciam crimes à polícia\", aplicou uma das noções mais escorregadias do direito de asilo. A lei lista cinco motivos de perseguição que abrem a porta do refúgio — raça, religião, nacionalidade, opinião política e \"pertencer a um grupo social particular\" (INA 101(a)(42); 8 U.S.C. 1101(a)(42)). Os quatro primeiros têm contorno; o quinto nasceu aberto, e coube aos tribunais administrativos preenchê-lo.",
+       "A pedra fundamental é o Matter of Acosta, 19 I&amp;N Dec. 211, de 1985. Ali o Board leu \"grupo social particular\" pela companhia das outras quatro categorias e firmou que o grupo precisa girar em torno de uma característica imutável — algo que seus membros não podem mudar, ou que não deveriam ser obrigados a mudar por ser fundamental à sua identidade ou consciência. Sexo, laços de parentesco, uma experiência passada compartilhada: tudo isso podia servir. O que não bastava era um traço escolhido ou circunstancial.",
+       "Décadas depois, em duas decisões de 2014 — Matter of M-E-V-G-, 26 I&amp;N Dec. 227, e Matter of W-G-R-, 26 I&amp;N Dec. 208 —, o Board acrescentou duas exigências a essa primeira. Além da característica imutável, o grupo precisa ser definido com \"particularidade\" (ter limites claros, dizer quem está dentro e quem está fora) e ter \"distinção social\" (ser percebido como um grupo à parte pela própria sociedade de origem). É esse teste de três partes que o Board aplicou agora: o grupo das testemunhas seria largo demais — caberia nele o advogado, a vítima, o transeunte — e não havia prova de que El Salvador enxergue quem denuncia um crime como uma classe distinta. A categoria que a lei deixou aberta continua, quatro décadas depois, sendo a mais disputada do asilo — e a que mais depende de como o grupo é desenhado na petição."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.usdoj.gov/eoir/vll/intdec/vol26/3795.pdf\">U.S. Department of Justice / EOIR — Matter of M-E-V-G-, 26 I&amp;N Dec. 227 (BIA 2014) ↗</a> · <a href=\"https://www.usdoj.gov/eoir/vll/intdec/vol26/3794.pdf\">EOIR — Matter of W-G-R-, 26 I&amp;N Dec. 208 (BIA 2014) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
