@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-26",
+ "issue": 119,
+ "en": {
+  "date_long": "Saturday, December 26, 2026",
+  "date_short": "12/26/2026",
+  "lead": {
+   "kicker": "The Week in Review · AOS & Advance Parole",
+   "headline": "The door that seemed safe: leaving the U.S. on advance parole is a \"departure\" again",
+   "deck": "The week that closes the year cemented a turn that matters to anyone with a pending adjustment of status: USCIS has written into its manual the precedent that gives advance parole back the weight of a departure from the country — and, with it, the risk of the three- and ten-year bar.",
+   "body": [
+    "On the 18th, USCIS updated the Policy Manual to follow the precedent <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), which overrules <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). For fourteen years, Arrabally was a safe harbor: a noncitizen who had accrued unlawful presence and then traveled abroad on advance parole was not treated as having made a \"departure\" — and therefore did not trigger the three- or ten-year bar under section 212(a)(9)(B) of the immigration law. Delcarmen-Lara closes that door: a trip on advance parole counts as a departure once more.",
+    "The practical effect falls on a specific group — the noncitizen who was out of status long enough to accrue unlawful presence and, with an adjustment application pending, travels on a reentry authorization. Under the new reading, that trip can trigger the reentry bar even with advance parole in hand. The change is prospective, and USCIS opened a comment period on the manual text through January 19, 2027. Until then, traveling on AP is no longer a routine decision for anyone carrying unlawful presence in their history.",
+    "The case did not arrive alone. It is the newest piece of a week in which several rules tightened, each in its own way, the margin for people already inside the system or already in line: the salary floor for PERM and the H-1B set to rise, the H-1B lottery now decided by wage, the cash portion of tax credits closed to those who are not citizens or residents, and the visa bulletin advancing queues with a warning that the step could reverse. The roundup below reassembles the week from official sources."
+   ],
+   "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — updates (Unlawful Presence, 12/18/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Monday, 12/28:</strong> federal agencies and the Federal Register resume normal operations after the year-end pause ordered for December 24 (FR 2026-25792).",
+   "<strong>Tuesday, 12/29:</strong> the comment period closes on the CDC order suspending entry of people who passed through the Democratic Republic of the Congo, Uganda, or South Sudan because of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> the comment period closes on the Head Start proposal on immigration-status verification through SAVE (FR 2026-25211).",
+   "<strong>Friday, 01/15/2027:</strong> the comment period closes (30-day notice) on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period closes on the proposed PERM reform (FR 2026-23370; docket ETA-2026-0133) — the window runs through the holidays; the same day the NIFA rule reserving research grants to citizens, nationals, and lawful permanent residents takes effect (FR 2026-25780).",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date; the same day the comment period closes on the information collection for the supplemental H-2B visas (FR 2026-25257; docket ETA-2026-0199).",
+   "<strong>Friday, 02/12/2027:</strong> the TPS designation for Lebanon ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> the comment period closes on the USCIS proposal on the premium-processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — including the rise of the EB-1A and EB-1B from 15 to 30 business days.",
+   "<strong>Monday, 02/22/2027:</strong> the IRS rule reserving the refundable portion of credits like the Child Tax Credit and the EITC to citizens, nationals, and \"qualified aliens\" takes effect (FR 2026-26208).",
+   "<strong>Early 2027:</strong> the next H-1B cap registration season opens, now under wage-level weighted selection (FR 2025-23853) — the OEWS level of the offered wage sets one to four tickets in the lottery."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "In effect · published 12/23",
+      "tagtype": "final",
+      "title": "A new stretch of border barrier in Arizona moves ahead with the laws set aside by government determination",
+      "deck": "The Department of Homeland Security published in the Federal Register a determination under section 102 of the 1996 IIRIRA (FR 2026-26175, published December 23, signed by the Secretary of Homeland Security, Markwayne…",
+      "body": [
+       "The Department of Homeland Security published in the Federal Register a determination under section 102 of the 1996 IIRIRA (FR 2026-26175, published December 23, signed by the Secretary of Homeland Security, Markwayne Mullin) that waives legal requirements to speed construction of barriers and roads along a stretch of the border in the Tucson Sector, Arizona — from Border Monument 163 east to Border Monument 140. The determination waives, among other rules, 25 U.S.C. 324 and part 169 of 25 CFR, which govern rights-of-way over Indian lands, along with related federal and state laws. Section 102(c) gives the Secretary the power to waive legal requirements deemed necessary for the project; judicial review of that waiver is limited to constitutional claims. Nothing changes in the substance of the waived laws — they simply cease to apply to that worksite."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-26175\">Federal Register 2026-26175 — Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (DHS, publ. 12/23/2026) ↗</a>"
+     },
+     {
+      "tag": "In effect 02/22/2027",
+      "tagtype": "final",
+      "title": "The IRS closes the cash portion of credits like the Child Tax Credit to those who are not citizens or \"qualified aliens\"",
+      "deck": "The IRS final rule published this week (FR 2026-26208, TD 10064, 91 FR 85190, published December 23, effective February 22, 2027) treats the refundable portion — the part that comes back as cash — of credits such as the…",
+      "body": [
+       "The IRS final rule published this week (FR 2026-26208, TD 10064, 91 FR 85190, published December 23, effective February 22, 2027) treats the refundable portion — the part that comes back as cash — of credits such as the Child Tax Credit, the Earned Income Tax Credit, the American Opportunity Credit, and the adoption credit as a \"federal public benefit\" under the 1996 welfare-reform law (PRWORA). In practice, only citizens, nationals, and \"qualified aliens\" receive the cash part of those credits; the portion that merely offsets tax owed is untouched. The return will now require, under penalty of perjury, a new Schedule 3-A. It is an eligibility change that reaches immigrant families in the coming tax season."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-26208\">Federal Register 2026-26208 — Application of PRWORA to the Refunded Portion of Certain Federal Refundable Tax Credits (final rule, 91 FR 85190, TD 10064, effective 02/22/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "In effect 02/09/2027",
+      "tagtype": "final",
+      "title": "The salary floor for PERM and the H-1B climbs a full step on February 9",
+      "deck": "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30, published December 11) raises all four OEWS survey levels at once: Level I moves from the 17th to the 34th percentile, II…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30, published December 11) raises all four OEWS survey levels at once: Level I moves from the 17th to the 34th percentile, II from the 34th to the 52nd, III from the 50th to the 70th, and IV from the 67th to the 88th. The legal basis is section 212(p)(4), which fixes no percentile — the number is the regulation's choice. The turn is prospective: it applies to prevailing-wage determination requests and to LCAs filed on or after February 9, 2027, and does not reopen what is already approved. For an employer with recruitment under way, obtaining the PWD under the current yardstick before the cutoff is the planning move of the moment."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposed · comments due 01/19/2027",
+      "tagtype": "prop",
+      "title": "The biggest rewrite of PERM in twenty years is still in comment — and the clock runs through the holidays",
+      "deck": "The proposed PERM rule (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains open for public comment through Tuesday, January 19, 2027.",
+      "body": [
+       "The proposed PERM rule (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains open for public comment through Tuesday, January 19, 2027. There are four major changes: a single electronic recruitment of at least 90 days in place of the Sunday newspaper ads; a two-year bar on an employer that laid off U.S. workers in the same or a similar occupation, with a duty to consider and offer the job to the laid-off worker through I-140 approval and to report the layoff within five business days; the end of Schedule A; and a fully electronic process. Nothing is in effect — 20 CFR 656 stands intact — but the window to weigh in on the final rule closes in the middle of the recess."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "In effect · next registration early 2027",
+      "tagtype": "final",
+      "title": "In the next H-1B registration, the offered wage decides how many tickets a case gets",
+      "deck": "The wage-level weighted selection, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027.",
+      "body": [
+       "The wage-level weighted selection, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027. In place of the random lottery, the OEWS level of the offered wage sets how many tickets a registration receives: Level IV is worth four, III three, II two, and I one, and each beneficiary counts only once toward the cap. The detail that closes the week: this dovetails with the new prevailing-wage yardstick. Because the percentiles rise on February 9, the same salary tends to fall to a lower level — and therefore to earn fewer tickets. Planning salary has become planning the odds of selection."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 90 FR 60864, effective 02/27/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposed · comments due 02/16/2027",
+      "tagtype": "prop",
+      "title": "The premium-processing clock for the EB-1A and EB-1B could double",
+      "deck": "USCIS has a proposal in public comment that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027).",
+      "body": [
+       "USCIS has a proposal in public comment that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027). Under the proposal, the clock starts only after the request arrives complete — with form and fee — and pauses when the case requires biometrics or an interview, ending on the date of decision. The point of greatest interest to anyone using Form I-907: the timeframe for the EB-1A (extraordinary ability) and the EB-1B (outstanding researcher or professor) would rise from 15 to 30 business days. The categories already served in 45 days — multinational executives and the NIW — stay as they are."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "In effect · January 2027 bulletin",
+      "tagtype": "final",
+      "title": "The January bulletin advances the backlogged queues for India and China — with a warning the step could reverse",
+      "deck": "The Department of State's Visa Bulletin for January 2027 moved the final action dates forward in the most congested employment queues: in EB-2, India advanced from November 1, 2013 to March 1, 2014, and China from…",
+      "body": [
+       "The Department of State's Visa Bulletin for January 2027 moved the final action dates forward in the most congested employment queues: in EB-2, India advanced from November 1, 2013 to March 1, 2014, and China from October 1, 2021 to April 1, 2022; in EB-3, India moved from January 22, 2014 to May 22, 2014. For those waiting, each advance means more people in line can finally file or receive the green card. But the Department of State itself repeats the warning that some categories may retrogress or become unavailable in the coming months, grounded in Presidential Proclamations 10949 and 10998 — a step forward is no guarantee there will be no step back."
+      ],
+      "src": "Official source: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Where the advance-parole \"safe harbor\" came from — and why the Board just closed it",
+      "deck": "The immigration law imposes a reentry bar on anyone who accrues unlawful presence and then leaves the country: three years for more than 180 days out of status, ten years for more than a year — it is section…",
+      "body": [
+       "The immigration law imposes a reentry bar on anyone who accrues unlawful presence and then leaves the country: three years for more than 180 days out of status, ten years for more than a year — it is section 212(a)(9)(B) (8 U.S.C. 1182). The trigger is a single word: the \"departure.\" For years, the question that divided lawyers and the government was whether traveling on advance parole — an authorization the government itself grants so a noncitizen can reenter while an application is pending — counted as that \"departure.\"",
+       "In 2012, the Board answered no. In <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771, it held that leaving and returning on advance parole was not the \"departure\" the law punishes — creating, in practice, a safe harbor for the adjustment applicant who needed to travel. It was a generous reading of a harsh word, and it carried thousands of trips for more than a decade.",
+       "Now the Board reverses itself. <em>Matter of Delcarmen-Lara</em> holds that a trip on advance parole is indeed a departure — and the safe harbor closes. What changed was not the text of the law, which remains identical, but the reading of those who apply it. It is the same seesaw that marks much of immigration law: the statute sits still and the meaning swings. That is why the date matters so much. Because the turn is prospective, the line between the safe trip and the risky one has become the calendar, not the law."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1182\">govinfo — 8 U.S.C. 1182 (INA 212(a)(9)(B), unlawful-presence bar) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Sábado, 26 de dezembro de 2026",
+  "date_short": "26/12/2026",
+  "lead": {
+   "kicker": "A semana em revista · AOS & Advance Parole",
+   "headline": "A porta que parecia segura: sair dos EUA com advance parole volta a ser uma \"saída\"",
+   "deck": "A semana que fecha o ano consolidou uma virada que mexe com quem tem ajuste de status em andamento: o USCIS incorporou ao seu manual o precedente que devolve ao advance parole o peso de uma saída do país — e, com ela, o risco do bloqueio de três e de dez anos.",
+   "body": [
+    "No dia 18, o USCIS atualizou o Policy Manual para seguir o precedente <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), que revoga o entendimento de <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). Durante qucatorze anos, Arrabally foi um porto seguro: quem tinha acumulado presença ilegal e depois viajava ao exterior com advance parole não era tratado como tendo feito uma \"saída\" (<em>departure</em>) — e, por isso, não acionava o bloqueio de três ou dez anos da seção 212(a)(9)(B) da lei de imigração. Delcarmen-Lara fecha essa porta: a viagem com advance parole volta a contar como saída.",
+    "O efeito prático recai sobre um grupo específico — o estrangeiro que ficou fora de status tempo suficiente para acumular presença ilegal e, com um pedido de ajuste pendente, viaja com autorização de reingresso. Sob a leitura nova, essa viagem pode disparar o bloqueio de reentrada, mesmo com o advance parole na mão. A mudança é prospectiva, e o USCIS abriu período de comentários ao texto do manual até 19 de janeiro de 2027. Até lá, viajar com AP deixou de ser uma decisão de rotina para quem carrega presença ilegal no histórico.",
+    "O caso não veio sozinho. Ele é a peça mais nova de uma semana em que várias normas apertaram, cada uma a seu modo, a margem de quem já está dentro do sistema ou já está na fila: o piso salarial do PERM e do H-1B marcado para subir, o sorteio do H-1B agora decidido pelo salário, a parcela em dinheiro de créditos fiscais fechada a quem não é cidadão ou residente, e o boletim de vistos a adiantar filas com um aviso de que o passo pode recuar. O balanço abaixo recompõe a semana a partir das fontes oficiais."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — atualizações (Unlawful Presence, 18/12/2026) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Segunda-feira, 28/12:</strong> as agências federais e o Federal Register retomam o expediente normal após a pausa de fim de ano determinada para 24 de dezembro (FR 2026-25792).",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Sexta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133) — a janela corre entre os feriados; no mesmo dia entra em vigor a regra de bolsas de pesquisa da NIFA, reservada a cidadãos, nacionais e residentes permanentes (FR 2026-25780).",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data; no mesmo dia encerra-se o prazo de comentários sobre a coleta de informações dos H-2B extras (FR 2026-25257; processo ETA-2026-0199).",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis.",
+   "<strong>Segunda-feira, 22/02/2027:</strong> entra em vigor a regra do IRS que reserva a cidadãos, nacionais e \"qualified aliens\" a parcela reembolsável de créditos como o Child Tax Credit e o EITC (FR 2026-26208).",
+   "<strong>Início de 2027:</strong> abre a próxima temporada de registro do teto do H-1B, já sob a seleção ponderada por nível salarial (FR 2025-23853) — o nível OEWS do salário ofertado define de um a quatro bilhetes no sorteio."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Vigente · publicado 23/12",
+      "tagtype": "final",
+      "title": "Um novo trecho de barreira no Arizona avança com as leis afastadas por determinação do governo",
+      "deck": "O Departamento de Segurança Interna publicou no Federal Register uma determinação sob a seção 102 da IIRIRA de 1996 (FR 2026-26175, publicada em 23 de dezembro, assinada pelo Secretário de Segurança Interna, Markwayne…",
+      "body": [
+       "O Departamento de Segurança Interna publicou no Federal Register uma determinação sob a seção 102 da IIRIRA de 1996 (FR 2026-26175, publicada em 23 de dezembro, assinada pelo Secretário de Segurança Interna, Markwayne Mullin) que afasta exigências legais para acelerar a construção de barreiras e estradas num trecho da fronteira no Setor Tucson, no Arizona — do Marco Fronteiriço 163 a leste até o Marco 140. A determinação dispensa, entre outras normas, o 25 U.S.C. 324 e a parte 169 do 25 CFR, que tratam de servidões de passagem sobre terras indígenas, além de leis federais e estaduais correlatas. A seção 102(c) dá ao Secretário o poder de renunciar a requisitos legais que julgue necessários para a obra; a revisão judicial dessa renúncia fica restrita a questões constitucionais. Nada muda no mérito das leis afastadas — elas apenas deixam de se aplicar àquele canteiro."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-26175\">Federal Register 2026-26175 — Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (DHS, publ. 23/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Vigente 22/02/2027",
+      "tagtype": "final",
+      "title": "O IRS fecha a parcela em dinheiro de créditos como o Child Tax Credit a quem não é cidadão nem \"qualified alien\"",
+      "deck": "A regra final do IRS publicada nesta semana (FR 2026-26208, TD 10064, 91 FR 85190, publicada em 23 de dezembro, vigente em 22 de fevereiro de 2027) trata a parcela reembolsável — a parte que volta em dinheiro — de…",
+      "body": [
+       "A regra final do IRS publicada nesta semana (FR 2026-26208, TD 10064, 91 FR 85190, publicada em 23 de dezembro, vigente em 22 de fevereiro de 2027) trata a parcela reembolsável — a parte que volta em dinheiro — de créditos como o Child Tax Credit, o Earned Income Tax Credit, o American Opportunity Credit e o crédito de adoção como \"federal public benefit\" sob a lei de reforma do bem-estar de 1996 (PRWORA). Na prática, só cidadãos, nacionais e \"qualified aliens\" recebem a parte em dinheiro desses créditos; a parcela que apenas abate o imposto devido não é atingida. A declaração passa a exigir, sob as penas da lei, um novo Schedule 3-A. É uma mudança de elegibilidade que atinge famílias de imigrantes na próxima temporada de imposto de renda."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-26208\">Federal Register 2026-26208 — Application of PRWORA to the Refunded Portion of Certain Federal Refundable Tax Credits (regra final, 91 FR 85190, TD 10064, vigente 22/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "O piso salarial do PERM e do H-1B sobe um degrau inteiro em 9 de fevereiro",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30, publicada em 11 de dezembro) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30, publicada em 11 de dezembro) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º para o 52º, o III do 50º para o 70º e o IV do 67º para o 88º. A base legal é a seção 212(p)(4), que não fixa percentil — o número é escolha do regulamento. A virada é prospectiva: vale para os pedidos de determinação de prevailing wage e para as LCAs protocolados a partir de 9 de fevereiro de 2027, e não reabre o que já estiver aprovado. Para o empregador com recrutamento em curso, obter a PWD sob a régua atual antes do corte é a jogada de planejamento da vez."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     },
+     {
+      "tag": "Proposto · comentários até 19/01/2027",
+      "tagtype": "prop",
+      "title": "A maior reescrita do PERM em vinte anos segue em consulta — e o prazo corre entre os feriados",
+      "deck": "A regra proposta do PERM (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) continua em consulta pública até terça-feira, 19 de janeiro de 2027.",
+      "body": [
+       "A regra proposta do PERM (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) continua em consulta pública até terça-feira, 19 de janeiro de 2027. São quatro mudanças de peso: um recrutamento eletrônico único de no mínimo 90 dias no lugar dos anúncios de jornal de domingo; uma trava de dois anos para o empregador que demitiu trabalhadores americanos na mesma ocupação ou em ocupação semelhante, com dever de considerar e oferecer a vaga ao demitido até a aprovação do I-140 e de reportar a dispensa em cinco dias úteis; o fim da Schedule A; e um processo inteiramente eletrônico. Nada está em vigor — o 20 CFR 656 segue intacto —, mas a janela para pesar na regra final fecha no meio do recesso."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Vigente · próximo registro início de 2027",
+      "tagtype": "final",
+      "title": "No próximo registro do H-1B, o salário ofertado decide quantos bilhetes o caso recebe",
+      "deck": "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027.",
+      "body": [
+       "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027. No lugar do sorteio aleatório, o nível OEWS do salário ofertado define quantos bilhetes o registro recebe: o Nível IV vale quatro, o III três, o II dois e o I um, e cada beneficiário conta uma só vez para o teto. O detalhe que fecha a semana: isso se encaixa na régua nova de prevailing wage. Como os percentis sobem em 9 de fevereiro, um mesmo salário tende a cair para um nível mais baixo — e, portanto, a render menos bilhetes. Planejar salário virou também planejar probabilidade de seleção."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (regra final, 90 FR 60864, vigente 27/02/2026) ↗</a>"
+     },
+     {
+      "tag": "Proposto · comentários até 16/02/2027",
+      "tagtype": "prop",
+      "title": "O relógio do processamento premium do EB-1A e do EB-1B pode dobrar",
+      "deck": "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027).",
+      "body": [
+       "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027). Pela proposta, o relógio só começa depois que o pedido chega completo — com formulário e taxa — e pausa quando o caso exige biometria ou entrevista, encerrando-se na data da decisão. O ponto que mais interessa a quem usa o Formulário I-907: o prazo do EB-1A (habilidade extraordinária) e do EB-1B (pesquisador ou professor destacado) subiria de 15 para 30 dias úteis. As categorias já atendidas em 45 dias — executivos multinacionais e o NIW — ficam como estão."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Vigente · boletim de janeiro de 2027",
+      "tagtype": "final",
+      "title": "O boletim de janeiro adianta as filas represadas de Índia e China — com um aviso de que o passo pode recuar",
+      "deck": "O Visa Bulletin de janeiro de 2027, do Departamento de Estado, moveu para a frente as datas de ação final (final action dates) nas filas mais congestionadas por emprego: na EB-2, a Índia avançou de 1º de novembro de…",
+      "body": [
+       "O Visa Bulletin de janeiro de 2027, do Departamento de Estado, moveu para a frente as datas de ação final (<em>final action dates</em>) nas filas mais congestionadas por emprego: na EB-2, a Índia avançou de 1º de novembro de 2013 para 1º de março de 2014, e a China de 1º de outubro de 2021 para 1º de abril de 2022; na EB-3, a Índia passou de 22 de janeiro de 2014 para 22 de maio de 2014. Para quem espera, cada avanço significa que mais gente da fila pode finalmente protocolar ou receber o green card. Mas o próprio Departamento de Estado repete o alerta de que algumas categorias podem retroceder ou ficar indisponíveis nos próximos meses, amparado nas proclamações presidenciais 10949 e 10998 — o passo em frente não é garantia de que não haverá passo atrás."
+      ],
+      "src": "Fonte oficial: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "De onde vem o \"porto seguro\" do advance parole — e por que o Board acaba de fechá-lo",
+      "deck": "A lei de imigração impõe um bloqueio de reentrada a quem acumulou presença ilegal e depois deixa o país: três anos para quem ficou irregular mais de 180 dias, dez anos para quem passou de um ano — é a seção 212(a)(9)(B)…",
+      "body": [
+       "A lei de imigração impõe um bloqueio de reentrada a quem acumulou presença ilegal e depois deixa o país: três anos para quem ficou irregular mais de 180 dias, dez anos para quem passou de um ano — é a seção 212(a)(9)(B) da lei (8 U.S.C. 1182). O gatilho do bloqueio é uma palavra: a \"saída\" (<em>departure</em>). Durante anos, a pergunta que dividiu advogados e o governo foi se viajar com advance parole — uma autorização que o próprio governo concede para o estrangeiro reentrar enquanto um pedido está pendente — contava como essa \"saída\".",
+       "Em 2012, o Board respondeu que não. Em <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771, decidiu que sair e voltar com advance parole não era a \"saída\" que a lei pune — criando, na prática, um porto seguro para o adjustment applicant que precisava viajar. Era uma leitura generosa de uma palavra áspera, e sustentou milhares de viagens por mais de uma década.",
+       "Agora o Board se autorreverte. <em>Matter of Delcarmen-Lara</em> diz que a viagem com advance parole é, sim, uma saída — e o porto seguro se fecha. O que mudou não foi o texto da lei, que segue idêntico, mas a leitura de quem a aplica. É a mesma gangorra que marca boa parte do direito de imigração: o estatuto fica parado e o sentido oscila. Por isso a data importa tanto. Como a virada é prospectiva, a fronteira entre a viagem segura e a viagem arriscada passou a ser o calendário, não a lei."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1182\">govinfo — 8 U.S.C. 1182 (INA 212(a)(9)(B), bloqueio por presença ilegal) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
