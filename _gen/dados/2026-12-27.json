@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-27",
+ "issue": 120,
+ "en": {
+  "date_long": "Sunday, December 27, 2026",
+  "date_short": "",
+  "lead": {
+   "kicker": "What's Ahead · The January Calendar",
+   "headline": "The year turns with the clock running: January opens immigration's season of deadlines",
+   "deck": "When the federal government reopens on Monday, the countdown begins on a run of deadlines and effective dates — from the PERM rewrite still out for comment to the new wage table — that will shape the first quarter of 2027 for employers and applicants.",
+   "body": [
+    "The year-end pause ordered for December 24 (FR 2026-25792) ends Monday the 28th, when federal agencies and the Federal Register return to normal operations. From there, the calendar fills fast. The largest PERM rewrite in twenty years is out for public comment with a deadline that closes on January 19; the new prevailing-wage table takes effect on February 9; and the proposal that rewrites the premium-processing clock is open for comment through February 16. Each of those dates changes, in practice, what an employer or applicant has to do — and several of them run inside the short window the recess left behind.",
+    "The first checkpoint of the year is PERM. The proposed rule (FR 2026-23370) is not in force — 20 CFR 656 is untouched — but it is the chance to weigh in on the text before the final rule, and the comment window closes on the 19th. This is the reform that would retire the Sunday newspaper ad, create a two-year bar for employers who laid off U.S. workers, and abolish Schedule A. Anyone with a position on those changes has less than a month to file it.",
+    "The second is wages. On February 9, the four levels of the OEWS survey each climb a full step (FR 2026-25225), and the shift is prospective: it reaches only filings submitted on or after that date. That is why the planning move for anyone with recruitment underway is to secure the prevailing-wage determination under the current ruler before the cutoff — a decision that, taken in January, still fits under the old measure.",
+    "And those are not the only clocks. The January Visa Bulletin advanced the backlogged India and China queues with a warning that the step could reverse; the change that restores to advance parole the weight of a departure is open for comment in the manual through the 19th; and a line of smaller proposals comes due across the month. The recap below reconstructs, from official sources, what the reader has ahead."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25792\">Federal Register 2026-25792 — closure of agencies on 12/24/2026 ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — PERM NPRM (comments due 01/19/2027) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Monday, 12/28:</strong> federal agencies and the Federal Register return to normal operations after the year-end pause ordered for December 24 (FR 2026-25792).",
+   "<strong>Tuesday, 12/29:</strong> the comment period closes on the CDC order suspending entry of travelers who were in the Democratic Republic of the Congo, Uganda or South Sudan because of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> the comment period closes on the Head Start proposal on immigration-status verification through SAVE (FR 2026-25211).",
+   "<strong>Friday, 01/15/2027:</strong> the comment period closes (30-day notice) on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> the comment period closes on the proposed PERM reform (FR 2026-23370; docket ETA-2026-0133); the NIFA research-grant rule takes effect, reserved for citizens, nationals and permanent residents (FR 2026-25780); and the comment period closes on the text of the USCIS Policy Manual on advance parole (Delcarmen-Lara precedent).",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date; the same day, the comment period closes on the supplemental H-2B information collection (FR 2026-25257; docket ETA-2026-0199).",
+   "<strong>Friday, 02/12/2027:</strong> the TPS designation for Lebanon ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> the comment period closes on the USCIS premium-processing proposal (FR 2026-25482; docket USCIS-2026-0562) — including the rise of EB-1A and EB-1B from 15 to 30 business days.",
+   "<strong>Monday, 02/22/2027:</strong> the IRS rule takes effect reserving for citizens, nationals and \"qualified aliens\" the refundable portion of credits such as the Child Tax Credit and the EITC (FR 2026-26208).",
+   "<strong>Early 2027:</strong> the next H-1B cap registration season opens, already under weighted selection by wage level (FR 2025-23853) — the OEWS level of the offered wage sets one to four tickets in the lottery."
+  ],
+  "sections": [
+   {
+    "head": "Rules & Agencies",
+    "items": [
+     {
+      "tag": "In effect · published 12/23",
+      "tagtype": "final",
+      "title": "The week's last official act waived laws to speed a stretch of border barrier in Arizona",
+      "deck": "The substantive act that closed the week before the recess was a Department of Homeland Security determination under Section 102 of the IIRIRA of 1996 (FR 2026-26175, published December 23, signed by the Secretary of…",
+      "body": [
+       "The substantive act that closed the week before the recess was a Department of Homeland Security determination under Section 102 of the IIRIRA of 1996 (FR 2026-26175, published December 23, signed by the Secretary of Homeland Security, Markwayne Mullin). It waives legal requirements to speed construction of barriers and roads along a stretch of the border in the Tucson Sector of Arizona — from Border Monument 163 east to Monument 140 — including 25 U.S.C. 324 and part 169 of 25 CFR, which govern rights-of-way over tribal lands. Section 102(c) lets the Secretary waive legal requirements he deems necessary for the work, and judicial review of that waiver is limited to constitutional claims. The waived laws do not change in substance: they simply cease to apply to that worksite."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-26175\">Federal Register 2026-26175 — Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (DHS, publ. 12/23/2026) ↗</a>"
+     },
+     {
+      "tag": "In effect 01/19/2027",
+      "tagtype": "final",
+      "title": "Federal agricultural research grants become reserved for citizens, nationals and permanent residents",
+      "deck": "Taking effect on January 19 is the USDA/NIFA final rule that reserves research grants and stipends for U.S. citizens, nationals and lawful permanent residents (FR 2026-25780, 91 FR 83714, RIN 0503-AA93, 7 CFR 3430).",
+      "body": [
+       "Taking effect on January 19 is the USDA/NIFA final rule that reserves research grants and stipends for U.S. citizens, nationals and lawful permanent residents (FR 2026-25780, 91 FR 83714, RIN 0503-AA93, 7 CFR 3430). The rule restricts who may receive these federal research and training funds, aligning them with the same status-based eligibility logic that has marked other recent rules. For universities and labs that fund foreign graduate students and researchers with agency money, it is a change to watch at the very start of the year."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25780\">Federal Register 2026-25780 — NIFA (USDA), grant and stipend eligibility (final rule, 91 FR 83714, effective 01/19/2027) ↗</a>"
+     },
+     {
+      "tag": "In effect 02/22/2027",
+      "tagtype": "final",
+      "title": "The cash portion of credits like the Child Tax Credit is closed to those who are not citizens or \"qualified aliens\"",
+      "deck": "The IRS final rule published this week (FR 2026-26208, TD 10064, 91 FR 85190, effective February 22, 2027) treats the refundable portion — the part that comes back as cash — of credits such as the Child Tax Credit, the…",
+      "body": [
+       "The IRS final rule published this week (FR 2026-26208, TD 10064, 91 FR 85190, effective February 22, 2027) treats the refundable portion — the part that comes back as cash — of credits such as the Child Tax Credit, the Earned Income Tax Credit, the American Opportunity Credit and the adoption credit as a \"federal public benefit\" under the 1996 welfare-reform law (PRWORA). Only citizens, nationals and \"qualified aliens\" receive the cash part of those credits; the portion that merely offsets tax owed is not affected. The return will require, under penalty of perjury, a new Schedule 3-A. It is an eligibility change that reaches immigrant families as soon as the coming tax season."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-26208\">Federal Register 2026-26208 — Application of PRWORA to the Refunded Portion of Certain Federal Refundable Tax Credits (final rule, 91 FR 85190, TD 10064, effective 02/22/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed · comments due 01/19/2027",
+      "tagtype": "prop",
+      "title": "The largest PERM rewrite in twenty years has its comment window closing on the 19th",
+      "deck": "The proposed PERM rule (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains out for public comment through Tuesday, January 19, 2027.",
+      "body": [
+       "The proposed PERM rule (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains out for public comment through Tuesday, January 19, 2027. It carries four major changes: a single electronic recruitment of at least 90 days in place of the Sunday newspaper ads; a two-year bar on employers who laid off U.S. workers in the same or a similar occupation, with a duty to consider and offer the job to the laid-off worker until the I-140 is approved and to report the layoff within five business days; the end of Schedule A; and a fully electronic process. Nothing is in force — 20 CFR 656 is untouched — but the chance to influence the final rule disappears when the deadline closes, in the middle of the recess."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "In effect 02/09/2027",
+      "tagtype": "final",
+      "title": "The PERM wage floor climbs a full step on February 9 — and the old ruler still applies in January",
+      "deck": "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four OEWS levels at once: Level I moves from the 17th to the 34th percentile, II from the 34th to the 52nd, III…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four OEWS levels at once: Level I moves from the 17th to the 34th percentile, II from the 34th to the 52nd, III from the 50th to the 70th, and IV from the 67th to the 88th. The statutory basis is Section 212(p)(4), which fixes no percentile — the number is a choice of the regulation. The shift is prospective: it applies to prevailing-wage determination requests and to LCAs filed on or after February 9, 2027, and does not reopen anything already approved. For an employer with recruitment underway, securing the PWD under the current ruler before the cutoff is the planning move of the month ahead."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed · comments due 02/16/2027",
+      "tagtype": "prop",
+      "title": "The proposal that could double the premium-processing clock for EB-1A and EB-1B is still open",
+      "deck": "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027).",
+      "body": [
+       "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027). Under the proposal, the clock would start only after the request arrives complete — with form and fee — and pause when a case requires biometrics or an interview, ending on the date of decision. The point that most interests Form I-907 users: the timeframe for EB-1A (extraordinary ability) and EB-1B (outstanding researcher or professor) would rise from 15 to 30 business days. The categories already served in 45 days — multinational executives and the NIW — stay as they are."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "In effect · next registration early 2027",
+      "tagtype": "final",
+      "title": "In the next H-1B registration, the offered wage decides how many tickets a case gets",
+      "deck": "The weighted selection by wage level, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027.",
+      "body": [
+       "The weighted selection by wage level, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027. In place of the random lottery, the OEWS level of the offered wage sets how many tickets a registration receives: Level IV is worth four, III three, II two and I one, and each beneficiary counts once toward the cap. The detail that ties it all together: with the percentiles rising on February 9, the same salary tends to fall to a lower level — and therefore to yield fewer tickets. Planning the wage has become planning the odds of selection."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 90 FR 60864, effective 02/27/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "In effect · manual feedback due 01/19",
+      "tagtype": "alert",
+      "title": "Traveling on advance parole is again a \"departure\" — and the manual's text is still open for comment",
+      "deck": "On December 18, USCIS updated the Policy Manual to follow the precedent Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), which overrules the holding of Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "On December 18, USCIS updated the Policy Manual to follow the precedent <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), which overrules the holding of <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). As a result, travel abroad on advance parole again counts as a \"departure\" for purposes of Section 212(a)(9)(B) of the Act — and can trigger the three- or ten-year reentry bar for anyone who accrued unlawful presence before traveling. The change is prospective, and USCIS itself opened a comment period on the manual's text through January 19, 2027 — the same date the PERM window closes. For anyone with a pending adjustment of status and unlawful presence in their history, traveling on advance parole is no longer a routine decision."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — updates (Unlawful Presence, 12/18/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "In effect · January 2027 bulletin",
+      "tagtype": "final",
+      "title": "The January bulletin advances the backlogged India and China queues — with the warning that the step could reverse",
+      "deck": "The State Department's Visa Bulletin for January 2027 moved the final action dates forward in the most congested employment queues: in EB-2, India advanced to March 1, 2014 and China to April 1, 2022; in EB-3, India…",
+      "body": [
+       "The State Department's Visa Bulletin for January 2027 moved the final action dates forward in the most congested employment queues: in EB-2, India advanced to March 1, 2014 and China to April 1, 2022; in EB-3, India moved to May 22, 2014 and China to June 22, 2023. Each advance means that more people in line can finally file or receive the green card. But the State Department repeats its warning that some categories may retrogress or become unavailable in the coming months, grounded in Presidential Proclamations 10949 and 10998 — a step forward is no guarantee there will be no step back, especially as the fiscal year draws down the available numbers."
+      ],
+      "src": "Official source: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Why immigration lives on two calendars: the fiscal year that hands out the visas and the calendar year that marks the deadlines",
+      "deck": "Anyone who follows immigration soon notices it runs on two clocks at once. One is the calendar year, which has just turned: it is where the effective dates of rules and the comment deadlines fall — PERM on January 19,…",
+      "body": [
+       "Anyone who follows immigration soon notices it runs on two clocks at once. One is the calendar year, which has just turned: it is where the effective dates of rules and the comment deadlines fall — PERM on January 19, the wage table on February 9, the premium proposal on February 16. The other is the federal government's fiscal year, which does not begin in January: it runs from October 1 to September 30, by force of 31 U.S.C. 1102. And it is that second calendar that governs how the visas are handed out.",
+       "The difference is not a detail. The number of green cards by employment and by family is an annual ceiling, divided by category and by country of birth under Sections 201 to 203 of the Act (8 U.S.C. 1151–1153), with the per-country limit of 8 U.S.C. 1152. That stock of visas renews on October 1 — the start of the fiscal year — and must last until September 30. The monthly Visa Bulletin is the tool the State Department uses to manage that stock: it advances the dates when numbers are left to use and holds them — or makes them retrogress — when the fiscal year's quota begins to run short. That is why the January bulletin advances queues and, in the same breath, warns it may reverse: January is the fourth month of a fiscal year that has to reach September intact.",
+       "Understanding both calendars helps read the moment. January's flood of deadlines is a calendar-year phenomenon — rules that chose this turn of the year to take effect. The advance and retreat of the queues, by contrast, is a fiscal-year phenomenon — the arithmetic of a stock that renews in October. Anyone planning a case lives with both: meeting the calendar deadline so as not to miss the regulatory window, and watching the fiscal clock to know when the line truly moves."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/31/1102\">govinfo — 31 U.S.C. 1102 (fiscal year: October 1 to September 30) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153 (allocation of visas by category) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1152\">govinfo — 8 U.S.C. 1152 (per-country limit) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Domingo, 27 de dezembro de 2026",
+  "date_short": "27/12/2026",
+  "lead": {
+   "kicker": "O que vem aí · O calendário de janeiro",
+   "headline": "O ano vira com o relógio ligado: janeiro abre a temporada de prazos da imigração",
+   "deck": "Com a volta do expediente federal na segunda-feira, começa a contagem de uma sequência de prazos e vigências — da reforma do PERM em consulta até a nova tabela de salários — que vai moldar o primeiro trimestre de 2027 para empregadores e requerentes.",
+   "body": [
+    "A pausa de fim de ano determinada para 24 de dezembro (FR 2026-25792) termina na segunda-feira, 28, quando as agências federais e o Federal Register retomam o expediente normal. A partir daí, o calendário se adensa depressa. A maior reescrita do PERM em vinte anos está em consulta pública com prazo que fecha em 19 de janeiro; a nova tabela de prevailing wage entra em vigor em 9 de fevereiro; e a proposta que altera o relógio do processamento premium recebe comentários até 16 de fevereiro. Cada uma dessas datas muda, na prática, o que o empregador e o requerente precisam fazer — e várias delas correm dentro da janela curta que o recesso deixou.",
+    "A primeira trava do ano é o PERM. A regra proposta (FR 2026-23370) não está em vigor — o 20 CFR 656 segue intacto —, mas é a chance de pesar no texto antes da regra final, e a janela de comentários fecha no dia 19. É a reforma que aposentaria o anúncio de jornal de domingo, criaria uma trava de dois anos para o empregador que demitiu americanos e eliminaria a Schedule A. Quem tem posição sobre essas mudanças tem menos de um mês para registrá-la.",
+    "A segunda é o salário. Em 9 de fevereiro, os quatro níveis da pesquisa OEWS sobem um degrau inteiro (FR 2026-25225), e a virada é prospectiva: só atinge pedidos protocolados a partir daquela data. Por isso a jogada de planejamento de quem tem recrutamento em curso é obter a determinação de prevailing wage sob a régua atual antes do corte — uma decisão que, tomada em janeiro, ainda cabe na régua antiga.",
+    "E não são os únicos relógios. O Visa Bulletin de janeiro adiantou as filas represadas de Índia e China com a ressalva de que o passo pode recuar; a mudança que devolve ao advance parole o peso de uma saída do país está aberta a comentários no manual até o dia 19; e uma fila de propostas menores vence ao longo do mês. O balanço abaixo recompõe, a partir das fontes oficiais, o que o leitor terá pela frente."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25792\">Federal Register 2026-25792 — fechamento de agências em 24/12/2026 ↗</a> · <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — NPRM do PERM (comentários até 19/01/2027) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Segunda-feira, 28/12:</strong> as agências federais e o Federal Register retomam o expediente normal após a pausa de fim de ano determinada para 24 de dezembro (FR 2026-25792).",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Sexta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133); entra em vigor a regra de bolsas de pesquisa da NIFA, reservada a cidadãos, nacionais e residentes permanentes (FR 2026-25780); e encerra-se o período de comentários ao texto do Policy Manual do USCIS sobre advance parole (precedente Delcarmen-Lara).",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data; no mesmo dia encerra-se o prazo de comentários sobre a coleta de informações dos H-2B extras (FR 2026-25257; processo ETA-2026-0199).",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis.",
+   "<strong>Segunda-feira, 22/02/2027:</strong> entra em vigor a regra do IRS que reserva a cidadãos, nacionais e \"qualified aliens\" a parcela reembolsável de créditos como o Child Tax Credit e o EITC (FR 2026-26208).",
+   "<strong>Início de 2027:</strong> abre a próxima temporada de registro do teto do H-1B, já sob a seleção ponderada por nível salarial (FR 2025-23853) — o nível OEWS do salário ofertado define de um a quatro bilhetes no sorteio."
+  ],
+  "sections": [
+   {
+    "head": "Regras & Agências",
+    "items": [
+     {
+      "tag": "Vigente · publicado 23/12",
+      "tagtype": "final",
+      "title": "O último ato oficial da semana afastou leis para acelerar um trecho de barreira no Arizona",
+      "deck": "O ato substantivo que fechou a semana antes do recesso foi uma determinação do Departamento de Segurança Interna sob a seção 102 da IIRIRA de 1996 (FR 2026-26175, publicada em 23 de dezembro, assinada pelo Secretário de…",
+      "body": [
+       "O ato substantivo que fechou a semana antes do recesso foi uma determinação do Departamento de Segurança Interna sob a seção 102 da IIRIRA de 1996 (FR 2026-26175, publicada em 23 de dezembro, assinada pelo Secretário de Segurança Interna, Markwayne Mullin). Ela afasta exigências legais para acelerar a construção de barreiras e estradas num trecho da fronteira no Setor Tucson, no Arizona — do Marco Fronteiriço 163 a leste até o Marco 140 —, inclusive o 25 U.S.C. 324 e a parte 169 do 25 CFR, que tratam de servidões sobre terras indígenas. A seção 102(c) permite ao Secretário renunciar a requisitos legais que julgue necessários à obra, e a revisão judicial dessa renúncia fica restrita a questões constitucionais. As leis afastadas não mudam de conteúdo: apenas deixam de se aplicar àquele canteiro."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-26175\">Federal Register 2026-26175 — Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (DHS, publ. 23/12/2026) ↗</a>"
+     },
+     {
+      "tag": "Vigente 19/01/2027",
+      "tagtype": "final",
+      "title": "As bolsas de pesquisa agrícola federais passam a ser reservadas a cidadãos, nacionais e residentes permanentes",
+      "deck": "Entra em vigor em 19 de janeiro a regra final do USDA/NIFA que reserva bolsas e estipêndios de pesquisa a cidadãos, nacionais e residentes permanentes legais (FR 2026-25780, 91 FR 83714, RIN 0503-AA93, 7 CFR 3430).",
+      "body": [
+       "Entra em vigor em 19 de janeiro a regra final do USDA/NIFA que reserva bolsas e estipêndios de pesquisa a cidadãos, nacionais e residentes permanentes legais (FR 2026-25780, 91 FR 83714, RIN 0503-AA93, 7 CFR 3430). A norma restringe quem pode receber esses recursos federais de pesquisa e capacitação, alinhando-os à mesma lógica de elegibilidade por status que tem marcado outras regras recentes. Para universidades e laboratórios que financiam pós-graduandos e pesquisadores estrangeiros com verbas da agência, é uma mudança a observar já no começo do ano."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25780\">Federal Register 2026-25780 — NIFA (USDA), elegibilidade de bolsas e estipêndios (regra final, 91 FR 83714, vigente 19/01/2027) ↗</a>"
+     },
+     {
+      "tag": "Vigente 22/02/2027",
+      "tagtype": "final",
+      "title": "A parcela em dinheiro de créditos como o Child Tax Credit fica fechada a quem não é cidadão nem \"qualified alien\"",
+      "deck": "A regra final do IRS publicada nesta semana (FR 2026-26208, TD 10064, 91 FR 85190, vigente em 22 de fevereiro de 2027) trata a parcela reembolsável — a parte que volta em dinheiro — de créditos como o Child Tax Credit,…",
+      "body": [
+       "A regra final do IRS publicada nesta semana (FR 2026-26208, TD 10064, 91 FR 85190, vigente em 22 de fevereiro de 2027) trata a parcela reembolsável — a parte que volta em dinheiro — de créditos como o Child Tax Credit, o Earned Income Tax Credit, o American Opportunity Credit e o crédito de adoção como \"federal public benefit\" sob a lei de reforma do bem-estar de 1996 (PRWORA). Só cidadãos, nacionais e \"qualified aliens\" recebem a parte em dinheiro desses créditos; a parcela que apenas abate o imposto devido não é atingida. A declaração passa a exigir, sob as penas da lei, um novo Schedule 3-A. É uma mudança de elegibilidade que alcança famílias de imigrantes já na próxima temporada do imposto de renda."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-26208\">Federal Register 2026-26208 — Application of PRWORA to the Refunded Portion of Certain Federal Refundable Tax Credits (regra final, 91 FR 85190, TD 10064, vigente 22/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 19/01/2027",
+      "tagtype": "prop",
+      "title": "A maior reescrita do PERM em vinte anos tem a janela de comentários fechando no dia 19",
+      "deck": "A regra proposta do PERM (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) segue em consulta pública até terça-feira, 19 de janeiro de 2027.",
+      "body": [
+       "A regra proposta do PERM (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) segue em consulta pública até terça-feira, 19 de janeiro de 2027. São quatro mudanças de peso: um recrutamento eletrônico único de no mínimo 90 dias no lugar dos anúncios de jornal de domingo; uma trava de dois anos para o empregador que demitiu trabalhadores americanos na mesma ocupação ou em ocupação semelhante, com dever de considerar e oferecer a vaga ao demitido até a aprovação do I-140 e de reportar a dispensa em cinco dias úteis; o fim da Schedule A; e um processo inteiramente eletrônico. Nada está em vigor — o 20 CFR 656 segue intacto —, mas a oportunidade de influenciar a regra final desaparece quando o prazo fecha, no meio do recesso."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "O piso salarial do PERM sobe um degrau inteiro em 9 de fevereiro — e a régua antiga ainda vale em janeiro",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º para o 52º, o III do 50º para o 70º e o IV do 67º para o 88º. A base legal é a seção 212(p)(4), que não fixa percentil — o número é escolha do regulamento. A virada é prospectiva: vale para os pedidos de determinação de prevailing wage e para as LCAs protocolados a partir de 9 de fevereiro de 2027, e não reabre o que já estiver aprovado. Para o empregador com recrutamento em curso, obter a PWD sob a régua atual antes do corte é a jogada de planejamento do mês que começa."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 16/02/2027",
+      "tagtype": "prop",
+      "title": "A proposta que pode dobrar o prazo do processamento premium do EB-1A e do EB-1B segue aberta",
+      "deck": "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027).",
+      "body": [
+       "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027). Pela proposta, o relógio só começa depois que o pedido chega completo — com formulário e taxa — e pausa quando o caso exige biometria ou entrevista, encerrando-se na data da decisão. O ponto que mais interessa a quem usa o Formulário I-907: o prazo do EB-1A (habilidade extraordinária) e do EB-1B (pesquisador ou professor destacado) subiria de 15 para 30 dias úteis. As categorias já atendidas em 45 dias — executivos multinacionais e o NIW — ficam como estão."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "Vigente · próximo registro início de 2027",
+      "tagtype": "final",
+      "title": "No próximo registro do H-1B, o salário ofertado decide quantos bilhetes o caso recebe",
+      "deck": "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027.",
+      "body": [
+       "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027. No lugar do sorteio aleatório, o nível OEWS do salário ofertado define quantos bilhetes o registro recebe: o Nível IV vale quatro, o III três, o II dois e o I um, e cada beneficiário conta uma só vez para o teto. O detalhe que conecta tudo: com os percentis subindo em 9 de fevereiro, um mesmo salário tende a cair para um nível mais baixo — e, portanto, a render menos bilhetes. Planejar salário virou também planejar probabilidade de seleção."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (regra final, 90 FR 60864, vigente 27/02/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Vigente · feedback ao manual até 19/01",
+      "tagtype": "alert",
+      "title": "Viajar com advance parole voltou a contar como \"saída\" — e o texto do manual ainda recebe comentários",
+      "deck": "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), que revoga o entendimento de Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), que revoga o entendimento de <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). Com isso, a viagem ao exterior com advance parole volta a contar como uma \"saída\" (<em>departure</em>) para fins da seção 212(a)(9)(B) da lei — e pode disparar o bloqueio de reentrada de três ou dez anos para quem acumulou presença ilegal antes de viajar. A mudança é prospectiva, e o próprio USCIS abriu período de comentários ao texto do manual até 19 de janeiro de 2027 — a mesma data em que fecha o prazo do PERM. Para quem tem ajuste de status pendente e presença ilegal no histórico, viajar com AP deixou de ser decisão de rotina."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — atualizações (Unlawful Presence, 18/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Vigente · boletim de janeiro de 2027",
+      "tagtype": "final",
+      "title": "O boletim de janeiro adianta as filas represadas de Índia e China — com o aviso de que o passo pode recuar",
+      "deck": "O Visa Bulletin de janeiro de 2027, do Departamento de Estado, moveu para a frente as datas de ação final (final action dates) nas filas mais congestionadas por emprego: na EB-2, a Índia avançou para 1º de março de 2014…",
+      "body": [
+       "O Visa Bulletin de janeiro de 2027, do Departamento de Estado, moveu para a frente as datas de ação final (<em>final action dates</em>) nas filas mais congestionadas por emprego: na EB-2, a Índia avançou para 1º de março de 2014 e a China para 1º de abril de 2022; na EB-3, a Índia passou para 22 de maio de 2014 e a China para 22 de junho de 2023. Cada avanço significa que mais gente da fila pode finalmente protocolar ou receber o green card. Mas o próprio Departamento de Estado repete o alerta de que algumas categorias podem retroceder ou ficar indisponíveis nos próximos meses, amparado nas proclamações presidenciais 10949 e 10998 — o passo em frente não garante que não haverá passo atrás, sobretudo à medida que o ano fiscal consome as cotas disponíveis."
+      ],
+      "src": "Fonte oficial: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Por que a imigração vive em dois calendários: o ano fiscal que distribui os vistos e o ano civil que marca os prazos",
+      "deck": "Quem acompanha a imigração logo percebe que ela corre em dois relógios ao mesmo tempo. Um é o ano civil, que acaba de virar: é nele que caem as datas de vigência das regras e os prazos de comentário — o PERM no dia 19…",
+      "body": [
+       "Quem acompanha a imigração logo percebe que ela corre em dois relógios ao mesmo tempo. Um é o ano civil, que acaba de virar: é nele que caem as datas de vigência das regras e os prazos de comentário — o PERM no dia 19 de janeiro, a tabela de salários em 9 de fevereiro, a proposta do premium em 16 de fevereiro. O outro é o ano fiscal do governo federal, que não começa em janeiro: ele vai de 1º de outubro a 30 de setembro, por força do 31 U.S.C. 1102. E é esse segundo calendário que comanda a distribuição dos vistos.",
+       "A diferença não é detalhe. O número de green cards por emprego e por família é um teto anual, repartido por categoria e por país de nascimento segundo as seções 201 a 203 da lei de imigração (8 U.S.C. 1151–1153), com o limite por país do 8 U.S.C. 1152. Esse estoque de vistos se renova no dia 1º de outubro — início do ano fiscal — e precisa durar até 30 de setembro. O Visa Bulletin mensal é a ferramenta com que o Departamento de Estado administra esse estoque: avança as datas quando sobram números para usar e as segura — ou as faz retroceder — quando a cota do ano fiscal começa a escassear. Por isso o boletim de janeiro adianta filas e, no mesmo fôlego, avisa que pode recuar: janeiro é o quarto mês de um ano fiscal que precisa chegar inteiro a setembro.",
+       "Entender os dois calendários ajuda a ler o momento. A enxurrada de prazos de janeiro é um fenômeno do ano civil — regras que escolheram essa virada para entrar em vigor. Já o avanço e o recuo das filas são um fenômeno do ano fiscal — a aritmética de um estoque que se renova em outubro. Quem planeja um caso convive com os dois: cumpre o prazo civil para não perder a janela regulatória e vigia o relógio fiscal para saber quando a fila realmente anda."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/31/1102\">govinfo — 31 U.S.C. 1102 (ano fiscal: 1º de outubro a 30 de setembro) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153 (distribuição de vistos por categoria) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1152\">govinfo — 8 U.S.C. 1152 (limite por país) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
