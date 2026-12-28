@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-28",
+ "issue": 121,
+ "en": {
+  "date_long": "Monday, December 28, 2026",
+  "date_short": "",
+  "lead": {
+   "kicker": "EB-5 · Minimum investment",
+   "headline": "The price of the investor visa rises Thursday — file before then and you lock in the old amount",
+   "deck": "For the first time since the 2022 reform, the government adjusts the EB-5 floor for inflation: the standard investment goes from $1,050,000 to $1,250,000, and the targeted-employment-area amount from $800,000 to $937,500 — for petitions filed on or after January 1.",
+   "body": [
+    "On the first business day after the year-end pause, the news that opens the 2027 calendar comes from EB-5. On Monday, USCIS published the notice that adjusts the minimum investment amounts for the employment-based fifth preference (FR 2026-26241, 91 FR 86220, effective January 1, 2027): the standard investment rises from $1,050,000 to $1,250,000, and the reduced amount for a targeted employment area (TEA) or infrastructure project goes from $800,000 to $937,500. It is the first adjustment of a floor that, by law, now moves on its own.",
+    "The increase is not discretionary: the EB-5 Reform and Integrity Act of 2022 directed that the amounts rise with inflation every five years, beginning January 1, 2027 (INA 203(b)(5)(C)(iii), 8 U.S.C. 1153(b)(5)(C)(iii)). USCIS applied the cumulative change in the Consumer Price Index (CPI-U) since January 1, 2022 — 19.5242%, using November 2026 data: $1,050,000 times 1.195242 is $1,255,004, rounded down to $1,250,000; the TEA amount is 75% of that, $937,500. The floors stay at this level through December 31, 2031, when the next adjustment is due.",
+    "The practical point is the date. The new amount applies to petitions <em>filed on or after January 1, 2027</em>; anyone who files the I-526E by December 31 still pays under the current, lower schedule. Because January 1 is a holiday, the real window to capture the old amount closes in the last business days of December. For an investor who already has the project and the funds ready, the difference between filing this week and filing next week is $200,000 at the standard amount and $137,500 at the TEA amount."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — Adjustment of the EB-5 Minimum Investment Amounts (notice, 91 FR 86220, effective 01/01/2027) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (employment-based fifth preference) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Thursday, 01/01/2027:</strong> the new EB-5 investment floor takes effect (FR 2026-26241) — standard $1,250,000 and TEA/infrastructure $937,500, only for petitions filed on or after that date; anyone filing by 12/31 still uses the current amounts ($1,050,000 / $800,000).",
+   "<strong>Tuesday, 12/29:</strong> comments close on the CDC order suspending entry of travelers who passed through the Democratic Republic of the Congo, Uganda or South Sudan because of Ebola (FR 2026-25288; docket CDC-2026-0892).",
+   "<strong>Monday, 01/11/2027:</strong> comments close on the Head Start proposal on verifying immigration status through SAVE (FR 2026-25211).",
+   "<strong>Friday, 01/15/2027:</strong> comments close (30-day notice) on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> comments close on the proposed PERM overhaul (FR 2026-23370; docket ETA-2026-0133); the NIFA research-grant rule reserving grants to citizens, nationals and permanent residents takes effect (FR 2026-25780); and the comment period on the USCIS Policy Manual text on advance parole (the Delcarmen-Lara precedent) closes.",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date; the same day, comments close on the information collection for the supplemental H-2B visas (FR 2026-25257; docket ETA-2026-0199).",
+   "<strong>Friday, 02/12/2027:</strong> Lebanon's TPS designation ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> comments close on the USCIS proposal on the premium-processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — including the rise of EB-1A and EB-1B from 15 to 30 business days.",
+   "<strong>Monday, 02/22/2027:</strong> the IRS rule reserving to citizens, nationals and \"qualified aliens\" the refundable portion of credits such as the Child Tax Credit and the EITC takes effect (FR 2026-26208).",
+   "<strong>Early 2027:</strong> the next H-1B cap registration season opens, now under weighted selection by wage level (FR 2025-23853) — the OEWS level of the offered wage sets one to four tickets in the lottery."
+  ],
+  "sections": [
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed · comments due 01/19/2027",
+      "tagtype": "prop",
+      "title": "With the agencies back, the clock on the PERM overhaul starts running again — and closes on the 19th",
+      "deck": "The largest rewrite of PERM in twenty years (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains open for public comment, and the window closes on Tuesday, January 19, 2027.",
+      "body": [
+       "The largest rewrite of PERM in twenty years (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133) remains open for public comment, and the window closes on Tuesday, January 19, 2027. There are four changes: a single electronic recruitment of at least 90 days in place of the Sunday newspaper ads; a two-year bar on an employer that laid off U.S. workers in the same or a similar occupation, with a duty to consider the position for the laid-off worker through I-140 approval and to report any layoff within five business days; the end of Schedule A; and a fully electronic process. Nothing is in effect — 20 CFR 656 is untouched — but anyone who wants to weigh in on the text before the final rule has less than a month, much of it over the recess."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "The wage floor climbs a full step on February 9 — and the old scale still applies in January",
+      "deck": "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four levels of the OEWS survey at once: Level I goes from the 17th to the 34th percentile, II from the 34th to…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four levels of the OEWS survey at once: Level I goes from the 17th to the 34th percentile, II from the 34th to the 52nd, III from the 50th to the 70th, and IV from the 67th to the 88th. The statutory basis is section 212(p)(4), which fixes no percentile — the number is the regulation's choice. The change is prospective: it applies to prevailing-wage determination requests and to LCAs filed on or after February 9, 2027, and does not reopen anything already approved. For an employer with recruitment under way, obtaining the PWD under the current scale before the cutoff is the planning move of the month ahead."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed · comments due 02/16/2027",
+      "tagtype": "prop",
+      "title": "The proposal that could double the premium-processing clock for EB-1A and EB-1B is still open",
+      "deck": "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027).",
+      "body": [
+       "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027). Under the proposal, the clock only starts once the request arrives complete — with form and fee — and pauses when the case calls for biometrics or an interview, ending on the date of the decision. The point of most interest to anyone using Form I-907: the timeframe for EB-1A (extraordinary ability) and EB-1B (outstanding professor or researcher) would rise from 15 to 30 business days. The categories already served in 45 days — multinational executives and the NIW — stay as they are."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "Effective · next registration early 2027",
+      "tagtype": "final",
+      "title": "In the next H-1B registration, the offered wage decides how many tickets a case gets",
+      "deck": "Weighted selection by wage level, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027.",
+      "body": [
+       "Weighted selection by wage level, in effect since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027. In place of the random lottery, the OEWS level of the offered wage sets how many tickets the registration receives: Level IV is worth four, III three, II two and I one, and each beneficiary counts once toward the cap. The detail that ties it together: with the percentiles rising on February 9, the same salary tends to fall into a lower level — and therefore to earn fewer tickets. Planning salary has become planning the odds of selection."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 90 FR 60864, effective 02/27/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "Effective · feedback to the manual until 01/19",
+      "tagtype": "alert",
+      "title": "Traveling on advance parole counts as a \"departure\" again — and the manual text is still taking comments",
+      "deck": "On December 18, USCIS updated the Policy Manual to follow the precedent Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), which overrules the holding of Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "On December 18, USCIS updated the Policy Manual to follow the precedent <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), which overrules the holding of <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). As a result, travel abroad on advance parole again counts as a \"departure\" for purposes of section 212(a)(9)(B) of the Act — and can trigger the three- or ten-year reentry bar for anyone who accrued unlawful presence before traveling. The change is prospective, and USCIS itself opened a comment period on the manual text through January 19, 2027 — the same date the PERM window closes. For anyone with a pending adjustment of status and unlawful presence in their history, traveling on AP is no longer a routine decision."
+      ],
+      "src": "Official source: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — updates (Unlawful Presence, 12/18/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Why the EB-5 floor now moves on its own: from a number frozen for thirty years to one that tracks inflation",
+      "deck": "The investor visa was born with a round number that stood still. The Immigration Act of 1990 (Pub.",
+      "body": [
+       "The investor visa was born with a round number that stood still. The Immigration Act of 1990 (Pub. L. 101-649) created the employment-based fifth preference — EB-5, in section 203(b)(5) of the Act — and set the investment at $1 million, with half of that, $500,000, for anyone investing in a targeted employment area. Those numbers crossed nearly three decades without changing: an investor in 1995 and one in 2015 faced the same nominal floor, even though the dollar's purchasing power had shrunk considerably in between. In practice, inflation was quietly making the visa cheaper year after year, with no one deciding it.",
+       "The EB-5 Reform and Integrity Act of 2022 (Pub. L. 117-103) broke that inertia in two ways. First, it reset the floors to $1,050,000 and $800,000. Second — and this is what makes today's news possible — it directed that those amounts adjust automatically for inflation every five years, using the Consumer Price Index, with the first adjustment landing on January 1, 2027. Rather than let the number age until new legislation updated it, Congress built into the law itself a mechanism that updates it on its own.",
+       "Monday's notice is that mechanism's debut. The 19.5% increase is not anyone's policy choice this year: it is the arithmetic of inflation accumulated since 2022, applied through a formula the law already supplied. It is the same logic that indexes tax brackets and benefits — the difference is that, in EB-5, it has just worked for the first time, and will do so again, quietly, in 2032."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (employment-based fifth preference and the minimum amounts) ↗</a> · <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — CPI-U calculation of the adjustment (91 FR 86220) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Segunda-feira, 28 de dezembro de 2026",
+  "date_short": "28/12/2026",
+  "lead": {
+   "kicker": "EB-5 · Investimento mínimo",
+   "headline": "O preço de entrada do visto do investidor sobe na quinta — quem protocolar antes trava o valor antigo",
+   "deck": "Pela primeira vez desde a reforma de 2022, o governo corrige pela inflação o piso do EB-5: o investimento padrão passa de US$ 1.050.000 para US$ 1.250.000, e o de área de emprego-alvo, de US$ 800.000 para US$ 937.500 — a partir dos pedidos protocolados em 1º de janeiro.",
+   "body": [
+    "No primeiro dia útil depois da pausa de fim de ano, a notícia que abre o calendário de 2027 é do EB-5. O USCIS publicou nesta segunda-feira o aviso que reajusta os valores mínimos de investimento da quinta preferência por emprego (FR 2026-26241, 91 FR 86220, vigente em 1º de janeiro de 2027): o investimento padrão sobe de US$ 1.050.000 para US$ 1.250.000, e o valor reduzido para projeto em área de emprego-alvo (TEA) ou de infraestrutura passa de US$ 800.000 para US$ 937.500. É a primeira correção de um piso que, pela lei, passou a se ajustar sozinho.",
+    "O reajuste não é discricionário: a Lei de Reforma e Integridade do EB-5 de 2022 mandou que os valores subissem pela inflação a cada cinco anos, começando em 1º de janeiro de 2027 (INA 203(b)(5)(C)(iii), 8 U.S.C. 1153(b)(5)(C)(iii)). O USCIS aplicou a variação acumulada do índice de preços ao consumidor (CPI-U) desde 1º de janeiro de 2022 — 19,5242%, com dados de novembro de 2026: US$ 1.050.000 multiplicados por 1,195242 dão US$ 1.255.004, arredondados para baixo a US$ 1.250.000; o valor de TEA é 75% disso, US$ 937.500. Os pisos ficam nesse patamar até 31 de dezembro de 2031, quando cai a próxima correção.",
+    "O ponto prático está na data. O valor novo vale para os pedidos <em>protocolados em 1º de janeiro de 2027 ou depois</em>; quem protocola o I-526E até 31 de dezembro ainda paga pela régua atual, mais baixa. Como 1º de janeiro é feriado, a janela real para capturar o valor antigo se fecha nos últimos dias úteis de dezembro. Para o investidor que já tem o projeto e os recursos prontos, a diferença entre protocolar esta semana e protocolar na semana que vem é de US$ 200.000 no padrão e US$ 137.500 no TEA."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — Adjustment of the EB-5 Minimum Investment Amounts (aviso, 91 FR 86220, vigente 01/01/2027) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (quinta preferência por emprego) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Quinta-feira, 1/01/2027:</strong> entra em vigor o novo piso de investimento do EB-5 (FR 2026-26241) — padrão US$ 1.250.000 e TEA/infraestrutura US$ 937.500, só para pedidos protocolados nessa data ou depois; quem protocola até 31/12 ainda usa os valores atuais (US$ 1.050.000 / US$ 800.000).",
+   "<strong>Terça-feira, 29/12:</strong> encerra-se o prazo de comentários da ordem do CDC que suspende a entrada de quem passou pela República Democrática do Congo, por Uganda ou pelo Sudão do Sul por causa do ebola (FR 2026-25288; processo CDC-2026-0892).",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Sexta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133); entra em vigor a regra de bolsas de pesquisa da NIFA, reservada a cidadãos, nacionais e residentes permanentes (FR 2026-25780); e encerra-se o período de comentários ao texto do Policy Manual do USCIS sobre advance parole (precedente Delcarmen-Lara).",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data; no mesmo dia encerra-se o prazo de comentários sobre a coleta de informações dos H-2B extras (FR 2026-25257; processo ETA-2026-0199).",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis.",
+   "<strong>Segunda-feira, 22/02/2027:</strong> entra em vigor a regra do IRS que reserva a cidadãos, nacionais e \"qualified aliens\" a parcela reembolsável de créditos como o Child Tax Credit e o EITC (FR 2026-26208).",
+   "<strong>Início de 2027:</strong> abre a próxima temporada de registro do teto do H-1B, já sob a seleção ponderada por nível salarial (FR 2025-23853) — o nível OEWS do salário ofertado define de um a quatro bilhetes no sorteio."
+  ],
+  "sections": [
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 19/01/2027",
+      "tagtype": "prop",
+      "title": "Com as agências de volta, o relógio da reforma do PERM volta a correr — e fecha no dia 19",
+      "deck": "A maior reescrita do PERM em vinte anos (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) segue em consulta pública, e o prazo de comentários fecha na terça-feira, 19 de janeiro de 2027.",
+      "body": [
+       "A maior reescrita do PERM em vinte anos (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133) segue em consulta pública, e o prazo de comentários fecha na terça-feira, 19 de janeiro de 2027. São quatro mudanças: um recrutamento eletrônico único de pelo menos 90 dias no lugar dos anúncios de jornal de domingo; uma trava de dois anos para o empregador que demitiu trabalhadores americanos na mesma ocupação ou em ocupação semelhante, com dever de considerar a vaga ao demitido até a aprovação do I-140 e de reportar a dispensa em cinco dias úteis; o fim da Schedule A; e um processo inteiramente eletrônico. Nada está em vigor — o 20 CFR 656 segue intacto —, mas quem quiser pesar no texto antes da regra final tem menos de um mês, e boa parte dele dentro do recesso."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "O piso salarial sobe um degrau inteiro em 9 de fevereiro — e a régua antiga ainda vale em janeiro",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º para o 52º, o III do 50º para o 70º e o IV do 67º para o 88º. A base legal é a seção 212(p)(4), que não fixa percentil — o número é escolha do regulamento. A virada é prospectiva: vale para os pedidos de determinação de prevailing wage e para as LCAs protocolados a partir de 9 de fevereiro de 2027, e não reabre o que já estiver aprovado. Para o empregador com recrutamento em curso, obter a PWD sob a régua atual antes do corte é a jogada de planejamento do mês que começa."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 16/02/2027",
+      "tagtype": "prop",
+      "title": "A proposta que pode dobrar o prazo do processamento premium do EB-1A e do EB-1B segue aberta",
+      "deck": "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027).",
+      "body": [
+       "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027). Pela proposta, o relógio só começa depois que o pedido chega completo — com formulário e taxa — e pausa quando o caso exige biometria ou entrevista, encerrando-se na data da decisão. O ponto que mais interessa a quem usa o Formulário I-907: o prazo do EB-1A (habilidade extraordinária) e do EB-1B (pesquisador ou professor destacado) subiria de 15 para 30 dias úteis. As categorias já atendidas em 45 dias — executivos multinacionais e o NIW — ficam como estão."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "Vigente · próximo registro início de 2027",
+      "tagtype": "final",
+      "title": "No próximo registro do H-1B, o salário ofertado decide quantos bilhetes o caso recebe",
+      "deck": "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027.",
+      "body": [
+       "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027. No lugar do sorteio aleatório, o nível OEWS do salário ofertado define quantos bilhetes o registro recebe: o Nível IV vale quatro, o III três, o II dois e o I um, e cada beneficiário conta uma só vez para o teto. O detalhe que conecta tudo: com os percentis subindo em 9 de fevereiro, um mesmo salário tende a cair para um nível mais baixo — e, portanto, a render menos bilhetes. Planejar salário virou também planejar probabilidade de seleção."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (regra final, 90 FR 60864, vigente 27/02/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Vigente · feedback ao manual até 19/01",
+      "tagtype": "alert",
+      "title": "Viajar com advance parole voltou a contar como \"saída\" — e o texto do manual ainda recebe comentários",
+      "deck": "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), que revoga o entendimento de Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), que revoga o entendimento de <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). Com isso, a viagem ao exterior com advance parole volta a contar como uma \"saída\" (<em>departure</em>) para fins da seção 212(a)(9)(B) da lei — e pode disparar o bloqueio de reentrada de três ou dez anos para quem acumulou presença ilegal antes de viajar. A mudança é prospectiva, e o próprio USCIS abriu período de comentários ao texto do manual até 19 de janeiro de 2027 — a mesma data em que fecha o prazo do PERM. Para quem tem ajuste de status pendente e presença ilegal no histórico, viajar com AP deixou de ser decisão de rotina."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a> · <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — atualizações (Unlawful Presence, 18/12/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Por que o piso do EB-5 agora se mexe sozinho: de um número congelado por trinta anos a um valor que acompanha a inflação",
+      "deck": "O visto do investidor nasceu com um preço redondo e parado no tempo. A Lei de Imigração de 1990 (Pub.",
+      "body": [
+       "O visto do investidor nasceu com um preço redondo e parado no tempo. A Lei de Imigração de 1990 (Pub. L. 101-649) criou a quinta preferência por emprego — o EB-5, na seção 203(b)(5) da lei — e fixou o investimento em US$ 1 milhão, com metade disso, US$ 500 mil, para quem aplicasse em área de emprego-alvo. Esses números atravessaram quase três décadas sem mudar: um investidor de 1995 e um de 2015 enfrentavam o mesmo piso nominal, embora o poder de compra do dólar tivesse encolhido bastante no intervalo. Na prática, a inflação ia barateando o visto ano após ano, sem que ninguém decidisse isso.",
+       "A Lei de Reforma e Integridade do EB-5 de 2022 (Pub. L. 117-103) quebrou essa inércia de duas maneiras. Primeiro, redefiniu os pisos para US$ 1.050.000 e US$ 800.000. Segundo — e é isso que torna a notícia de hoje possível — mandou que esses valores se corrigissem automaticamente pela inflação a cada cinco anos, usando o índice de preços ao consumidor, com a primeira correção caindo em 1º de janeiro de 2027. O Congresso, em vez de deixar o número envelhecer até que uma nova lei o atualizasse, embutiu na própria lei um mecanismo que o atualiza sozinho.",
+       "O aviso desta segunda-feira é a estreia desse mecanismo. Os 19,5% de alta não são uma decisão de política de ninguém no governo deste ano: são a aritmética da inflação acumulada desde 2022, aplicada por uma fórmula que a lei já trazia pronta. É a mesma lógica que indexa faixas de imposto e benefícios — a diferença é que, no EB-5, ela acabou de funcionar pela primeira vez, e vai voltar a funcionar, sem alarde, em 2032."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (quinta preferência por emprego e os valores mínimos) ↗</a> · <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — cálculo da correção pelo CPI-U (91 FR 86220) ↗</a>",
+      "span": true
+     }
+    ]
+   }
+  ]
+ }
+}
