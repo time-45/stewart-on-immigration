@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-30",
+ "issue": 123,
+ "en": {
+  "date_long": "Wednesday, December 30, 2026",
+  "date_short": "12/30/2026",
+  "lead": {
+   "kicker": "EB-5 Investor",
+   "headline": "The investor visa's floor rises with the new year — and the window to lock the old amount closes tomorrow",
+   "deck": "On Friday, January 1, the EB-5 minimum investment rises $200,000 on the standard amount and $137,500 on a targeted-area project. Anyone who files the I-526E by December 31 still pays under the current scale — and, because January 1 is a holiday, the last business day to do that is tomorrow.",
+   "body": [
+    "The year turns with the EB-5 clock ticking. The investor visa's new minimum investment takes effect on Friday, January 1, 2027 (FR 2026-26241, 91 FR 86220): the standard investment rises from $1,050,000 to $1,250,000, and the amount for a targeted employment area (TEA) or infrastructure project rises from $800,000 to $937,500. The new amount applies to petitions filed on or after January 1 — anyone who files Form I-526E by December 31 still pays under the current, lower scale.",
+    "Because January 1 is a federal holiday, the practical window to capture the old amount has narrowed to its last point: tomorrow, Thursday, December 31, is the final business day of the year. For an investor with the project chosen and funds ready, filing the I-526E by then rather than next week is a difference of $200,000 on the standard investment and $137,500 on the TEA. It is not a small saving, and the date is firm: the difference turns on the filing date, not on intent.",
+    "Worth recalling: the increase is not a decision made this year. The EB-5 Reform and Integrity Act of 2022 built in an automatic inflation adjustment of the amounts every five years, and this is the first — which is why the number rises on its own, with no new law. The rule does not reopen anything already filed: whoever got in earlier is locked at the amount of that time. For anyone still weighing an entry, though, the year-end message is plain — the cheaper EB-5 scale is living its final days."
+   ],
+   "src": "Official source: <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — Adjustment of the EB-5 Minimum Investment Amounts (notice, 91 FR 86220, effective 01/01/2027) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (employment-based fifth preference) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Thursday, 12/31 (tomorrow):</strong> the last business day of the year to file Form I-526E and lock the current EB-5 investment floor ($1,050,000 / $800,000 TEA) before the new amount takes effect on January 1 (FR 2026-26241).",
+   "<strong>Friday, 01/01/2027:</strong> the new EB-5 minimum investment takes effect (FR 2026-26241) — standard $1,250,000 and TEA/infrastructure $937,500, only for petitions filed on or after that date.",
+   "<strong>Monday, 01/11/2027:</strong> comments close on the Head Start proposal on immigration-status verification through SAVE (FR 2026-25211).",
+   "<strong>Friday, 01/15/2027:</strong> the 30-day comment period closes on the revision of Form I-130, the Petition for Alien Relative (FR 2026-25582).",
+   "<strong>Tuesday, 01/19/2027:</strong> comments close on the proposed PERM reform (FR 2026-23370; docket ETA-2026-0133); the NIFA rule reserving research fellowships to citizens, nationals, and lawful permanent residents takes effect (FR 2026-25780); and the comment period closes on the USCIS Policy Manual text on advance parole (the Delcarmen-Lara precedent).",
+   "<strong>Tuesday, 02/09/2027:</strong> the new prevailing-wage table takes effect (FR 2026-25225) — the four levels rise (I 17th→34th; II 34th→52nd; III 50th→70th; IV 67th→88th), only for PWD requests and LCAs filed on or after that date; the same day, comments close on the information collection for the supplemental H-2B visas (FR 2026-25257; docket ETA-2026-0199).",
+   "<strong>Friday, 02/12/2027:</strong> Lebanon's TPS designation ends (FR 2026-25329) — qualifying EADs are automatically extended through that date.",
+   "<strong>Tuesday, 02/16/2027:</strong> comments close on the USCIS proposal on the premium-processing timeframe (FR 2026-25482; docket USCIS-2026-0562) — including the rise of EB-1A and EB-1B from 15 to 30 business days.",
+   "<strong>Monday, 02/22/2027:</strong> the IRS rule takes effect reserving to citizens, nationals, and \"qualified aliens\" the refundable portion of credits such as the Child Tax Credit and the EITC (FR 2026-26208).",
+   "<strong>Early 2027:</strong> the next H-1B cap registration season opens, now under weighted selection by wage level (FR 2025-23853) — the OEWS level of the offered wage sets one to four tickets in the lottery."
+  ],
+  "sections": [
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposed · comments due 01/19/2027",
+      "tagtype": "prop",
+      "title": "The biggest rewrite of PERM in twenty years is still open — and, back from recess, three weeks of comment remain",
+      "deck": "With the federal agencies back at work after the year-end pause, the clock on the PERM reform is running again. The Department of Labor keeps out for public comment the first complete rewrite of the labor certification…",
+      "body": [
+       "With the federal agencies back at work after the year-end pause, the clock on the PERM reform is running again. The Department of Labor keeps out for public comment the first complete rewrite of the labor certification process — which precedes a large share of employment-based green cards — since the 2004 rule (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, docket ETA-2026-0133). Comments close on Tuesday, January 19, 2027. There are four core changes: a single electronic recruitment effort of at least 90 days in place of the two Sunday newspaper advertisements; a two-year bar on an employer that laid off U.S. workers in the same or a similar occupation at the same worksite, with a duty to consider the laid-off worker until the I-140 is approved and to report any layoff within five business days; the abolition of Schedule A; and moving the entire process online. None of it is in force — 20 CFR 656 remains intact — and it is during the comment window that employers and attorneys can still weigh in on the text."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comments due 01/19/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — docket ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "Effective 02/09/2027",
+      "tagtype": "final",
+      "title": "The wage floor climbs a full step on February 9 — and the current scale still governs in January",
+      "deck": "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four OEWS wage levels at once: Level I moves from the 17th to the 34th percentile, Level II from the 34th to…",
+      "body": [
+       "The Department of Labor's final prevailing-wage rule (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) raises all four OEWS wage levels at once: Level I moves from the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th. The statutory basis is section 212(p)(4), which sets no percentile — the number is a regulatory choice. The switch is prospective: it applies to prevailing-wage determination requests and to LCAs filed on or after February 9, 2027, and does not reopen anything already approved. For an employer with recruitment underway, obtaining the PWD under the current scale before the cutoff remains the planning move of the month ahead."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (final rule, 91 FR 82032, effective 02/09/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposed · comments due 02/16/2027",
+      "tagtype": "prop",
+      "title": "The proposal that could double the premium-processing clock for EB-1A and EB-1B is still open",
+      "deck": "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027).",
+      "body": [
+       "USCIS has out for public comment a proposal that rewrites the premium-processing timeframe (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, docket USCIS-2026-0562, comments due February 16, 2027). Under the proposal, the clock starts only after the request arrives complete — with form and fee — and pauses when the case calls for biometrics or an interview, ending on the date of decision. The point that matters most to anyone using Form I-907: the timeframe for EB-1A (extraordinary ability) and EB-1B (outstanding researcher or professor) would rise from 15 to 30 business days. The categories already served in 45 days — multinational executives and the NIW — stay as they are."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comments due 02/16/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — docket USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "In force · next registration early 2027",
+      "tagtype": "final",
+      "title": "In the next H-1B registration, the offered wage decides how many tickets a case gets",
+      "deck": "Weighted selection by wage level, in force since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027.",
+      "body": [
+       "Weighted selection by wage level, in force since February 27, 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), will govern the next H-1B cap registration, which opens in early 2027. In place of the random lottery, the OEWS level of the offered wage sets how many tickets a registration receives: Level IV counts four, Level III three, Level II two, and Level I one, and each beneficiary counts once toward the cap. The detail that ties it all together: with the percentiles rising on February 9, the same salary tends to fall into a lower level — and therefore to yield fewer tickets. Planning salary has become planning the odds of selection, too."
+      ],
+      "src": "Official source: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 90 FR 60864, effective 02/27/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Adjustment of Status",
+    "items": [
+     {
+      "tag": "In force · manual feedback due 01/19",
+      "tagtype": "alert",
+      "title": "Traveling on advance parole counts as a \"departure\" again — and the manual text is still taking comments",
+      "deck": "On December 18, USCIS updated the Policy Manual to follow the precedent Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), which overrules the holding of Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "On December 18, USCIS updated the Policy Manual to follow the precedent <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), which overrules the holding of <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). As a result, traveling abroad on advance parole again counts as a \"departure\" for purposes of section 212(a)(9)(B) of the Act — and can trigger the three- or ten-year reentry bar for anyone who accrued unlawful presence before traveling. The change is prospective, and USCIS itself opened a comment period on the manual text through January 19, 2027 — the same date the PERM window closes. For anyone with a pending adjustment of status and unlawful presence in their history, traveling on AP is no longer a routine decision."
+      ],
+      "src": "Official source: <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — updates (Unlawful Presence, 12/18/2026) ↗</a> · <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "In force · January 2027 bulletin",
+      "tagtype": "final",
+      "title": "The January bulletin, which governs filings from the turn of the month, advanced India's and China's queues — and warned the step could be undone",
+      "deck": "The Visa Bulletin for January 2027, which governs petitions filed from January 1, brought movement in the most backlogged employment queues.",
+      "body": [
+       "The Visa Bulletin for January 2027, which governs petitions filed from January 1, brought movement in the most backlogged employment queues. In the final action dates, EB-2 India advanced to March 1, 2014, and China to April 1, 2022; EB-3 India advanced to May 22, 2014, and China to June 22, 2023. EB-1 remains current for most countries, with China at October 1, 2023, and India at June 1, 2023. The advance is welcome for those waiting in line, but it comes with an official caveat: the Department of State repeats its warning that retrogression may occur in the coming months and that categories may become unavailable, as the per-country limits and Proclamations 10949 and 10998 work through the numbers."
+      ],
+      "src": "Official source: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "In Perspective",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Why an investor in a targeted area pays less: the origin of the TEA",
+      "deck": "The EB-5 floor that rises tomorrow actually has two amounts — and the difference between them is one of the oldest ideas in the investor visa.",
+      "body": [
+       "The EB-5 floor that rises tomorrow actually has two amounts — and the difference between them is one of the oldest ideas in the investor visa. When Congress created the employment-based fifth preference in the Immigration Act of 1990 (Pub. L. 101-649; section 203(b)(5) of the Act, 8 U.S.C. 1153(b)(5)), it set the standard investment at $1 million but opened a discount for anyone who took the capital to a \"targeted employment area\" — the TEA: a rural region or one of high unemployment, where the immigrant investor's money and jobs would do the most good. The logic was simple: use the visa to steer investment to the most fragile economies.",
+       "For nearly thirty years, however, it was the states themselves that defined what counted as a TEA — and the practice produced creative maps that stretched a TEA's outline to reach projects in prosperous areas. The EB-5 Reform and Integrity Act of 2022 (Pub. L. 117-103) ended that: it took the authority away from the states and gave DHS the power to designate TEAs, and it reanchored the amounts — standard and TEA — to an inflation-adjusted scale. It is from that scale that tomorrow's number comes: the TEA floor is set at 75% of the standard, so that $937,500 is exactly three-quarters of the new $1,250,000 standard.",
+       "Seen this way, tomorrow's arithmetic is no technical detail: it is the same choice made in 1990 — charging less of those who invest where the country needs it most — now tied to an index that moves on its own. Knowing where the discount comes from helps read the adjustment: what changed is the price, not the principle."
+      ],
+      "src": "Official source: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5)(B) (targeted employment area) ↗</a> · <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 (standard and TEA amounts) ↗</a>",
+      "span": true
+     }
+    ]
+   },
+   {
+    "head": "A Note from Dr. Joel",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Have a Baby in the United States? It's Legal but not Kosher!",
+      "deck": "Many families travel to the United States to give birth. The practice is lawful, and a child born on American soil is a citizen at birth.",
+      "body": [
+       "Many families travel to the United States to give birth. The practice is lawful, and a child born on American soil is a citizen at birth. The trip that delivers the child, however, can cost the parents their visa, and a case now in the news shows why.",
+       "A famous Brazilian singer, her husband, their two children and a nanny were refused entry at a United States airport in December and returned home. Her office announced the refusal on December 22, and the family explained that the visas had been suspended and that the matter would be addressed at the consulate. The word used across the press, \"deportation,\" was wrong, and the difference is worth understanding.",
+       "A traveler who lands at a U.S. airport has not yet entered the country. In law the traveler is an applicant for admission, and a Customs and Border Protection officer decides at the border whether the traveler may come in. A visa does not settle the question. A visa is permission to travel to the port of entry and to ask for admission. The officer at the counter makes the decision.",
+       "When the officer decides against admission, three roads are possible. The first is withdrawal of application for admission: the traveler agrees to return home, and no removal order is entered. The second is expedited removal, which carries a bar on return of five years. The third is referral to an immigration judge, ordinarily the government's election rather than the traveler's, and one that results in involuntary detention.",
+       "When the applicant is permitted to return voluntarily, the traveler may in theory return to the consulate and apply again. Officers at the airport often say as much, and they make a new visa sound easy. The reason is practical. The officer wants the traveler to leave quietly, without a scene, and a reassuring word avoids an argument. The reality is harder. A refusal of entry usually follows a long interview and a signed sworn statement, which becomes part of the permanent record and is generally prejudicial to the traveler. A consular officer who later reviews the records sees a recent refusal, and the admissions in the record, in the traveler's own words. A new visa, after a refusal, is not easy, and for most cases will not be issued.",
+       "Here is the heart of the matter. Giving birth in the United States is not a crime, so the officer need allege none. Under section 214(b) of the Act, every applicant for a visitor visa is presumed to intend to remain, and the burden rests on the applicant to prove the contrary. The reversed burden is a little-known variation on the American concept of due process, which ordinarily requires the government to prove its case. Where a foreign visitor is concerned, a plan to enter as a tourist and give birth invites the suspicion that the true aim is to set down roots — a purpose that calls for a different visa or a green card. The suspicion of intent is enough to refuse the visa and the entry. Under the rule in force since January 2020, a visitor visa should be refused when the primary purpose of travel is to obtain U.S. citizenship for a child by birth.",
+       "So the answer has two parts. A child born here is a citizen and enters the United States on a U.S. passport, not on a visa, and the child's citizenship always entitles the child to come. The parents are a separate matter: a visitor visa does not guarantee their trip, and they are not entitled to accompany the child as visitors without a discretionary grant from the consulate and the port of entry. Even high-profile figures do not escape the rule — it remains to be seen how a United States consulate will treat the matter if the parents apply for a new visa.",
+       "<em>— Joel Stewart, P.A.</em>"
+      ],
+      "src": "Source: <a href=\"https://www.opovo.com.br/vidaearte/2026/12/24/simone-mendes-e-familia-sao-barrados-nos-eua-entenda-o-caso.html\">A note from Dr. Joel · case reported in O Povo (12/24/2026) ↗</a>"
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "date_long": "Quarta-feira, 30 de dezembro de 2026",
+  "date_short": "30/12/2026",
+  "lead": {
+   "kicker": "EB-5 Investidor",
+   "headline": "O piso do visto do investidor sobe na virada do ano — e a janela para travar o valor antigo fecha amanhã",
+   "deck": "Na sexta-feira, 1º de janeiro, o investimento mínimo do EB-5 sobe US$ 200 mil no padrão e US$ 137,5 mil no projeto de área-alvo. Quem protocola o I-526E até 31 de dezembro ainda paga pela régua atual — e, como 1º de janeiro é feriado, o último dia útil para isso é amanhã.",
+   "body": [
+    "O ano vira com o relógio do EB-5 batendo. O novo piso de investimento do visto do investidor entra em vigor na sexta-feira, 1º de janeiro de 2027 (FR 2026-26241, 91 FR 86220): o investimento padrão sobe de US$ 1.050.000 para US$ 1.250.000, e o de projeto em área de emprego-alvo (TEA) ou de infraestrutura, de US$ 800.000 para US$ 937.500. O valor novo vale para as petições protocoladas em 1º de janeiro ou depois — quem protocola o Formulário I-526E até 31 de dezembro ainda paga pela régua atual, mais baixa.",
+    "Como 1º de janeiro é feriado federal, a janela prática para capturar o valor antigo encurtou ao mínimo: amanhã, quinta-feira, 31 de dezembro, é o último dia útil do ano. Para o investidor com projeto escolhido e recursos prontos, protocolar o I-526E até lá, e não na semana que vem, representa uma diferença de US$ 200.000 no investimento padrão e de US$ 137.500 no TEA. Não é uma economia pequena, e a data é rígida: a diferença se decide pela data do protocolo, não pela intenção.",
+    "Vale lembrar que o reajuste não é decisão deste ano. A Lei de Reforma e Integridade do EB-5 de 2022 embutiu uma correção automática dos valores pela inflação a cada cinco anos, e esta é a primeira — por isso o número sobe sozinho, sem nova lei. A regra não reabre o que já foi protocolado: quem entrou antes está travado no valor da época. Para quem ainda pensava em entrar, porém, a mensagem do fim de ano é direta — a régua mais barata do EB-5 vive os seus últimos dias."
+   ],
+   "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 — Adjustment of the EB-5 Minimum Investment Amounts (aviso, 91 FR 86220, vigente 01/01/2027) ↗</a> · <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5) (quinta preferência por emprego) ↗</a>"
+  },
+  "deadlines": [
+   "<strong>Quinta-feira, 31/12 (amanhã):</strong> último dia útil do ano para protocolar o Formulário I-526E e travar o piso de investimento atual do EB-5 (US$ 1.050.000 / US$ 800.000 TEA) antes da vigência do valor novo em 1º de janeiro (FR 2026-26241).",
+   "<strong>Sexta-feira, 1/01/2027:</strong> entra em vigor o novo piso de investimento do EB-5 (FR 2026-26241) — padrão US$ 1.250.000 e TEA/infraestrutura US$ 937.500, só para pedidos protocolados nessa data ou depois.",
+   "<strong>Segunda-feira, 11/01/2027:</strong> encerra-se o prazo para comentar a proposta do Head Start sobre verificação de status migratório pelo SAVE (FR 2026-25211).",
+   "<strong>Sexta-feira, 15/01/2027:</strong> encerra-se o prazo (aviso de 30 dias) para comentar a revisão do Formulário I-130, a Petição por Parente Estrangeiro (FR 2026-25582).",
+   "<strong>Terça-feira, 19/01/2027:</strong> encerra-se o prazo para comentar a reforma proposta do PERM (FR 2026-23370; processo ETA-2026-0133); entra em vigor a regra de bolsas de pesquisa da NIFA, reservada a cidadãos, nacionais e residentes permanentes (FR 2026-25780); e encerra-se o período de comentários ao texto do Policy Manual do USCIS sobre advance parole (precedente Delcarmen-Lara).",
+   "<strong>Terça-feira, 9/02/2027:</strong> entra em vigor a tabela nova de prevailing wage (FR 2026-25225) — os quatro níveis sobem (I 17º→34º; II 34º→52º; III 50º→70º; IV 67º→88º), só para pedidos de PWD e LCAs protocolados a partir dessa data; no mesmo dia encerra-se o prazo de comentários sobre a coleta de informações dos H-2B extras (FR 2026-25257; processo ETA-2026-0199).",
+   "<strong>Sexta-feira, 12/02/2027:</strong> termina a designação do Líbano para o TPS (FR 2026-25329) — os EADs qualificados ficam prorrogados automaticamente até essa data.",
+   "<strong>Terça-feira, 16/02/2027:</strong> encerra-se o prazo para comentar a proposta do USCIS sobre o prazo do processamento premium (FR 2026-25482; processo USCIS-2026-0562) — inclui a subida do EB-1A e do EB-1B de 15 para 30 dias úteis.",
+   "<strong>Segunda-feira, 22/02/2027:</strong> entra em vigor a regra do IRS que reserva a cidadãos, nacionais e \"qualified aliens\" a parcela reembolsável de créditos como o Child Tax Credit e o EITC (FR 2026-26208).",
+   "<strong>Início de 2027:</strong> abre a próxima temporada de registro do teto do H-1B, já sob a seleção ponderada por nível salarial (FR 2025-23853) — o nível OEWS do salário ofertado define de um a quatro bilhetes no sorteio."
+  ],
+  "sections": [
+   {
+    "head": "PERM & Labor Certification",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 19/01/2027",
+      "tagtype": "prop",
+      "title": "A maior reescrita do PERM em vinte anos segue aberta — e, de volta do recesso, restam três semanas de comentário",
+      "deck": "Com as agências federais de volta ao expediente depois da pausa de fim de ano, o relógio da reforma do PERM volta a correr. O Departamento do Trabalho mantém em consulta pública a primeira reescrita completa do processo…",
+      "body": [
+       "Com as agências federais de volta ao expediente depois da pausa de fim de ano, o relógio da reforma do PERM volta a correr. O Departamento do Trabalho mantém em consulta pública a primeira reescrita completa do processo de certificação de trabalho — que precede boa parte dos green cards por emprego — desde a regra de 2004 (FR 2026-23370, 91 FR 73916, RIN 1205-AC29, processo ETA-2026-0133). Os comentários fecham na terça-feira, 19 de janeiro de 2027. São quatro mudanças de fundo: o recrutamento eletrônico único de pelo menos 90 dias no lugar dos dois anúncios de jornal de domingo; uma trava de dois anos para o empregador que demitiu americanos na mesma ocupação ou em ocupação semelhante no mesmo local, com o dever de considerar o demitido até a aprovação do I-140 e de reportar a dispensa em cinco dias úteis; o fim da Schedule A; e a migração de todo o processo para o meio eletrônico. Nada disso está em vigor — o 20 CFR 656 segue intacto — e é na janela de comentários que empregadores e advogados ainda pesam no texto."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-23370\">Federal Register 2026-23370 — Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (NPRM, comentários até 19/01/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/ETA-2026-0133\">regulations.gov — processo ETA-2026-0133 ↗</a>"
+     },
+     {
+      "tag": "Vigente 09/02/2027",
+      "tagtype": "final",
+      "title": "O piso salarial sobe um degrau inteiro em 9 de fevereiro — e a régua atual ainda vale em janeiro",
+      "deck": "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º…",
+      "body": [
+       "A regra final de prevailing wage do Departamento do Trabalho (FR 2026-25225, 91 FR 82032, RIN 1205-AC30) eleva de uma só vez os quatro níveis da pesquisa OEWS: o Nível I passa do 17º para o 34º percentil, o II do 34º para o 52º, o III do 50º para o 70º e o IV do 67º para o 88º. A base legal é a seção 212(p)(4) da lei, que não fixa percentil — o número é escolha do regulamento. A virada é prospectiva: vale para os pedidos de determinação de prevailing wage e para as LCAs protocolados a partir de 9 de fevereiro de 2027, e não reabre o que já estiver aprovado. Para o empregador com recrutamento em curso, obter a PWD sob a régua atual antes do corte segue sendo a jogada de planejamento do mês que começa."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25225\">Federal Register 2026-25225 — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals (regra final, 91 FR 82032, vigente 09/02/2027) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "High Skilled Individuals",
+    "items": [
+     {
+      "tag": "Proposto · comentários até 16/02/2027",
+      "tagtype": "prop",
+      "title": "A proposta que pode dobrar o prazo do processamento premium do EB-1A e do EB-1B segue aberta",
+      "deck": "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027).",
+      "body": [
+       "O USCIS tem em consulta pública uma proposta que reescreve o prazo do processamento premium (FR 2026-25482, 91 FR 82691, RIN 1615-AD25, processo USCIS-2026-0562, comentários até 16 de fevereiro de 2027). Pela proposta, o relógio só começa depois que o pedido chega completo — com formulário e taxa — e pausa quando o caso exige biometria ou entrevista, encerrando-se na data da decisão. O ponto que mais interessa a quem usa o Formulário I-907: o prazo do EB-1A (habilidade extraordinária) e do EB-1B (pesquisador ou professor destacado) subiria de 15 para 30 dias úteis. As categorias já atendidas em 45 dias — executivos multinacionais e o NIW — ficam como estão."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2026-25482\">Federal Register 2026-25482 — Amending the Premium Processing Timeframe (NPRM, 91 FR 82691, comentários até 16/02/2027) ↗</a> · <a href=\"https://www.regulations.gov/docket/USCIS-2026-0562\">regulations.gov — processo USCIS-2026-0562 ↗</a>"
+     },
+     {
+      "tag": "Vigente · próximo registro início de 2027",
+      "tagtype": "final",
+      "title": "No próximo registro do H-1B, o salário ofertado decide quantos bilhetes o caso recebe",
+      "deck": "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027.",
+      "body": [
+       "A seleção ponderada por nível salarial, em vigor desde 27 de fevereiro de 2026 (FR 2025-23853, 90 FR 60864, RIN 1615-AD01, 8 CFR 214), vai governar o próximo registro do teto do H-1B, que abre no início de 2027. No lugar do sorteio aleatório, o nível OEWS do salário ofertado define quantos bilhetes o registro recebe: o Nível IV vale quatro, o III três, o II dois e o I um, e cada beneficiário conta uma só vez para o teto. O detalhe que conecta tudo: com os percentis subindo em 9 de fevereiro, um mesmo salário tende a cair para um nível mais baixo — e, portanto, a render menos bilhetes. Planejar salário virou também planejar a probabilidade de seleção."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.federalregister.gov/d/2025-23853\">Federal Register 2025-23853 — Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (regra final, 90 FR 60864, vigente 27/02/2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "AOS — Ajuste de Status",
+    "items": [
+     {
+      "tag": "Vigente · feedback ao manual até 19/01",
+      "tagtype": "alert",
+      "title": "Viajar com advance parole voltou a contar como \"saída\" — e o texto do manual ainda recebe comentários",
+      "deck": "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), que revoga o entendimento de Matter of Arrabally and Yerrabelly, 25 I&N Dec.",
+      "body": [
+       "No dia 18 de dezembro, o USCIS atualizou o Policy Manual para seguir o precedente <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026), que revoga o entendimento de <em>Matter of Arrabally and Yerrabelly</em>, 25 I&amp;N Dec. 771 (BIA 2012). Com isso, a viagem ao exterior com advance parole volta a contar como uma \"saída\" (<em>departure</em>) para fins da seção 212(a)(9)(B) da lei — e pode disparar o bloqueio de reentrada de três ou dez anos para quem acumulou presença ilegal antes de viajar. A mudança é prospectiva, e o próprio USCIS abriu período de comentários ao texto do manual até 19 de janeiro de 2027 — a mesma data em que fecha o prazo do PERM. Para quem tem ajuste de status pendente e presença ilegal no histórico, viajar com AP deixou de ser decisão de rotina."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.uscis.gov/policy-manual/updates\">USCIS Policy Manual — atualizações (Unlawful Presence, 18/12/2026) ↗</a> · <a href=\"https://www.justice.gov/eoir/media/1457741/dl\">EOIR — Matter of Delcarmen-Lara, 29 I&amp;N Dec. 830 (BIA 2026) ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Consular & Visa Bulletin",
+    "items": [
+     {
+      "tag": "Vigente · boletim de janeiro de 2027",
+      "tagtype": "final",
+      "title": "O boletim de janeiro, que passa a reger os pedidos na virada do mês, adiantou a fila de Índia e China — e avisou que o passo pode voltar atrás",
+      "deck": "O Visa Bulletin de janeiro de 2027, que passa a governar os pedidos a partir de 1º de janeiro, trouxe avanço nas filas mais represadas por emprego.",
+      "body": [
+       "O Visa Bulletin de janeiro de 2027, que passa a governar os pedidos a partir de 1º de janeiro, trouxe avanço nas filas mais represadas por emprego. Nas <em>final action dates</em>, o EB-2 da Índia foi para 1º de março de 2014 e o da China para 1º de abril de 2022; o EB-3 da Índia foi para 22 de maio de 2014 e o da China para 22 de junho de 2023. O EB-1 segue <em>current</em> para a maioria dos países, com China em 1º de outubro de 2023 e Índia em 1º de junho de 2023. O avanço é bem-vindo para quem espera na fila, mas vem com uma ressalva oficial: o Departamento de Estado repete o aviso de que pode haver retrocesso nos próximos meses e de que categorias podem ficar indisponíveis, conforme a aritmética dos limites por país e as Proclamações 10949 e 10998."
+      ],
+      "src": "Fonte oficial: <a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html\">U.S. Department of State — Visa Bulletin for January 2027 ↗</a>"
+     }
+    ]
+   },
+   {
+    "head": "Em Perspectiva",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Por que o investidor de uma área-alvo paga menos: a origem da TEA",
+      "deck": "O piso do EB-5 que sobe amanhã tem, na verdade, dois valores — e a diferença entre eles é uma das ideias mais antigas do visto do investidor.",
+      "body": [
+       "O piso do EB-5 que sobe amanhã tem, na verdade, dois valores — e a diferença entre eles é uma das ideias mais antigas do visto do investidor. Quando o Congresso criou a quinta preferência por emprego na Lei de Imigração de 1990 (Pub. L. 101-649; seção 203(b)(5) da lei, 8 U.S.C. 1153(b)(5)), fixou o investimento padrão em US$ 1 milhão, mas abriu um desconto para quem levasse o capital a uma \"área de emprego-alvo\" — a <em>targeted employment area</em>, ou TEA: uma região rural ou de alto desemprego, onde o dinheiro e os empregos do imigrante investidor fariam mais falta. A lógica era simples: usar o visto para dirigir investimento às economias mais frágeis.",
+       "Por quase trinta anos, porém, quem definia o que era uma TEA eram os próprios estados — e a prática gerou mapas criativos, que esticavam o contorno de uma TEA para alcançar projetos em áreas prósperas. A Lei de Reforma e Integridade do EB-5 de 2022 (Pub. L. 117-103) pôs fim a isso: tirou dos estados e entregou ao DHS a autoridade para designar as TEAs, e reancorou os valores — padrão e TEA — a uma régua corrigida pela inflação. É dessa régua que sai o número de amanhã: o piso da TEA é fixado em 75% do padrão, de modo que os US$ 937.500 são exatamente três quartos do novo padrão de US$ 1.250.000.",
+       "Vista assim, a conta de amanhã não é um detalhe técnico: é a mesma escolha de 1990 — cobrar menos de quem investe onde o país mais precisa — agora amarrada a um índice que se move sozinho. Saber de onde vem o desconto ajuda a ler o reajuste: o que mudou foi o preço, não o princípio."
+      ],
+      "src": "Fonte oficial: <a href=\"https://www.govinfo.gov/link/uscode/8/1153\">govinfo — 8 U.S.C. 1153(b)(5)(B) (área de emprego-alvo) ↗</a> · <a href=\"https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts\">Federal Register 2026-26241 (valores padrão e TEA) ↗</a>",
+      "span": true
+     }
+    ]
+   },
+   {
+    "head": "Nota do Dr. Joel",
+    "items": [
+     {
+      "tag": "",
+      "tagtype": "final",
+      "title": "Ter um filho nos Estados Unidos? É legal, mas não é bem visto",
+      "deck": "Muitas famílias viajam aos Estados Unidos para dar à luz. A prática é lícita, e a criança nascida em solo americano é cidadã ao nascer.",
+      "body": [
+       "Muitas famílias viajam aos Estados Unidos para dar à luz. A prática é lícita, e a criança nascida em solo americano é cidadã ao nascer. A viagem que traz a criança, porém, pode custar aos pais o visto, e um caso agora na imprensa mostra por quê.",
+       "Uma cantora brasileira conhecida, o marido, os dois filhos e uma babá foram impedidos de entrar nos Estados Unidos em dezembro e voltaram ao Brasil. A assessoria anunciou a negativa em 22 de dezembro, e o casal esclareceu que os vistos haviam sido suspensos e que a questão seria tratada no consulado. A palavra repetida na imprensa, \"deportação\", estava errada, e a diferença merece explicação.",
+       "O viajante que desembarca em um aeroporto americano ainda não entrou no país. Na lei, o viajante é um requerente de admissão, e um agente da Alfândega e Proteção de Fronteiras decide na fronteira se ele pode entrar. O visto não resolve a questão. O visto é a permissão para viajar até o ponto de entrada e pedir a admissão. Quem decide é o agente no guichê.",
+       "Quando o agente decide contra a admissão, três caminhos são possíveis. O primeiro é a retirada do pedido de admissão: o viajante concorda em voltar para casa, e nenhuma ordem de remoção é lavrada. O segundo é a remoção acelerada, que traz uma proibição de retorno de cinco anos. O terceiro é o encaminhamento a um juiz de imigração, em regra uma escolha do governo e não do viajante, e que resulta em detenção involuntária.",
+       "Quando o viajante é autorizado a retornar voluntariamente, pode, em tese, voltar ao consulado e pedir um novo visto. Os agentes no aeroporto costumam dizer justamente isso, e fazem o novo visto parecer fácil. A razão é prática: o agente quer que o viajante saia em silêncio, sem cena, e uma palavra tranquilizadora evita a discussão. A realidade é mais dura. A negativa de entrada costuma vir depois de uma longa entrevista e de uma declaração assinada sob juramento, que passa a integrar o registro permanente e em geral é prejudicial ao viajante. O oficial consular que depois examina os registros vê uma negativa recente e as admissões constantes do registro, nas próprias palavras do viajante. Um novo visto, depois de uma negativa, não é fácil e, na maioria dos casos, não será concedido.",
+       "Está aqui o coração da questão. Dar à luz nos Estados Unidos não é crime, e o agente não precisa alegar nenhum. Pela seção 214(b) da Lei, presume-se que todo requerente de visto de visitante pretende permanecer no país, e cabe ao requerente o ônus de provar o contrário. O ônus invertido é uma variação pouco conhecida do conceito americano de devido processo, que em regra exige que o governo prove a sua acusação. Tratando-se de um visitante estrangeiro, o plano de entrar como turista e dar à luz desperta a suspeita de que o verdadeiro objetivo é fixar raízes — propósito que exige outro visto ou um green card. A suspeita de intenção basta para negar o visto e a entrada. Pela norma de janeiro de 2020, o visto de visitante deve ser negado quando o objetivo principal da viagem é obter a cidadania americana para um filho pelo nascimento.",
+       "A resposta, portanto, tem duas partes. O filho nascido aqui é cidadão e entra nos Estados Unidos com passaporte americano, não com visto, e a cidadania sempre lhe garante a entrada. Os pais são questão à parte: o visto de turista não garante a viagem deles, que não têm direito de acompanhar o filho como visitantes sem uma concessão discricionária do consulado e do ponto de entrada. Mesmo figuras de alto perfil não escapam da regra — resta ver como um consulado americano tratará a questão caso os pais peçam um novo visto.",
+       "<em>— Joel Stewart, P.A.</em>"
+      ],
+      "src": "Fonte: <a href=\"https://www.opovo.com.br/vidaearte/2026/12/24/simone-mendes-e-familia-sao-barrados-nos-eua-entenda-o-caso.html\">Nota do Dr. Joel · caso noticiado em O Povo (24/12/2026) ↗</a>"
+     }
+    ]
+   }
+  ]
+ }
+}
